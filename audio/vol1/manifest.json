@@ -3850,6 +3850,292 @@
       "grammatica.html"
     ]
   },
+  "u01-alfabeto-024": {
+    "text": "acca",
+    "file": "audio/vol1/u01/alfabeto-024.mp3",
+    "unit": 1,
+    "type": "alfabeto",
+    "type_zh": "字母",
+    "num": 24,
+    "pages": [
+      "unita-1.html"
+    ]
+  },
+  "u01-alfabeto-098": {
+    "text": "a",
+    "file": "audio/vol1/u01/alfabeto-098.mp3",
+    "unit": 1,
+    "type": "alfabeto",
+    "type_zh": "字母",
+    "num": 98,
+    "pages": [
+      "unita-1.html"
+    ]
+  },
+  "u01-alfabeto-102": {
+    "text": "e",
+    "file": "audio/vol1/u01/alfabeto-102.mp3",
+    "unit": 1,
+    "type": "alfabeto",
+    "type_zh": "字母",
+    "num": 102,
+    "pages": [
+      "unita-1.html"
+    ]
+  },
+  "u01-alfabeto-106": {
+    "text": "i",
+    "file": "audio/vol1/u01/alfabeto-106.mp3",
+    "unit": 1,
+    "type": "alfabeto",
+    "type_zh": "字母",
+    "num": 106,
+    "pages": [
+      "unita-1.html"
+    ]
+  },
+  "u01-alfabeto-112": {
+    "text": "o",
+    "file": "audio/vol1/u01/alfabeto-112.mp3",
+    "unit": 1,
+    "type": "alfabeto",
+    "type_zh": "字母",
+    "num": 112,
+    "pages": [
+      "unita-1.html"
+    ]
+  },
+  "u01-alfabeto-118": {
+    "text": "u",
+    "file": "audio/vol1/u01/alfabeto-118.mp3",
+    "unit": 1,
+    "type": "alfabeto",
+    "type_zh": "字母",
+    "num": 118,
+    "pages": [
+      "unita-1.html"
+    ]
+  },
+  "u01-alfabeto-119": {
+    "text": "ipsilon",
+    "file": "audio/vol1/u01/alfabeto-119.mp3",
+    "unit": 1,
+    "type": "alfabeto",
+    "type_zh": "字母",
+    "num": 119,
+    "pages": [
+      "unita-1.html"
+    ]
+  },
+  "u01-alfabeto-147": {
+    "text": "bi",
+    "file": "audio/vol1/u01/alfabeto-147.mp3",
+    "unit": 1,
+    "type": "alfabeto",
+    "type_zh": "字母",
+    "num": 147,
+    "pages": [
+      "unita-1.html"
+    ]
+  },
+  "u01-alfabeto-178": {
+    "text": "ci",
+    "file": "audio/vol1/u01/alfabeto-178.mp3",
+    "unit": 1,
+    "type": "alfabeto",
+    "type_zh": "字母",
+    "num": 178,
+    "pages": [
+      "unita-1.html"
+    ]
+  },
+  "u01-alfabeto-190": {
+    "text": "cu",
+    "file": "audio/vol1/u01/alfabeto-190.mp3",
+    "unit": 1,
+    "type": "alfabeto",
+    "type_zh": "字母",
+    "num": 190,
+    "pages": [
+      "unita-1.html"
+    ]
+  },
+  "u01-alfabeto-194": {
+    "text": "ics",
+    "file": "audio/vol1/u01/alfabeto-194.mp3",
+    "unit": 1,
+    "type": "alfabeto",
+    "type_zh": "字母",
+    "num": 194,
+    "pages": [
+      "unita-1.html"
+    ]
+  },
+  "u01-alfabeto-199": {
+    "text": "esse",
+    "file": "audio/vol1/u01/alfabeto-199.mp3",
+    "unit": 1,
+    "type": "alfabeto",
+    "type_zh": "字母",
+    "num": 199,
+    "pages": [
+      "unita-1.html"
+    ]
+  },
+  "u01-alfabeto-206": {
+    "text": "erre",
+    "file": "audio/vol1/u01/alfabeto-206.mp3",
+    "unit": 1,
+    "type": "alfabeto",
+    "type_zh": "字母",
+    "num": 206,
+    "pages": [
+      "unita-1.html"
+    ]
+  },
+  "u01-alfabeto-209": {
+    "text": "di",
+    "file": "audio/vol1/u01/alfabeto-209.mp3",
+    "unit": 1,
+    "type": "alfabeto",
+    "type_zh": "字母",
+    "num": 209,
+    "pages": [
+      "unita-1.html"
+    ]
+  },
+  "u01-alfabeto-234": {
+    "text": "enne",
+    "file": "audio/vol1/u01/alfabeto-234.mp3",
+    "unit": 1,
+    "type": "alfabeto",
+    "type_zh": "字母",
+    "num": 234,
+    "pages": [
+      "unita-1.html"
+    ]
+  },
+  "u01-alfabeto-241": {
+    "text": "emme",
+    "file": "audio/vol1/u01/alfabeto-241.mp3",
+    "unit": 1,
+    "type": "alfabeto",
+    "type_zh": "字母",
+    "num": 241,
+    "pages": [
+      "unita-1.html"
+    ]
+  },
+  "u01-alfabeto-248": {
+    "text": "elle",
+    "file": "audio/vol1/u01/alfabeto-248.mp3",
+    "unit": 1,
+    "type": "alfabeto",
+    "type_zh": "字母",
+    "num": 248,
+    "pages": [
+      "unita-1.html"
+    ]
+  },
+  "u01-alfabeto-290": {
+    "text": "effe",
+    "file": "audio/vol1/u01/alfabeto-290.mp3",
+    "unit": 1,
+    "type": "alfabeto",
+    "type_zh": "字母",
+    "num": 290,
+    "pages": [
+      "unita-1.html"
+    ]
+  },
+  "u01-alfabeto-302": {
+    "text": "gi",
+    "file": "audio/vol1/u01/alfabeto-302.mp3",
+    "unit": 1,
+    "type": "alfabeto",
+    "type_zh": "字母",
+    "num": 302,
+    "pages": [
+      "unita-1.html"
+    ]
+  },
+  "u01-alfabeto-491": {
+    "text": "doppia vu",
+    "file": "audio/vol1/u01/alfabeto-491.mp3",
+    "unit": 1,
+    "type": "alfabeto",
+    "type_zh": "字母",
+    "num": 491,
+    "pages": [
+      "unita-1.html"
+    ]
+  },
+  "u01-alfabeto-581": {
+    "text": "pi",
+    "file": "audio/vol1/u01/alfabeto-581.mp3",
+    "unit": 1,
+    "type": "alfabeto",
+    "type_zh": "字母",
+    "num": 581,
+    "pages": [
+      "unita-1.html"
+    ]
+  },
+  "u01-alfabeto-595": {
+    "text": "kappa",
+    "file": "audio/vol1/u01/alfabeto-595.mp3",
+    "unit": 1,
+    "type": "alfabeto",
+    "type_zh": "字母",
+    "num": 595,
+    "pages": [
+      "unita-1.html"
+    ]
+  },
+  "u01-alfabeto-705": {
+    "text": "ti",
+    "file": "audio/vol1/u01/alfabeto-705.mp3",
+    "unit": 1,
+    "type": "alfabeto",
+    "type_zh": "字母",
+    "num": 705,
+    "pages": [
+      "unita-1.html"
+    ]
+  },
+  "u01-alfabeto-808": {
+    "text": "i lunga",
+    "file": "audio/vol1/u01/alfabeto-808.mp3",
+    "unit": 1,
+    "type": "alfabeto",
+    "type_zh": "字母",
+    "num": 808,
+    "pages": [
+      "unita-1.html"
+    ]
+  },
+  "u01-alfabeto-942": {
+    "text": "vi / vu",
+    "file": "audio/vol1/u01/alfabeto-942.mp3",
+    "unit": 1,
+    "type": "alfabeto",
+    "type_zh": "字母",
+    "num": 942,
+    "pages": [
+      "unita-1.html"
+    ]
+  },
+  "u01-alfabeto-995": {
+    "text": "zeta",
+    "file": "audio/vol1/u01/alfabeto-995.mp3",
+    "unit": 1,
+    "type": "alfabeto",
+    "type_zh": "字母",
+    "num": 995,
+    "pages": [
+      "unita-1.html"
+    ]
+  },
   "u01-dialog-034": {
     "text": "A: Scusa, qual è il tuo cognome?",
     "file": "audio/vol1/u01/dialog-034.mp3",
@@ -3857,6 +4143,17 @@
     "type": "dialog",
     "type_zh": "对话",
     "num": 34,
+    "pages": [
+      "unita-1.html"
+    ]
+  },
+  "u01-dialog-073": {
+    "text": "E Lei?",
+    "file": "audio/vol1/u01/dialog-073.mp3",
+    "unit": 1,
+    "type": "dialog",
+    "type_zh": "对话",
+    "num": 73,
     "pages": [
       "unita-1.html"
     ]
@@ -3873,7 +4170,7 @@
     ]
   },
   "u01-dialog-164": {
-    "text": "A: Ciao, sono Valeria, e tu come ti chiami?",
+    "text": "Ciao, sono Valeria, e tu come ti chiami?",
     "file": "audio/vol1/u01/dialog-164.mp3",
     "unit": 1,
     "type": "dialog",
@@ -3905,6 +4202,17 @@
       "unita-1.html"
     ]
   },
+  "u01-dialog-280": {
+    "text": "Ragazzi. Marcello Ragazzi.",
+    "file": "audio/vol1/u01/dialog-280.mp3",
+    "unit": 1,
+    "type": "dialog",
+    "type_zh": "对话",
+    "num": 280,
+    "pages": [
+      "unita-1.html"
+    ]
+  },
   "u01-dialog-318": {
     "text": "Gli italiani salutano in modo molto affettuoso, soprattutto amici e parenti, con baci e abbracci.",
     "file": "audio/vol1/u01/dialog-318.mp3",
@@ -3928,12 +4236,56 @@
     ]
   },
   "u01-dialog-469": {
-    "text": "Ma no, Chris è americano, di Boston!",
+    "text": "In Italia i baci per salutare sono due. Ma fai attenzione: per dare il primo bacio devi andare alla tua destra, per il secondo alla tua sinistra.",
     "file": "audio/vol1/u01/dialog-469.mp3",
     "unit": 1,
     "type": "dialog",
     "type_zh": "对话",
     "num": 469,
+    "pages": [
+      "unita-1.html"
+    ]
+  },
+  "u01-dialog-489": {
+    "text": "Piacere, Carlo De Giuli.",
+    "file": "audio/vol1/u01/dialog-489.mp3",
+    "unit": 1,
+    "type": "dialog",
+    "type_zh": "对话",
+    "num": 489,
+    "pages": [
+      "unita-1.html"
+    ]
+  },
+  "u01-dialog-527": {
+    "text": "La signora Genovesi?",
+    "file": "audio/vol1/u01/dialog-527.mp3",
+    "unit": 1,
+    "type": "dialog",
+    "type_zh": "对话",
+    "num": 527,
+    "pages": [
+      "unita-1.html"
+    ]
+  },
+  "u01-dialog-551": {
+    "text": "Anch’io mi chiamo Gucci, Paola Gucci.",
+    "file": "audio/vol1/u01/dialog-551.mp3",
+    "unit": 1,
+    "type": "dialog",
+    "type_zh": "对话",
+    "num": 551,
+    "pages": [
+      "unita-1.html"
+    ]
+  },
+  "u01-dialog-621": {
+    "text": "Di solito, quando si presentano, in Italia le persone si stringono la mano.",
+    "file": "audio/vol1/u01/dialog-621.mp3",
+    "unit": 1,
+    "type": "dialog",
+    "type_zh": "对话",
+    "num": 621,
     "pages": [
       "unita-1.html"
     ]
@@ -3960,8 +4312,52 @@
       "unita-1.html"
     ]
   },
+  "u01-dialog-789": {
+    "text": "Buongiorno, sono Giovanni Muti.",
+    "file": "audio/vol1/u01/dialog-789.mp3",
+    "unit": 1,
+    "type": "dialog",
+    "type_zh": "对话",
+    "num": 789,
+    "pages": [
+      "unita-1.html"
+    ]
+  },
+  "u01-dialog-790": {
+    "text": "Io Cecilia.",
+    "file": "audio/vol1/u01/dialog-790.mp3",
+    "unit": 1,
+    "type": "dialog",
+    "type_zh": "对话",
+    "num": 790,
+    "pages": [
+      "unita-1.html"
+    ]
+  },
+  "u01-dialog-792": {
+    "text": "Franca Gucci.",
+    "file": "audio/vol1/u01/dialog-792.mp3",
+    "unit": 1,
+    "type": "dialog",
+    "type_zh": "对话",
+    "num": 792,
+    "pages": [
+      "unita-1.html"
+    ]
+  },
+  "u01-dialog-822": {
+    "text": "Scusi, Lei come si chiama?",
+    "file": "audio/vol1/u01/dialog-822.mp3",
+    "unit": 1,
+    "type": "dialog",
+    "type_zh": "对话",
+    "num": 822,
+    "pages": [
+      "unita-1.html"
+    ]
+  },
   "u01-dialog-874": {
-    "text": "B: Sì, sono io, e Lei è il signor...?",
+    "text": "Sì, sono io, e Lei è il signor...?",
     "file": "audio/vol1/u01/dialog-874.mp3",
     "unit": 1,
     "type": "dialog",
@@ -3983,12 +4379,23 @@
     ]
   },
   "u01-dialog-929": {
-    "text": "Ciao / Salve",
+    "text": "Alberto. E tu?",
     "file": "audio/vol1/u01/dialog-929.mp3",
     "unit": 1,
     "type": "dialog",
     "type_zh": "对话",
     "num": 929,
+    "pages": [
+      "unita-1.html"
+    ]
+  },
+  "u01-dialog-988": {
+    "text": "In Italia, gli amici uomini di solito si salutano con una stretta di mano, le amiche donne si salutano con due baci sulle guance.",
+    "file": "audio/vol1/u01/dialog-988.mp3",
+    "unit": 1,
+    "type": "dialog",
+    "type_zh": "对话",
+    "num": 988,
     "pages": [
       "unita-1.html"
     ]
@@ -4000,6 +4407,237 @@
     "type": "dialog",
     "type_zh": "对话",
     "num": 990,
+    "pages": [
+      "unita-1.html"
+    ]
+  },
+  "u01-num-067": {
+    "text": "dieci",
+    "file": "audio/vol1/u01/num-067.mp3",
+    "unit": 1,
+    "type": "num",
+    "type_zh": "数字",
+    "num": 67,
+    "pages": [
+      "unita-1.html"
+    ]
+  },
+  "u01-num-075": {
+    "text": "uno",
+    "file": "audio/vol1/u01/num-075.mp3",
+    "unit": 1,
+    "type": "num",
+    "type_zh": "数字",
+    "num": 75,
+    "pages": [
+      "unita-1.html"
+    ]
+  },
+  "u01-num-227": {
+    "text": "tre",
+    "file": "audio/vol1/u01/num-227.mp3",
+    "unit": 1,
+    "type": "num",
+    "type_zh": "数字",
+    "num": 227,
+    "pages": [
+      "unita-1.html"
+    ]
+  },
+  "u01-num-269": {
+    "text": "sedici",
+    "file": "audio/vol1/u01/num-269.mp3",
+    "unit": 1,
+    "type": "num",
+    "type_zh": "数字",
+    "num": 269,
+    "pages": [
+      "unita-1.html"
+    ]
+  },
+  "u01-num-410": {
+    "text": "otto",
+    "file": "audio/vol1/u01/num-410.mp3",
+    "unit": 1,
+    "type": "num",
+    "type_zh": "数字",
+    "num": 410,
+    "pages": [
+      "unita-1.html"
+    ]
+  },
+  "u01-num-418": {
+    "text": "sette",
+    "file": "audio/vol1/u01/num-418.mp3",
+    "unit": 1,
+    "type": "num",
+    "type_zh": "数字",
+    "num": 418,
+    "pages": [
+      "unita-1.html"
+    ]
+  },
+  "u01-num-453": {
+    "text": "diciotto",
+    "file": "audio/vol1/u01/num-453.mp3",
+    "unit": 1,
+    "type": "num",
+    "type_zh": "数字",
+    "num": 453,
+    "pages": [
+      "unita-1.html"
+    ]
+  },
+  "u01-num-548": {
+    "text": "quattro",
+    "file": "audio/vol1/u01/num-548.mp3",
+    "unit": 1,
+    "type": "num",
+    "type_zh": "数字",
+    "num": 548,
+    "pages": [
+      "unita-1.html"
+    ]
+  },
+  "u01-num-568": {
+    "text": "cinque",
+    "file": "audio/vol1/u01/num-568.mp3",
+    "unit": 1,
+    "type": "num",
+    "type_zh": "数字",
+    "num": 568,
+    "pages": [
+      "unita-1.html"
+    ]
+  },
+  "u01-num-591": {
+    "text": "dodici",
+    "file": "audio/vol1/u01/num-591.mp3",
+    "unit": 1,
+    "type": "num",
+    "type_zh": "数字",
+    "num": 591,
+    "pages": [
+      "unita-1.html"
+    ]
+  },
+  "u01-num-649": {
+    "text": "diciannove",
+    "file": "audio/vol1/u01/num-649.mp3",
+    "unit": 1,
+    "type": "num",
+    "type_zh": "数字",
+    "num": 649,
+    "pages": [
+      "unita-1.html"
+    ]
+  },
+  "u01-num-714": {
+    "text": "quindici",
+    "file": "audio/vol1/u01/num-714.mp3",
+    "unit": 1,
+    "type": "num",
+    "type_zh": "数字",
+    "num": 714,
+    "pages": [
+      "unita-1.html"
+    ]
+  },
+  "u01-num-814": {
+    "text": "diciassette",
+    "file": "audio/vol1/u01/num-814.mp3",
+    "unit": 1,
+    "type": "num",
+    "type_zh": "数字",
+    "num": 814,
+    "pages": [
+      "unita-1.html"
+    ]
+  },
+  "u01-num-831": {
+    "text": "nove",
+    "file": "audio/vol1/u01/num-831.mp3",
+    "unit": 1,
+    "type": "num",
+    "type_zh": "数字",
+    "num": 831,
+    "pages": [
+      "unita-1.html"
+    ]
+  },
+  "u01-num-834": {
+    "text": "quattordici",
+    "file": "audio/vol1/u01/num-834.mp3",
+    "unit": 1,
+    "type": "num",
+    "type_zh": "数字",
+    "num": 834,
+    "pages": [
+      "unita-1.html"
+    ]
+  },
+  "u01-num-865": {
+    "text": "sei",
+    "file": "audio/vol1/u01/num-865.mp3",
+    "unit": 1,
+    "type": "num",
+    "type_zh": "数字",
+    "num": 865,
+    "pages": [
+      "unita-1.html"
+    ]
+  },
+  "u01-num-895": {
+    "text": "undici",
+    "file": "audio/vol1/u01/num-895.mp3",
+    "unit": 1,
+    "type": "num",
+    "type_zh": "数字",
+    "num": 895,
+    "pages": [
+      "unita-1.html"
+    ]
+  },
+  "u01-num-928": {
+    "text": "due",
+    "file": "audio/vol1/u01/num-928.mp3",
+    "unit": 1,
+    "type": "num",
+    "type_zh": "数字",
+    "num": 928,
+    "pages": [
+      "unita-1.html"
+    ]
+  },
+  "u01-num-936": {
+    "text": "tredici",
+    "file": "audio/vol1/u01/num-936.mp3",
+    "unit": 1,
+    "type": "num",
+    "type_zh": "数字",
+    "num": 936,
+    "pages": [
+      "unita-1.html"
+    ]
+  },
+  "u01-num-947": {
+    "text": "zero",
+    "file": "audio/vol1/u01/num-947.mp3",
+    "unit": 1,
+    "type": "num",
+    "type_zh": "数字",
+    "num": 947,
+    "pages": [
+      "unita-1.html"
+    ]
+  },
+  "u01-num-986": {
+    "text": "venti",
+    "file": "audio/vol1/u01/num-986.mp3",
+    "unit": 1,
+    "type": "num",
+    "type_zh": "数字",
+    "num": 986,
     "pages": [
       "unita-1.html"
     ]
@@ -4037,6 +4675,17 @@
       "unita-1.html"
     ]
   },
+  "u01-phrase-088": {
+    "text": "chiedere e dire la provenienza",
+    "file": "audio/vol1/u01/phrase-088.mp3",
+    "unit": 1,
+    "type": "phrase",
+    "type_zh": "其他短语",
+    "num": 88,
+    "pages": [
+      "unita-1.html"
+    ]
+  },
   "u01-phrase-105": {
     "text": "il signore",
     "file": "audio/vol1/u01/phrase-105.mp3",
@@ -4070,6 +4719,17 @@
       "unita-1.html"
     ]
   },
+  "u01-phrase-114": {
+    "text": "comunicare in classe",
+    "file": "audio/vol1/u01/phrase-114.mp3",
+    "unit": 1,
+    "type": "phrase",
+    "type_zh": "其他短语",
+    "num": 114,
+    "pages": [
+      "unita-1.html"
+    ]
+  },
   "u01-phrase-124": {
     "text": "Alla prossima volta!",
     "file": "audio/vol1/u01/phrase-124.mp3",
@@ -4088,6 +4748,28 @@
     "type": "phrase",
     "type_zh": "其他短语",
     "num": 137,
+    "pages": [
+      "unita-1.html"
+    ]
+  },
+  "u01-phrase-139": {
+    "text": "gli aggettivi di nazionalità",
+    "file": "audio/vol1/u01/phrase-139.mp3",
+    "unit": 1,
+    "type": "phrase",
+    "type_zh": "其他短语",
+    "num": 139,
+    "pages": [
+      "unita-1.html"
+    ]
+  },
+  "u01-phrase-145": {
+    "text": "chiedere e dire il nome",
+    "file": "audio/vol1/u01/phrase-145.mp3",
+    "unit": 1,
+    "type": "phrase",
+    "type_zh": "其他短语",
+    "num": 145,
     "pages": [
       "unita-1.html"
     ]
@@ -4158,6 +4840,17 @@
       "unita-1.html"
     ]
   },
+  "u01-phrase-230": {
+    "text": "gli interrogativi come, di dove, qual",
+    "file": "audio/vol1/u01/phrase-230.mp3",
+    "unit": 1,
+    "type": "phrase",
+    "type_zh": "其他短语",
+    "num": 230,
+    "pages": [
+      "unita-1.html"
+    ]
+  },
   "u01-phrase-237": {
     "text": "si chiama",
     "file": "audio/vol1/u01/phrase-237.mp3",
@@ -4214,7 +4907,7 @@
     ]
   },
   "u01-phrase-255": {
-    "text": "Ci vediamo!",
+    "text": "Non ho capito!",
     "file": "audio/vol1/u01/phrase-255.mp3",
     "unit": 1,
     "type": "phrase",
@@ -4444,6 +5137,17 @@
       "unita-1.html"
     ]
   },
+  "u01-phrase-469": {
+    "text": "Come scusa? / Puoi ripetere, per favore?",
+    "file": "audio/vol1/u01/phrase-469.mp3",
+    "unit": 1,
+    "type": "phrase",
+    "type_zh": "其他短语",
+    "num": 469,
+    "pages": [
+      "unita-1.html"
+    ]
+  },
   "u01-phrase-489": {
     "text": "B: Piacere, Carlo De Giuli.",
     "file": "audio/vol1/u01/phrase-489.mp3",
@@ -4587,6 +5291,17 @@
       "unita-1.html"
     ]
   },
+  "u01-phrase-610": {
+    "text": "cenni su formale e informale",
+    "file": "audio/vol1/u01/phrase-610.mp3",
+    "unit": 1,
+    "type": "phrase",
+    "type_zh": "其他短语",
+    "num": 610,
+    "pages": [
+      "unita-1.html"
+    ]
+  },
   "u01-phrase-614": {
     "text": "la dottoressa",
     "file": "audio/vol1/u01/phrase-614.mp3",
@@ -4642,6 +5357,17 @@
       "unita-1.html"
     ]
   },
+  "u01-phrase-669": {
+    "text": "chiedere e dire il numero di telefono e l’indirizzo e-mail",
+    "file": "audio/vol1/u01/phrase-669.mp3",
+    "unit": 1,
+    "type": "phrase",
+    "type_zh": "其他短语",
+    "num": 669,
+    "pages": [
+      "unita-1.html"
+    ]
+  },
   "u01-phrase-671": {
     "text": "Mi chiamo...",
     "file": "audio/vol1/u01/phrase-671.mp3",
@@ -4649,6 +5375,17 @@
     "type": "phrase",
     "type_zh": "其他短语",
     "num": 671,
+    "pages": [
+      "unita-1.html"
+    ]
+  },
+  "u01-phrase-692": {
+    "text": "Come si dice ... in italiano?",
+    "file": "audio/vol1/u01/phrase-692.mp3",
+    "unit": 1,
+    "type": "phrase",
+    "type_zh": "其他短语",
+    "num": 692,
     "pages": [
       "unita-1.html"
     ]
@@ -4686,6 +5423,17 @@
       "unita-1.html"
     ]
   },
+  "u01-phrase-719": {
+    "text": "gli articoli determinativi il e la",
+    "file": "audio/vol1/u01/phrase-719.mp3",
+    "unit": 1,
+    "type": "phrase",
+    "type_zh": "其他短语",
+    "num": 719,
+    "pages": [
+      "unita-1.html"
+    ]
+  },
   "u01-phrase-788": {
     "text": "il numero",
     "file": "audio/vol1/u01/phrase-788.mp3",
@@ -4719,6 +5467,17 @@
       "unita-1.html"
     ]
   },
+  "u01-phrase-795": {
+    "text": "i suoni di c e g",
+    "file": "audio/vol1/u01/phrase-795.mp3",
+    "unit": 1,
+    "type": "phrase",
+    "type_zh": "其他短语",
+    "num": 795,
+    "pages": [
+      "unita-1.html"
+    ]
+  },
   "u01-phrase-803": {
     "text": "Qual è il tuo numero?",
     "file": "audio/vol1/u01/phrase-803.mp3",
@@ -4730,6 +5489,17 @@
       "unita-1.html"
     ]
   },
+  "u01-phrase-804": {
+    "text": "Come si scrive ... in italiano?",
+    "file": "audio/vol1/u01/phrase-804.mp3",
+    "unit": 1,
+    "type": "phrase",
+    "type_zh": "其他短语",
+    "num": 804,
+    "pages": [
+      "unita-1.html"
+    ]
+  },
   "u01-phrase-808": {
     "text": "i lunga",
     "file": "audio/vol1/u01/phrase-808.mp3",
@@ -4737,6 +5507,17 @@
     "type": "phrase",
     "type_zh": "其他短语",
     "num": 808,
+    "pages": [
+      "unita-1.html"
+    ]
+  },
+  "u01-phrase-811": {
+    "text": "le frasi per la classe",
+    "file": "audio/vol1/u01/phrase-811.mp3",
+    "unit": 1,
+    "type": "phrase",
+    "type_zh": "其他短语",
+    "num": 811,
     "pages": [
       "unita-1.html"
     ]
@@ -4840,6 +5621,17 @@
       "unita-1.html"
     ]
   },
+  "u01-phrase-936": {
+    "text": "Che cosa significa ...?",
+    "file": "audio/vol1/u01/phrase-936.mp3",
+    "unit": 1,
+    "type": "phrase",
+    "type_zh": "其他短语",
+    "num": 936,
+    "pages": [
+      "unita-1.html"
+    ]
+  },
   "u01-phrase-938": {
     "text": "No, è ucraina!",
     "file": "audio/vol1/u01/phrase-938.mp3",
@@ -4847,6 +5639,17 @@
     "type": "phrase",
     "type_zh": "其他短语",
     "num": 938,
+    "pages": [
+      "unita-1.html"
+    ]
+  },
+  "u01-phrase-942": {
+    "text": "i pronomi soggetto: io, tu, Lei",
+    "file": "audio/vol1/u01/phrase-942.mp3",
+    "unit": 1,
+    "type": "phrase",
+    "type_zh": "其他短语",
+    "num": 942,
     "pages": [
       "unita-1.html"
     ]
@@ -4869,6 +5672,28 @@
     "type": "phrase",
     "type_zh": "其他短语",
     "num": 979,
+    "pages": [
+      "unita-1.html"
+    ]
+  },
+  "u01-phrase-985": {
+    "text": "il presente di essere e chiamarsi (singolare)",
+    "file": "audio/vol1/u01/phrase-985.mp3",
+    "unit": 1,
+    "type": "phrase",
+    "type_zh": "其他短语",
+    "num": 985,
+    "pages": [
+      "unita-1.html"
+    ]
+  },
+  "u01-phrase-990": {
+    "text": "i numeri da 0 a 20",
+    "file": "audio/vol1/u01/phrase-990.mp3",
+    "unit": 1,
+    "type": "phrase",
+    "type_zh": "其他短语",
+    "num": 990,
     "pages": [
       "unita-1.html"
     ]
@@ -5412,8 +6237,19 @@
       "unita-1.html"
     ]
   },
+  "u01-vocab-216": {
+    "text": "l’alfabeto",
+    "file": "audio/vol1/u01/vocab-216.mp3",
+    "unit": 1,
+    "type": "vocab",
+    "type_zh": "词汇",
+    "num": 216,
+    "pages": [
+      "unita-1.html"
+    ]
+  },
   "u01-vocab-227": {
-    "text": "tre",
+    "text": "salutare",
     "file": "audio/vol1/u01/vocab-227.mp3",
     "unit": 1,
     "type": "vocab",
@@ -5533,6 +6369,17 @@
       "unita-1.html"
     ]
   },
+  "u01-vocab-331": {
+    "text": "svizzera",
+    "file": "audio/vol1/u01/vocab-331.mp3",
+    "unit": 1,
+    "type": "vocab",
+    "type_zh": "词汇",
+    "num": 331,
+    "pages": [
+      "unita-1.html"
+    ]
+  },
   "u01-vocab-339": {
     "text": "ho",
     "file": "audio/vol1/u01/vocab-339.mp3",
@@ -5540,6 +6387,39 @@
     "type": "vocab",
     "type_zh": "词汇",
     "num": 339,
+    "pages": [
+      "unita-1.html"
+    ]
+  },
+  "u01-vocab-345": {
+    "text": "svizzero",
+    "file": "audio/vol1/u01/vocab-345.mp3",
+    "unit": 1,
+    "type": "vocab",
+    "type_zh": "词汇",
+    "num": 345,
+    "pages": [
+      "unita-1.html"
+    ]
+  },
+  "u01-vocab-361": {
+    "text": "austriaca",
+    "file": "audio/vol1/u01/vocab-361.mp3",
+    "unit": 1,
+    "type": "vocab",
+    "type_zh": "词汇",
+    "num": 361,
+    "pages": [
+      "unita-1.html"
+    ]
+  },
+  "u01-vocab-375": {
+    "text": "austriaco",
+    "file": "audio/vol1/u01/vocab-375.mp3",
+    "unit": 1,
+    "type": "vocab",
+    "type_zh": "词汇",
+    "num": 375,
     "pages": [
       "unita-1.html"
     ]
@@ -5852,6 +6732,17 @@
       "unita-1.html"
     ]
   },
+  "u01-vocab-747": {
+    "text": "congedarsi",
+    "file": "audio/vol1/u01/vocab-747.mp3",
+    "unit": 1,
+    "type": "vocab",
+    "type_zh": "词汇",
+    "num": 747,
+    "pages": [
+      "unita-1.html"
+    ]
+  },
   "u01-vocab-767": {
     "text": "vi / vu",
     "file": "audio/vol1/u01/vocab-767.mp3",
@@ -6013,6 +6904,17 @@
     "type": "vocab",
     "type_zh": "词汇",
     "num": 930,
+    "pages": [
+      "unita-1.html"
+    ]
+  },
+  "u01-vocab-934": {
+    "text": "irlandese",
+    "file": "audio/vol1/u01/vocab-934.mp3",
+    "unit": 1,
+    "type": "vocab",
+    "type_zh": "词汇",
+    "num": 934,
     "pages": [
       "unita-1.html"
     ]
@@ -6413,6 +7315,17 @@
       "unita-2.html"
     ]
   },
+  "u02-phrase-043": {
+    "text": "i sostantivi (al singolare)",
+    "file": "audio/vol1/u02/phrase-043.mp3",
+    "unit": 2,
+    "type": "phrase",
+    "type_zh": "其他短语",
+    "num": 43,
+    "pages": [
+      "unita-2.html"
+    ]
+  },
   "u02-phrase-053": {
     "text": "fare il cuoco",
     "file": "audio/vol1/u02/phrase-053.mp3",
@@ -6545,6 +7458,17 @@
       "unita-2.html"
     ]
   },
+  "u02-phrase-152": {
+    "text": "fare domande personali e rispondere",
+    "file": "audio/vol1/u02/phrase-152.mp3",
+    "unit": 2,
+    "type": "phrase",
+    "type_zh": "其他短语",
+    "num": 152,
+    "pages": [
+      "unita-2.html"
+    ]
+  },
   "u02-phrase-165": {
     "text": "fare fotografie",
     "file": "audio/vol1/u02/phrase-165.mp3",
@@ -6662,6 +7586,28 @@
     "type": "phrase",
     "type_zh": "其他短语",
     "num": 215,
+    "pages": [
+      "unita-2.html"
+    ]
+  },
+  "u02-phrase-224": {
+    "text": "i verbi regolari in -are",
+    "file": "audio/vol1/u02/phrase-224.mp3",
+    "unit": 2,
+    "type": "phrase",
+    "type_zh": "其他短语",
+    "num": 224,
+    "pages": [
+      "unita-2.html"
+    ]
+  },
+  "u02-phrase-233": {
+    "text": "parlare delle conoscenze linguistiche",
+    "file": "audio/vol1/u02/phrase-233.mp3",
+    "unit": 2,
+    "type": "phrase",
+    "type_zh": "其他短语",
+    "num": 233,
     "pages": [
       "unita-2.html"
     ]
@@ -6875,6 +7821,28 @@
       "unita-2.html"
     ]
   },
+  "u02-phrase-358": {
+    "text": "le preposizioni a e in",
+    "file": "audio/vol1/u02/phrase-358.mp3",
+    "unit": 2,
+    "type": "phrase",
+    "type_zh": "其他短语",
+    "num": 358,
+    "pages": [
+      "unita-2.html"
+    ]
+  },
+  "u02-phrase-362": {
+    "text": "i numeri cardinali da 20 a 100",
+    "file": "audio/vol1/u02/phrase-362.mp3",
+    "unit": 2,
+    "type": "phrase",
+    "type_zh": "其他短语",
+    "num": 362,
+    "pages": [
+      "unita-2.html"
+    ]
+  },
   "u02-phrase-366": {
     "text": "Loro stanno a Milano.",
     "file": "audio/vol1/u02/phrase-366.mp3",
@@ -7062,6 +8030,28 @@
       "unita-2.html"
     ]
   },
+  "u02-phrase-434": {
+    "text": "esprimere dispiacere per qualcosa",
+    "file": "audio/vol1/u02/phrase-434.mp3",
+    "unit": 2,
+    "type": "phrase",
+    "type_zh": "其他短语",
+    "num": 434,
+    "pages": [
+      "unita-2.html"
+    ]
+  },
+  "u02-phrase-436": {
+    "text": "la negazione",
+    "file": "audio/vol1/u02/phrase-436.mp3",
+    "unit": 2,
+    "type": "phrase",
+    "type_zh": "其他短语",
+    "num": 436,
+    "pages": [
+      "unita-2.html"
+    ]
+  },
   "u02-phrase-437": {
     "text": "Sto a casa oggi.",
     "file": "audio/vol1/u02/phrase-437.mp3",
@@ -7085,7 +8075,7 @@
     ]
   },
   "u02-phrase-444": {
-    "text": "a scuola",
+    "text": "presentare qualcuno",
     "file": "audio/vol1/u02/phrase-444.mp3",
     "unit": 2,
     "type": "phrase",
@@ -7096,7 +8086,7 @@
     ]
   },
   "u02-phrase-445": {
-    "text": "un mio amico",
+    "text": "i nomi delle lingue e delle professioni",
     "file": "audio/vol1/u02/phrase-445.mp3",
     "unit": 2,
     "type": "phrase",
@@ -7168,6 +8158,17 @@
     "type": "phrase",
     "type_zh": "其他短语",
     "num": 485,
+    "pages": [
+      "unita-2.html"
+    ]
+  },
+  "u02-phrase-487": {
+    "text": "gli articoli indeterminativi",
+    "file": "audio/vol1/u02/phrase-487.mp3",
+    "unit": 2,
+    "type": "phrase",
+    "type_zh": "其他短语",
+    "num": 487,
     "pages": [
       "unita-2.html"
     ]
@@ -7249,6 +8250,17 @@
       "unita-2.html"
     ]
   },
+  "u02-phrase-510": {
+    "text": "l’intonazione enunciativa e interrogativa",
+    "file": "audio/vol1/u02/phrase-510.mp3",
+    "unit": 2,
+    "type": "phrase",
+    "type_zh": "其他短语",
+    "num": 510,
+    "pages": [
+      "unita-2.html"
+    ]
+  },
   "u02-phrase-516": {
     "text": "A: Benissimo, grazie.",
     "file": "audio/vol1/u02/phrase-516.mp3",
@@ -7326,6 +8338,17 @@
       "unita-2.html"
     ]
   },
+  "u02-phrase-541": {
+    "text": "gli interrogativi che, chi, dove, quanti",
+    "file": "audio/vol1/u02/phrase-541.mp3",
+    "unit": 2,
+    "type": "phrase",
+    "type_zh": "其他短语",
+    "num": 541,
+    "pages": [
+      "unita-2.html"
+    ]
+  },
   "u02-phrase-542": {
     "text": "Molto lieta",
     "file": "audio/vol1/u02/phrase-542.mp3",
@@ -7333,6 +8356,17 @@
     "type": "phrase",
     "type_zh": "其他短语",
     "num": 542,
+    "pages": [
+      "unita-2.html"
+    ]
+  },
+  "u02-phrase-547": {
+    "text": "questo / questa",
+    "file": "audio/vol1/u02/phrase-547.mp3",
+    "unit": 2,
+    "type": "phrase",
+    "type_zh": "其他短语",
+    "num": 547,
     "pages": [
       "unita-2.html"
     ]
@@ -7458,6 +8492,17 @@
       "unita-2.html"
     ]
   },
+  "u02-phrase-609": {
+    "text": "chiedere e dire l’età",
+    "file": "audio/vol1/u02/phrase-609.mp3",
+    "unit": 2,
+    "type": "phrase",
+    "type_zh": "其他短语",
+    "num": 609,
+    "pages": [
+      "unita-2.html"
+    ]
+  },
   "u02-phrase-611": {
     "text": "il tedesco",
     "file": "audio/vol1/u02/phrase-611.mp3",
@@ -7514,7 +8559,7 @@
     ]
   },
   "u02-phrase-637": {
-    "text": "il negozio",
+    "text": "iniziare una conversazione",
     "file": "audio/vol1/u02/phrase-637.mp3",
     "unit": 2,
     "type": "phrase",
@@ -7558,7 +8603,7 @@
     ]
   },
   "u02-phrase-665": {
-    "text": "Abito a Perugia.",
+    "text": "gli articoli determinativi (al singolare)",
     "file": "audio/vol1/u02/phrase-665.mp3",
     "unit": 2,
     "type": "phrase",
@@ -7601,6 +8646,17 @@
       "unita-2.html"
     ]
   },
+  "u02-phrase-690": {
+    "text": "i verbi essere, avere, fare, stare",
+    "file": "audio/vol1/u02/phrase-690.mp3",
+    "unit": 2,
+    "type": "phrase",
+    "type_zh": "其他短语",
+    "num": 690,
+    "pages": [
+      "unita-2.html"
+    ]
+  },
   "u02-phrase-692": {
     "text": "il portoghese",
     "file": "audio/vol1/u02/phrase-692.mp3",
@@ -7635,7 +8691,7 @@
     ]
   },
   "u02-phrase-722": {
-    "text": "B: Mi chiamo Karl.",
+    "text": "parlare della professione",
     "file": "audio/vol1/u02/phrase-722.mp3",
     "unit": 2,
     "type": "phrase",
@@ -7975,6 +9031,17 @@
       "unita-2.html"
     ]
   },
+  "u02-phrase-910": {
+    "text": "gli avverbi bene / male",
+    "file": "audio/vol1/u02/phrase-910.mp3",
+    "unit": 2,
+    "type": "phrase",
+    "type_zh": "其他短语",
+    "num": 910,
+    "pages": [
+      "unita-2.html"
+    ]
+  },
   "u02-phrase-912": {
     "text": "a lavoro",
     "file": "audio/vol1/u02/phrase-912.mp3",
@@ -8026,6 +9093,17 @@
     "type": "phrase",
     "type_zh": "其他短语",
     "num": 932,
+    "pages": [
+      "unita-2.html"
+    ]
+  },
+  "u02-phrase-933": {
+    "text": "il suono di s",
+    "file": "audio/vol1/u02/phrase-933.mp3",
+    "unit": 2,
+    "type": "phrase",
+    "type_zh": "其他短语",
+    "num": 933,
     "pages": [
       "unita-2.html"
     ]
@@ -9504,6 +10582,17 @@
       "unita-2.html"
     ]
   },
+  "u02-vocab-730": {
+    "text": "ringraziare",
+    "file": "audio/vol1/u02/vocab-730.mp3",
+    "unit": 2,
+    "type": "vocab",
+    "type_zh": "词汇",
+    "num": 730,
+    "pages": [
+      "unita-2.html"
+    ]
+  },
   "u02-vocab-732": {
     "text": "ventotto",
     "file": "audio/vol1/u02/vocab-732.mp3",
@@ -10308,7 +11397,7 @@
     ]
   },
   "u03-phrase-012": {
-    "text": "Voglio un caffè.",
+    "text": "il plurale dei sostantivi",
     "file": "audio/vol1/u03/phrase-012.mp3",
     "unit": 3,
     "type": "phrase",
@@ -10325,6 +11414,17 @@
     "type": "phrase",
     "type_zh": "其他短语",
     "num": 17,
+    "pages": [
+      "unita-3.html"
+    ]
+  },
+  "u03-phrase-022": {
+    "text": "bene / buono",
+    "file": "audio/vol1/u03/phrase-022.mp3",
+    "unit": 3,
+    "type": "phrase",
+    "type_zh": "其他短语",
+    "num": 22,
     "pages": [
       "unita-3.html"
     ]
@@ -10362,6 +11462,17 @@
       "unita-3.html"
     ]
   },
+  "u03-phrase-045": {
+    "text": "fare una prenotazione telefonica",
+    "file": "audio/vol1/u03/phrase-045.mp3",
+    "unit": 3,
+    "type": "phrase",
+    "type_zh": "其他短语",
+    "num": 45,
+    "pages": [
+      "unita-3.html"
+    ]
+  },
   "u03-phrase-047": {
     "text": "A: A che nome, prego?",
     "file": "audio/vol1/u03/phrase-047.mp3",
@@ -10391,6 +11502,17 @@
     "type": "phrase",
     "type_zh": "其他短语",
     "num": 68,
+    "pages": [
+      "unita-3.html"
+    ]
+  },
+  "u03-phrase-072": {
+    "text": "i verbi regolari in -ere",
+    "file": "audio/vol1/u03/phrase-072.mp3",
+    "unit": 3,
+    "type": "phrase",
+    "type_zh": "其他短语",
+    "num": 72,
     "pages": [
       "unita-3.html"
     ]
@@ -10461,6 +11583,17 @@
       "unita-3.html"
     ]
   },
+  "u03-phrase-121": {
+    "text": "cibo e bevande al bar",
+    "file": "audio/vol1/u03/phrase-121.mp3",
+    "unit": 3,
+    "type": "phrase",
+    "type_zh": "其他短语",
+    "num": 121,
+    "pages": [
+      "unita-3.html"
+    ]
+  },
   "u03-phrase-125": {
     "text": "B: Per quattro.",
     "file": "audio/vol1/u03/phrase-125.mp3",
@@ -10490,6 +11623,17 @@
     "type": "phrase",
     "type_zh": "其他短语",
     "num": 133,
+    "pages": [
+      "unita-3.html"
+    ]
+  },
+  "u03-phrase-135": {
+    "text": "chiedere il conto",
+    "file": "audio/vol1/u03/phrase-135.mp3",
+    "unit": 3,
+    "type": "phrase",
+    "type_zh": "其他短语",
+    "num": 135,
     "pages": [
       "unita-3.html"
     ]
@@ -10549,6 +11693,17 @@
       "unita-3.html"
     ]
   },
+  "u03-phrase-163": {
+    "text": "ordinare al bar e al ristorante",
+    "file": "audio/vol1/u03/phrase-163.mp3",
+    "unit": 3,
+    "type": "phrase",
+    "type_zh": "其他短语",
+    "num": 163,
+    "pages": [
+      "unita-3.html"
+    ]
+  },
   "u03-phrase-184": {
     "text": "Loro vogliono il conto.",
     "file": "audio/vol1/u03/phrase-184.mp3",
@@ -10561,7 +11716,7 @@
     ]
   },
   "u03-phrase-186": {
-    "text": "Per me...",
+    "text": "prenotare un tavolo",
     "file": "audio/vol1/u03/phrase-186.mp3",
     "unit": 3,
     "type": "phrase",
@@ -10688,6 +11843,17 @@
     "type": "phrase",
     "type_zh": "其他短语",
     "num": 319,
+    "pages": [
+      "unita-3.html"
+    ]
+  },
+  "u03-phrase-327": {
+    "text": "chiedere qualcosa che manca sul tavolo",
+    "file": "audio/vol1/u03/phrase-327.mp3",
+    "unit": 3,
+    "type": "phrase",
+    "type_zh": "其他短语",
+    "num": 327,
     "pages": [
       "unita-3.html"
     ]
@@ -11044,6 +12210,17 @@
       "unita-3.html"
     ]
   },
+  "u03-phrase-596": {
+    "text": "gli articoli determinativi",
+    "file": "audio/vol1/u03/phrase-596.mp3",
+    "unit": 3,
+    "type": "phrase",
+    "type_zh": "其他短语",
+    "num": 596,
+    "pages": [
+      "unita-3.html"
+    ]
+  },
   "u03-phrase-611": {
     "text": "Ragazzo: Mezza minerale, per piacere.",
     "file": "audio/vol1/u03/phrase-611.mp3",
@@ -11051,6 +12228,17 @@
     "type": "phrase",
     "type_zh": "其他短语",
     "num": 611,
+    "pages": [
+      "unita-3.html"
+    ]
+  },
+  "u03-phrase-612": {
+    "text": "fare una richiesta gentile",
+    "file": "audio/vol1/u03/phrase-612.mp3",
+    "unit": 3,
+    "type": "phrase",
+    "type_zh": "其他短语",
+    "num": 612,
     "pages": [
       "unita-3.html"
     ]
@@ -11106,6 +12294,17 @@
     "type": "phrase",
     "type_zh": "其他短语",
     "num": 650,
+    "pages": [
+      "unita-3.html"
+    ]
+  },
+  "u03-phrase-652": {
+    "text": "i verbi volere e preferire",
+    "file": "audio/vol1/u03/phrase-652.mp3",
+    "unit": 3,
+    "type": "phrase",
+    "type_zh": "其他短语",
+    "num": 652,
     "pages": [
       "unita-3.html"
     ]
@@ -11275,6 +12474,17 @@
       "unita-3.html"
     ]
   },
+  "u03-phrase-795": {
+    "text": "i suoni di c e g",
+    "file": "audio/vol1/u03/phrase-795.mp3",
+    "unit": 3,
+    "type": "phrase",
+    "type_zh": "其他短语",
+    "num": 795,
+    "pages": [
+      "unita-3.html"
+    ]
+  },
   "u03-phrase-796": {
     "text": "A: Va bene, tengo.",
     "file": "audio/vol1/u03/phrase-796.mp3",
@@ -11297,6 +12507,17 @@
       "unita-3.html"
     ]
   },
+  "u03-phrase-812": {
+    "text": "il menù e gli oggetti della tavola",
+    "file": "audio/vol1/u03/phrase-812.mp3",
+    "unit": 3,
+    "type": "phrase",
+    "type_zh": "其他短语",
+    "num": 812,
+    "pages": [
+      "unita-3.html"
+    ]
+  },
   "u03-phrase-818": {
     "text": "il secondo (piatto)",
     "file": "audio/vol1/u03/phrase-818.mp3",
@@ -11315,6 +12536,17 @@
     "type": "phrase",
     "type_zh": "其他短语",
     "num": 825,
+    "pages": [
+      "unita-3.html"
+    ]
+  },
+  "u03-phrase-855": {
+    "text": "fare lo spelling",
+    "file": "audio/vol1/u03/phrase-855.mp3",
+    "unit": 3,
+    "type": "phrase",
+    "type_zh": "其他短语",
+    "num": 855,
     "pages": [
       "unita-3.html"
     ]
@@ -11462,6 +12694,17 @@
       "unita-3.html"
     ]
   },
+  "u03-phrase-954": {
+    "text": "gli interrogativi (che) cosa, quali, quante",
+    "file": "audio/vol1/u03/phrase-954.mp3",
+    "unit": 3,
+    "type": "phrase",
+    "type_zh": "其他短语",
+    "num": 954,
+    "pages": [
+      "unita-3.html"
+    ]
+  },
   "u03-phrase-969": {
     "text": "Cameriere: E da bere?",
     "file": "audio/vol1/u03/phrase-969.mp3",
@@ -11469,6 +12712,17 @@
     "type": "phrase",
     "type_zh": "其他短语",
     "num": 969,
+    "pages": [
+      "unita-3.html"
+    ]
+  },
+  "u03-phrase-976": {
+    "text": "chiamare l’attenzione",
+    "file": "audio/vol1/u03/phrase-976.mp3",
+    "unit": 3,
+    "type": "phrase",
+    "type_zh": "其他短语",
+    "num": 976,
     "pages": [
       "unita-3.html"
     ]
@@ -12529,6 +13783,17 @@
       "unita-4.html"
     ]
   },
+  "u04-phrase-040": {
+    "text": "chiedere e dire l’ora",
+    "file": "audio/vol1/u04/phrase-040.mp3",
+    "unit": 4,
+    "type": "phrase",
+    "type_zh": "其他短语",
+    "num": 40,
+    "pages": [
+      "unita-4.html"
+    ]
+  },
   "u04-phrase-041": {
     "text": "A: Ti piace la cucina italiana?",
     "file": "audio/vol1/u04/phrase-041.mp3",
@@ -12562,6 +13827,17 @@
       "unita-4.html"
     ]
   },
+  "u04-phrase-085": {
+    "text": "i pronomi indiretti singolari con il verbo piacere",
+    "file": "audio/vol1/u04/phrase-085.mp3",
+    "unit": 4,
+    "type": "phrase",
+    "type_zh": "其他短语",
+    "num": 85,
+    "pages": [
+      "unita-4.html"
+    ]
+  },
   "u04-phrase-088": {
     "text": "Vi piace l'Italia?",
     "file": "audio/vol1/u04/phrase-088.mp3",
@@ -12569,6 +13845,17 @@
     "type": "phrase",
     "type_zh": "其他短语",
     "num": 88,
+    "pages": [
+      "unita-4.html"
+    ]
+  },
+  "u04-phrase-091": {
+    "text": "le forme anche / neanche",
+    "file": "audio/vol1/u04/phrase-091.mp3",
+    "unit": 4,
+    "type": "phrase",
+    "type_zh": "其他短语",
+    "num": 91,
     "pages": [
       "unita-4.html"
     ]
@@ -12640,7 +13927,7 @@
     ]
   },
   "u04-phrase-165": {
-    "text": "fare fotografie",
+    "text": "l’interrogativo perché",
     "file": "audio/vol1/u04/phrase-165.mp3",
     "unit": 4,
     "type": "phrase",
@@ -12771,6 +14058,17 @@
       "unita-4.html"
     ]
   },
+  "u04-phrase-266": {
+    "text": "parlare della frequenza con cui si fa qualcosa",
+    "file": "audio/vol1/u04/phrase-266.mp3",
+    "unit": 4,
+    "type": "phrase",
+    "type_zh": "其他短语",
+    "num": 266,
+    "pages": [
+      "unita-4.html"
+    ]
+  },
   "u04-phrase-272": {
     "text": "Vi piace la musica rock?",
     "file": "audio/vol1/u04/phrase-272.mp3",
@@ -12816,7 +14114,7 @@
     ]
   },
   "u04-phrase-316": {
-    "text": "Esco con gli amici.",
+    "text": "parlare del tempo libero",
     "file": "audio/vol1/u04/phrase-316.mp3",
     "unit": 4,
     "type": "phrase",
@@ -12877,6 +14175,17 @@
     "type": "phrase",
     "type_zh": "其他短语",
     "num": 349,
+    "pages": [
+      "unita-4.html"
+    ]
+  },
+  "u04-phrase-365": {
+    "text": "i verbi andare, giocare, leggere, uscire",
+    "file": "audio/vol1/u04/phrase-365.mp3",
+    "unit": 4,
+    "type": "phrase",
+    "type_zh": "其他短语",
+    "num": 365,
     "pages": [
       "unita-4.html"
     ]
@@ -12969,6 +14278,17 @@
       "unita-4.html"
     ]
   },
+  "u04-phrase-469": {
+    "text": "le doppie di f, l, m, n, s, v",
+    "file": "audio/vol1/u04/phrase-469.mp3",
+    "unit": 4,
+    "type": "phrase",
+    "type_zh": "其他短语",
+    "num": 469,
+    "pages": [
+      "unita-4.html"
+    ]
+  },
   "u04-phrase-473": {
     "text": "A: Scusi, che ora è?",
     "file": "audio/vol1/u04/phrase-473.mp3",
@@ -12976,6 +14296,17 @@
     "type": "phrase",
     "type_zh": "其他短语",
     "num": 473,
+    "pages": [
+      "unita-4.html"
+    ]
+  },
+  "u04-phrase-487": {
+    "text": "parlare di gusti e preferenze",
+    "file": "audio/vol1/u04/phrase-487.mp3",
+    "unit": 4,
+    "type": "phrase",
+    "type_zh": "其他短语",
+    "num": 487,
     "pages": [
       "unita-4.html"
     ]
@@ -13068,6 +14399,17 @@
       "unita-4.html"
     ]
   },
+  "u04-phrase-589": {
+    "text": "le attività del tempo libero",
+    "file": "audio/vol1/u04/phrase-589.mp3",
+    "unit": 4,
+    "type": "phrase",
+    "type_zh": "其他短语",
+    "num": 589,
+    "pages": [
+      "unita-4.html"
+    ]
+  },
   "u04-phrase-590": {
     "text": "A: Non mi piace il calcio.",
     "file": "audio/vol1/u04/phrase-590.mp3",
@@ -13108,6 +14450,28 @@
     "type": "phrase",
     "type_zh": "其他短语",
     "num": 641,
+    "pages": [
+      "unita-4.html"
+    ]
+  },
+  "u04-phrase-648": {
+    "text": "gli avverbi di frequenza: di solito, sempre, spesso, qualche volta, non… mai",
+    "file": "audio/vol1/u04/phrase-648.mp3",
+    "unit": 4,
+    "type": "phrase",
+    "type_zh": "其他短语",
+    "num": 648,
+    "pages": [
+      "unita-4.html"
+    ]
+  },
+  "u04-phrase-660": {
+    "text": "mi piace / mi piacciono",
+    "file": "audio/vol1/u04/phrase-660.mp3",
+    "unit": 4,
+    "type": "phrase",
+    "type_zh": "其他短语",
+    "num": 660,
     "pages": [
       "unita-4.html"
     ]
@@ -13189,6 +14553,17 @@
       "unita-4.html"
     ]
   },
+  "u04-phrase-743": {
+    "text": "i giorni della settimana e le ore",
+    "file": "audio/vol1/u04/phrase-743.mp3",
+    "unit": 4,
+    "type": "phrase",
+    "type_zh": "其他短语",
+    "num": 743,
+    "pages": [
+      "unita-4.html"
+    ]
+  },
   "u04-phrase-747": {
     "text": "Sono le tre.",
     "file": "audio/vol1/u04/phrase-747.mp3",
@@ -13218,6 +14593,17 @@
     "type": "phrase",
     "type_zh": "其他短语",
     "num": 759,
+    "pages": [
+      "unita-4.html"
+    ]
+  },
+  "u04-phrase-765": {
+    "text": "esprimere accordo e disaccordo",
+    "file": "audio/vol1/u04/phrase-765.mp3",
+    "unit": 4,
+    "type": "phrase",
+    "type_zh": "其他短语",
+    "num": 765,
     "pages": [
       "unita-4.html"
     ]
@@ -13343,6 +14729,17 @@
       "unita-4.html"
     ]
   },
+  "u04-phrase-860": {
+    "text": "le preposizioni in, a, con",
+    "file": "audio/vol1/u04/phrase-860.mp3",
+    "unit": 4,
+    "type": "phrase",
+    "type_zh": "其他短语",
+    "num": 860,
+    "pages": [
+      "unita-4.html"
+    ]
+  },
   "u04-phrase-866": {
     "text": "B: Sì, moltissimo!",
     "file": "audio/vol1/u04/phrase-866.mp3",
@@ -13405,6 +14802,17 @@
     "type": "phrase",
     "type_zh": "其他短语",
     "num": 905,
+    "pages": [
+      "unita-4.html"
+    ]
+  },
+  "u04-phrase-919": {
+    "text": "i verbi regolari in -ire",
+    "file": "audio/vol1/u04/phrase-919.mp3",
+    "unit": 4,
+    "type": "phrase",
+    "type_zh": "其他短语",
+    "num": 919,
     "pages": [
       "unita-4.html"
     ]
@@ -14729,6 +16137,17 @@
       "unita-5.html"
     ]
   },
+  "u05-phrase-118": {
+    "text": "prendere e dare informazioni",
+    "file": "audio/vol1/u05/phrase-118.mp3",
+    "unit": 5,
+    "type": "phrase",
+    "type_zh": "其他短语",
+    "num": 118,
+    "pages": [
+      "unita-5.html"
+    ]
+  },
   "u05-phrase-123": {
     "text": "il garage",
     "file": "audio/vol1/u05/phrase-123.mp3",
@@ -14850,6 +16269,17 @@
       "unita-5.html"
     ]
   },
+  "u05-phrase-264": {
+    "text": "le doppie di b, c, d, g, p, t, z",
+    "file": "audio/vol1/u05/phrase-264.mp3",
+    "unit": 5,
+    "type": "phrase",
+    "type_zh": "其他短语",
+    "num": 264,
+    "pages": [
+      "unita-5.html"
+    ]
+  },
   "u05-phrase-265": {
     "text": "la receptionist",
     "file": "audio/vol1/u05/phrase-265.mp3",
@@ -14868,6 +16298,17 @@
     "type": "phrase",
     "type_zh": "其他短语",
     "num": 270,
+    "pages": [
+      "unita-5.html"
+    ]
+  },
+  "u05-phrase-285": {
+    "text": "parlare dell’arredamento di una stanza",
+    "file": "audio/vol1/u05/phrase-285.mp3",
+    "unit": 5,
+    "type": "phrase",
+    "type_zh": "其他短语",
+    "num": 285,
     "pages": [
       "unita-5.html"
     ]
@@ -14949,6 +16390,17 @@
       "unita-5.html"
     ]
   },
+  "u05-phrase-333": {
+    "text": "chiedere e dire il prezzo di una camera",
+    "file": "audio/vol1/u05/phrase-333.mp3",
+    "unit": 5,
+    "type": "phrase",
+    "type_zh": "其他短语",
+    "num": 333,
+    "pages": [
+      "unita-5.html"
+    ]
+  },
   "u05-phrase-338": {
     "text": "Veniamo da Roma.",
     "file": "audio/vol1/u05/phrase-338.mp3",
@@ -14956,6 +16408,17 @@
     "type": "phrase",
     "type_zh": "其他短语",
     "num": 338,
+    "pages": [
+      "unita-5.html"
+    ]
+  },
+  "u05-phrase-344": {
+    "text": "informarsi sull’eventuale presenza di oggetti",
+    "file": "audio/vol1/u05/phrase-344.mp3",
+    "unit": 5,
+    "type": "phrase",
+    "type_zh": "其他短语",
+    "num": 344,
     "pages": [
       "unita-5.html"
     ]
@@ -14989,6 +16452,17 @@
     "type": "phrase",
     "type_zh": "其他短语",
     "num": 374,
+    "pages": [
+      "unita-5.html"
+    ]
+  },
+  "u05-phrase-376": {
+    "text": "c’è / ci sono",
+    "file": "audio/vol1/u05/phrase-376.mp3",
+    "unit": 5,
+    "type": "phrase",
+    "type_zh": "其他短语",
+    "num": 376,
     "pages": [
       "unita-5.html"
     ]
@@ -15092,6 +16566,17 @@
       "unita-5.html"
     ]
   },
+  "u05-phrase-442": {
+    "text": "le stanze e gli oggetti della casa",
+    "file": "audio/vol1/u05/phrase-442.mp3",
+    "unit": 5,
+    "type": "phrase",
+    "type_zh": "其他短语",
+    "num": 442,
+    "pages": [
+      "unita-5.html"
+    ]
+  },
   "u05-phrase-465": {
     "text": "Posso avere un cuscino?",
     "file": "audio/vol1/u05/phrase-465.mp3",
@@ -15132,6 +16617,17 @@
     "type": "phrase",
     "type_zh": "其他短语",
     "num": 498,
+    "pages": [
+      "unita-5.html"
+    ]
+  },
+  "u05-phrase-505": {
+    "text": "prendere in affitto un alloggio",
+    "file": "audio/vol1/u05/phrase-505.mp3",
+    "unit": 5,
+    "type": "phrase",
+    "type_zh": "其他短语",
+    "num": 505,
     "pages": [
       "unita-5.html"
     ]
@@ -15213,6 +16709,17 @@
       "unita-5.html"
     ]
   },
+  "u05-phrase-563": {
+    "text": "prenotare una camera d’albergo",
+    "file": "audio/vol1/u05/phrase-563.mp3",
+    "unit": 5,
+    "type": "phrase",
+    "type_zh": "其他短语",
+    "num": 563,
+    "pages": [
+      "unita-5.html"
+    ]
+  },
   "u05-phrase-565": {
     "text": "Vado al bar. (= a + il)",
     "file": "audio/vol1/u05/phrase-565.mp3",
@@ -15220,6 +16727,17 @@
     "type": "phrase",
     "type_zh": "其他短语",
     "num": 565,
+    "pages": [
+      "unita-5.html"
+    ]
+  },
+  "u05-phrase-570": {
+    "text": "i mesi e la data",
+    "file": "audio/vol1/u05/phrase-570.mp3",
+    "unit": 5,
+    "type": "phrase",
+    "type_zh": "其他短语",
+    "num": 570,
     "pages": [
       "unita-5.html"
     ]
@@ -15253,6 +16771,17 @@
     "type": "phrase",
     "type_zh": "其他短语",
     "num": 587,
+    "pages": [
+      "unita-5.html"
+    ]
+  },
+  "u05-phrase-601": {
+    "text": "i numeri cardinali dopo 100",
+    "file": "audio/vol1/u05/phrase-601.mp3",
+    "unit": 5,
+    "type": "phrase",
+    "type_zh": "其他短语",
+    "num": 601,
     "pages": [
       "unita-5.html"
     ]
@@ -15312,6 +16841,17 @@
       "unita-5.html"
     ]
   },
+  "u05-phrase-669": {
+    "text": "motivare una scelta",
+    "file": "audio/vol1/u05/phrase-669.mp3",
+    "unit": 5,
+    "type": "phrase",
+    "type_zh": "其他短语",
+    "num": 669,
+    "pages": [
+      "unita-5.html"
+    ]
+  },
   "u05-phrase-687": {
     "text": "Vieni con me?",
     "file": "audio/vol1/u05/phrase-687.mp3",
@@ -15330,6 +16870,17 @@
     "type": "phrase",
     "type_zh": "其他短语",
     "num": 689,
+    "pages": [
+      "unita-5.html"
+    ]
+  },
+  "u05-phrase-693": {
+    "text": "le preposizioni di tempo da… a",
+    "file": "audio/vol1/u05/phrase-693.mp3",
+    "unit": 5,
+    "type": "phrase",
+    "type_zh": "其他短语",
+    "num": 693,
     "pages": [
       "unita-5.html"
     ]
@@ -15411,6 +16962,28 @@
       "unita-5.html"
     ]
   },
+  "u05-phrase-735": {
+    "text": "i verbi potere e venire",
+    "file": "audio/vol1/u05/phrase-735.mp3",
+    "unit": 5,
+    "type": "phrase",
+    "type_zh": "其他短语",
+    "num": 735,
+    "pages": [
+      "unita-5.html"
+    ]
+  },
+  "u05-phrase-743": {
+    "text": "i vari tipi di alloggio per le vacanze",
+    "file": "audio/vol1/u05/phrase-743.mp3",
+    "unit": 5,
+    "type": "phrase",
+    "type_zh": "其他短语",
+    "num": 743,
+    "pages": [
+      "unita-5.html"
+    ]
+  },
   "u05-phrase-747": {
     "text": "A: A che nome?",
     "file": "audio/vol1/u05/phrase-747.mp3",
@@ -15455,6 +17028,17 @@
       "unita-5.html"
     ]
   },
+  "u05-phrase-810": {
+    "text": "descrivere un appartamento",
+    "file": "audio/vol1/u05/phrase-810.mp3",
+    "unit": 5,
+    "type": "phrase",
+    "type_zh": "其他短语",
+    "num": 810,
+    "pages": [
+      "unita-5.html"
+    ]
+  },
   "u05-phrase-811": {
     "text": "Ci sono gli asciugamani?",
     "file": "audio/vol1/u05/phrase-811.mp3",
@@ -15467,7 +17051,7 @@
     ]
   },
   "u05-phrase-824": {
-    "text": "B: Va bene.",
+    "text": "i numeri ordinali",
     "file": "audio/vol1/u05/phrase-824.mp3",
     "unit": 5,
     "type": "phrase",
@@ -15565,6 +17149,17 @@
       "unita-5.html"
     ]
   },
+  "u05-phrase-894": {
+    "text": "le preposizioni articolate",
+    "file": "audio/vol1/u05/phrase-894.mp3",
+    "unit": 5,
+    "type": "phrase",
+    "type_zh": "其他短语",
+    "num": 894,
+    "pages": [
+      "unita-5.html"
+    ]
+  },
   "u05-phrase-906": {
     "text": "la presa",
     "file": "audio/vol1/u05/phrase-906.mp3",
@@ -15638,6 +17233,17 @@
     "type": "phrase",
     "type_zh": "其他短语",
     "num": 976,
+    "pages": [
+      "unita-5.html"
+    ]
+  },
+  "u05-phrase-978": {
+    "text": "l’interrogativo quanto",
+    "file": "audio/vol1/u05/phrase-978.mp3",
+    "unit": 5,
+    "type": "phrase",
+    "type_zh": "其他短语",
+    "num": 978,
     "pages": [
       "unita-5.html"
     ]
@@ -16126,6 +17732,17 @@
       "unita-5.html"
     ]
   },
+  "u05-vocab-896": {
+    "text": "lamentarsi",
+    "file": "audio/vol1/u05/vocab-896.mp3",
+    "unit": 5,
+    "type": "vocab",
+    "type_zh": "词汇",
+    "num": 896,
+    "pages": [
+      "unita-5.html"
+    ]
+  },
   "u05-vocab-963": {
     "text": "primo",
     "file": "audio/vol1/u05/vocab-963.mp3",
@@ -16357,6 +17974,17 @@
       "unita-6.html"
     ]
   },
+  "u06-phrase-009": {
+    "text": "gli aggettivi possessivi",
+    "file": "audio/vol1/u06/phrase-009.mp3",
+    "unit": 6,
+    "type": "phrase",
+    "type_zh": "其他短语",
+    "num": 9,
+    "pages": [
+      "unita-6.html"
+    ]
+  },
   "u06-phrase-012": {
     "text": "Scusi, dov'è...?",
     "file": "audio/vol1/u06/phrase-012.mp3",
@@ -16434,6 +18062,17 @@
       "unita-6.html"
     ]
   },
+  "u06-phrase-055": {
+    "text": "le azioni quotidiane e le abitudini",
+    "file": "audio/vol1/u06/phrase-055.mp3",
+    "unit": 6,
+    "type": "phrase",
+    "type_zh": "其他短语",
+    "num": 55,
+    "pages": [
+      "unita-6.html"
+    ]
+  },
   "u06-phrase-076": {
     "text": "Scusi tanto.",
     "file": "audio/vol1/u06/phrase-076.mp3",
@@ -16441,6 +18080,17 @@
     "type": "phrase",
     "type_zh": "其他短语",
     "num": 76,
+    "pages": [
+      "unita-6.html"
+    ]
+  },
+  "u06-phrase-080": {
+    "text": "parlare degli orari lavorativi, di una giornata tipo e delle abitudini",
+    "file": "audio/vol1/u06/phrase-080.mp3",
+    "unit": 6,
+    "type": "phrase",
+    "type_zh": "其他短语",
+    "num": 80,
     "pages": [
       "unita-6.html"
     ]
@@ -16555,8 +18205,19 @@
       "unita-6.html"
     ]
   },
+  "u06-phrase-161": {
+    "text": "brindare, fare gli auguri e rispondere",
+    "file": "audio/vol1/u06/phrase-161.mp3",
+    "unit": 6,
+    "type": "phrase",
+    "type_zh": "其他短语",
+    "num": 161,
+    "pages": [
+      "unita-6.html"
+    ]
+  },
   "u06-phrase-165": {
-    "text": "Al semaforo...",
+    "text": "definire i giorni e gli orari di uno o più eventi",
     "file": "audio/vol1/u06/phrase-165.mp3",
     "unit": 6,
     "type": "phrase",
@@ -16665,6 +18326,17 @@
       "unita-6.html"
     ]
   },
+  "u06-phrase-214": {
+    "text": "esprimere possesso",
+    "file": "audio/vol1/u06/phrase-214.mp3",
+    "unit": 6,
+    "type": "phrase",
+    "type_zh": "其他短语",
+    "num": 214,
+    "pages": [
+      "unita-6.html"
+    ]
+  },
   "u06-phrase-235": {
     "text": "la biblioteca",
     "file": "audio/vol1/u06/phrase-235.mp3",
@@ -16705,6 +18377,17 @@
     "type": "phrase",
     "type_zh": "其他短语",
     "num": 316,
+    "pages": [
+      "unita-6.html"
+    ]
+  },
+  "u06-phrase-335": {
+    "text": "modi di dire con il verbo fare",
+    "file": "audio/vol1/u06/phrase-335.mp3",
+    "unit": 6,
+    "type": "phrase",
+    "type_zh": "其他短语",
+    "num": 335,
     "pages": [
       "unita-6.html"
     ]
@@ -16804,6 +18487,17 @@
     "type": "phrase",
     "type_zh": "其他短语",
     "num": 415,
+    "pages": [
+      "unita-6.html"
+    ]
+  },
+  "u06-phrase-429": {
+    "text": "gli avverbi di tempo e di frequenza",
+    "file": "audio/vol1/u06/phrase-429.mp3",
+    "unit": 6,
+    "type": "phrase",
+    "type_zh": "其他短语",
+    "num": 429,
     "pages": [
       "unita-6.html"
     ]
@@ -16973,6 +18667,17 @@
       "unita-6.html"
     ]
   },
+  "u06-phrase-541": {
+    "text": "i suoni di gh, gu, ch, qu",
+    "file": "audio/vol1/u06/phrase-541.mp3",
+    "unit": 6,
+    "type": "phrase",
+    "type_zh": "其他短语",
+    "num": 541,
+    "pages": [
+      "unita-6.html"
+    ]
+  },
   "u06-phrase-552": {
     "text": "la scuola",
     "file": "audio/vol1/u06/phrase-552.mp3",
@@ -16980,6 +18685,17 @@
     "type": "phrase",
     "type_zh": "其他短语",
     "num": 552,
+    "pages": [
+      "unita-6.html"
+    ]
+  },
+  "u06-phrase-556": {
+    "text": "espressioni di tempo con giorni della settimana, parti della giornata, mesi, ore",
+    "file": "audio/vol1/u06/phrase-556.mp3",
+    "unit": 6,
+    "type": "phrase",
+    "type_zh": "其他短语",
+    "num": 556,
     "pages": [
       "unita-6.html"
     ]
@@ -17018,7 +18734,7 @@
     ]
   },
   "u06-phrase-585": {
-    "text": "il turista",
+    "text": "i verbi riflessivi",
     "file": "audio/vol1/u06/phrase-585.mp3",
     "unit": 6,
     "type": "phrase",
@@ -17046,6 +18762,17 @@
     "type": "phrase",
     "type_zh": "其他短语",
     "num": 592,
+    "pages": [
+      "unita-6.html"
+    ]
+  },
+  "u06-phrase-598": {
+    "text": "indicare la frequenza di un’azione",
+    "file": "audio/vol1/u06/phrase-598.mp3",
+    "unit": 6,
+    "type": "phrase",
+    "type_zh": "其他短语",
+    "num": 598,
     "pages": [
       "unita-6.html"
     ]
@@ -17365,6 +19092,17 @@
     "type": "phrase",
     "type_zh": "其他短语",
     "num": 849,
+    "pages": [
+      "unita-6.html"
+    ]
+  },
+  "u06-phrase-850": {
+    "text": "le festività in Italia",
+    "file": "audio/vol1/u06/phrase-850.mp3",
+    "unit": 6,
+    "type": "phrase",
+    "type_zh": "其他短语",
+    "num": 850,
     "pages": [
       "unita-6.html"
     ]
@@ -18283,7 +20021,7 @@
     ]
   },
   "u07-phrase-017": {
-    "text": "Ho dormito tutta la notte",
+    "text": "descrivere un percorso",
     "file": "audio/vol1/u07/phrase-017.mp3",
     "unit": 7,
     "type": "phrase",
@@ -18322,6 +20060,28 @@
     "type": "phrase",
     "type_zh": "其他短语",
     "num": 53,
+    "pages": [
+      "unita-7.html"
+    ]
+  },
+  "u07-phrase-060": {
+    "text": "i verbi dovere, potere, volere",
+    "file": "audio/vol1/u07/phrase-060.mp3",
+    "unit": 7,
+    "type": "phrase",
+    "type_zh": "其他短语",
+    "num": 60,
+    "pages": [
+      "unita-7.html"
+    ]
+  },
+  "u07-phrase-062": {
+    "text": "la concordanza aggettivo-sostantivo",
+    "file": "audio/vol1/u07/phrase-062.mp3",
+    "unit": 7,
+    "type": "phrase",
+    "type_zh": "其他短语",
+    "num": 62,
     "pages": [
       "unita-7.html"
     ]
@@ -18447,6 +20207,17 @@
       "unita-7.html"
     ]
   },
+  "u07-phrase-148": {
+    "text": "c’è un…? / dov’è il…?",
+    "file": "audio/vol1/u07/phrase-148.mp3",
+    "unit": 7,
+    "type": "phrase",
+    "type_zh": "其他短语",
+    "num": 148,
+    "pages": [
+      "unita-7.html"
+    ]
+  },
   "u07-phrase-165": {
     "text": "È bello.",
     "file": "audio/vol1/u07/phrase-165.mp3",
@@ -18487,6 +20258,17 @@
     "type": "phrase",
     "type_zh": "其他短语",
     "num": 188,
+    "pages": [
+      "unita-7.html"
+    ]
+  },
+  "u07-phrase-192": {
+    "text": "l’orario (a che ora…?)",
+    "file": "audio/vol1/u07/phrase-192.mp3",
+    "unit": 7,
+    "type": "phrase",
+    "type_zh": "其他短语",
+    "num": 192,
     "pages": [
       "unita-7.html"
     ]
@@ -18601,6 +20383,17 @@
       "unita-7.html"
     ]
   },
+  "u07-phrase-324": {
+    "text": "i suoni di sc e sch",
+    "file": "audio/vol1/u07/phrase-324.mp3",
+    "unit": 7,
+    "type": "phrase",
+    "type_zh": "其他短语",
+    "num": 324,
+    "pages": [
+      "unita-7.html"
+    ]
+  },
   "u07-phrase-331": {
     "text": "ieri notte",
     "file": "audio/vol1/u07/phrase-331.mp3",
@@ -18696,6 +20489,17 @@
     "type": "phrase",
     "type_zh": "其他短语",
     "num": 410,
+    "pages": [
+      "unita-7.html"
+    ]
+  },
+  "u07-phrase-411": {
+    "text": "indirizzare qualcuno ad altre persone",
+    "file": "audio/vol1/u07/phrase-411.mp3",
+    "unit": 7,
+    "type": "phrase",
+    "type_zh": "其他短语",
+    "num": 411,
     "pages": [
       "unita-7.html"
     ]
@@ -18800,7 +20604,7 @@
     ]
   },
   "u07-phrase-457": {
-    "text": "Ho mangiato tutta la pizza",
+    "text": "i partitivi al plurale",
     "file": "audio/vol1/u07/phrase-457.mp3",
     "unit": 7,
     "type": "phrase",
@@ -18839,6 +20643,17 @@
     "type": "phrase",
     "type_zh": "其他短语",
     "num": 490,
+    "pages": [
+      "unita-7.html"
+    ]
+  },
+  "u07-phrase-491": {
+    "text": "ci e il verbo andare",
+    "file": "audio/vol1/u07/phrase-491.mp3",
+    "unit": 7,
+    "type": "phrase",
+    "type_zh": "其他短语",
+    "num": 491,
     "pages": [
       "unita-7.html"
     ]
@@ -19086,7 +20901,7 @@
     ]
   },
   "u07-phrase-707": {
-    "text": "tutti i giorni",
+    "text": "l’avverbio e l’aggettivo molto",
     "file": "audio/vol1/u07/phrase-707.mp3",
     "unit": 7,
     "type": "phrase",
@@ -19103,6 +20918,17 @@
     "type": "phrase",
     "type_zh": "其他短语",
     "num": 712,
+    "pages": [
+      "unita-7.html"
+    ]
+  },
+  "u07-phrase-723": {
+    "text": "chiedere un’informazione e reagire",
+    "file": "audio/vol1/u07/phrase-723.mp3",
+    "unit": 7,
+    "type": "phrase",
+    "type_zh": "其他短语",
+    "num": 723,
     "pages": [
       "unita-7.html"
     ]
@@ -19136,6 +20962,17 @@
     "type": "phrase",
     "type_zh": "其他短语",
     "num": 749,
+    "pages": [
+      "unita-7.html"
+    ]
+  },
+  "u07-phrase-756": {
+    "text": "indicazioni di luogo",
+    "file": "audio/vol1/u07/phrase-756.mp3",
+    "unit": 7,
+    "type": "phrase",
+    "type_zh": "其他短语",
+    "num": 756,
     "pages": [
       "unita-7.html"
     ]
@@ -19174,7 +21011,7 @@
     ]
   },
   "u07-phrase-776": {
-    "text": "siete andati",
+    "text": "descrivere un luogo",
     "file": "audio/vol1/u07/phrase-776.mp3",
     "unit": 7,
     "type": "phrase",
@@ -19422,6 +21259,28 @@
     "type": "phrase",
     "type_zh": "其他短语",
     "num": 944,
+    "pages": [
+      "unita-7.html"
+    ]
+  },
+  "u07-phrase-964": {
+    "text": "parlare degli orari di apertura e chiusura",
+    "file": "audio/vol1/u07/phrase-964.mp3",
+    "unit": 7,
+    "type": "phrase",
+    "type_zh": "其他短语",
+    "num": 964,
+    "pages": [
+      "unita-7.html"
+    ]
+  },
+  "u07-phrase-969": {
+    "text": "gli aggettivi in -co / -ca",
+    "file": "audio/vol1/u07/phrase-969.mp3",
+    "unit": 7,
+    "type": "phrase",
+    "type_zh": "其他短语",
+    "num": 969,
     "pages": [
       "unita-7.html"
     ]
@@ -19763,6 +21622,17 @@
     "type": "vocab",
     "type_zh": "词汇",
     "num": 534,
+    "pages": [
+      "unita-7.html"
+    ]
+  },
+  "u07-vocab-554": {
+    "text": "scusarsi",
+    "file": "audio/vol1/u07/vocab-554.mp3",
+    "unit": 7,
+    "type": "vocab",
+    "type_zh": "词汇",
+    "num": 554,
     "pages": [
       "unita-7.html"
     ]
@@ -20219,7 +22089,7 @@
     ]
   },
   "u08-phrase-019": {
-    "text": "del formaggio",
+    "text": "l’unione di parole",
     "file": "audio/vol1/u08/phrase-019.mp3",
     "unit": 8,
     "type": "phrase",
@@ -20560,7 +22430,7 @@
     ]
   },
   "u08-phrase-237": {
-    "text": "dei pomodori",
+    "text": "parlare delle vacanze",
     "file": "audio/vol1/u08/phrase-237.mp3",
     "unit": 8,
     "type": "phrase",
@@ -20680,6 +22550,17 @@
       "unita-8.html"
     ]
   },
+  "u08-phrase-355": {
+    "text": "la doppia negazione",
+    "file": "audio/vol1/u08/phrase-355.mp3",
+    "unit": 8,
+    "type": "phrase",
+    "type_zh": "其他短语",
+    "num": 355,
+    "pages": [
+      "unita-8.html"
+    ]
+  },
   "u08-phrase-386": {
     "text": "B: Sì, vorrei anche della mozzarella.",
     "file": "audio/vol1/u08/phrase-386.mp3",
@@ -20691,8 +22572,19 @@
       "unita-8.html"
     ]
   },
+  "u08-phrase-394": {
+    "text": "il participio passato regolare e irregolare",
+    "file": "audio/vol1/u08/phrase-394.mp3",
+    "unit": 8,
+    "type": "phrase",
+    "type_zh": "其他短语",
+    "num": 394,
+    "pages": [
+      "unita-8.html"
+    ]
+  },
   "u08-phrase-399": {
-    "text": "dal salumiere",
+    "text": "il superlativo assoluto",
     "file": "audio/vol1/u08/phrase-399.mp3",
     "unit": 8,
     "type": "phrase",
@@ -20797,6 +22689,17 @@
     "type": "phrase",
     "type_zh": "其他短语",
     "num": 440,
+    "pages": [
+      "unita-8.html"
+    ]
+  },
+  "u08-phrase-446": {
+    "text": "espressioni temporali nel passato",
+    "file": "audio/vol1/u08/phrase-446.mp3",
+    "unit": 8,
+    "type": "phrase",
+    "type_zh": "其他短语",
+    "num": 446,
     "pages": [
       "unita-8.html"
     ]
@@ -20999,6 +22902,17 @@
       "unita-8.html"
     ]
   },
+  "u08-phrase-604": {
+    "text": "il passato prossimo",
+    "file": "audio/vol1/u08/phrase-604.mp3",
+    "unit": 8,
+    "type": "phrase",
+    "type_zh": "其他短语",
+    "num": 604,
+    "pages": [
+      "unita-8.html"
+    ]
+  },
   "u08-phrase-618": {
     "text": "Poi taglia...",
     "file": "audio/vol1/u08/phrase-618.mp3",
@@ -21072,6 +22986,17 @@
     "type": "phrase",
     "type_zh": "其他短语",
     "num": 650,
+    "pages": [
+      "unita-8.html"
+    ]
+  },
+  "u08-phrase-655": {
+    "text": "raccontare eventi del passato",
+    "file": "audio/vol1/u08/phrase-655.mp3",
+    "unit": 8,
+    "type": "phrase",
+    "type_zh": "其他短语",
+    "num": 655,
     "pages": [
       "unita-8.html"
     ]
@@ -21329,6 +23254,17 @@
       "unita-8.html"
     ]
   },
+  "u08-phrase-812": {
+    "text": "tutto il / tutti i",
+    "file": "audio/vol1/u08/phrase-812.mp3",
+    "unit": 8,
+    "type": "phrase",
+    "type_zh": "其他短语",
+    "num": 812,
+    "pages": [
+      "unita-8.html"
+    ]
+  },
   "u08-phrase-818": {
     "text": "in gastronomia",
     "file": "audio/vol1/u08/phrase-818.mp3",
@@ -21347,6 +23283,17 @@
     "type": "phrase",
     "type_zh": "其他短语",
     "num": 822,
+    "pages": [
+      "unita-8.html"
+    ]
+  },
+  "u08-phrase-835": {
+    "text": "le previsioni del tempo",
+    "file": "audio/vol1/u08/phrase-835.mp3",
+    "unit": 8,
+    "type": "phrase",
+    "type_zh": "其他短语",
+    "num": 835,
     "pages": [
       "unita-8.html"
     ]
@@ -21380,6 +23327,17 @@
     "type": "phrase",
     "type_zh": "其他短语",
     "num": 852,
+    "pages": [
+      "unita-8.html"
+    ]
+  },
+  "u08-phrase-856": {
+    "text": "parlare del tempo atmosferico",
+    "file": "audio/vol1/u08/phrase-856.mp3",
+    "unit": 8,
+    "type": "phrase",
+    "type_zh": "其他短语",
+    "num": 856,
     "pages": [
       "unita-8.html"
     ]
@@ -21688,6 +23646,17 @@
     "type": "vocab",
     "type_zh": "词汇",
     "num": 266,
+    "pages": [
+      "unita-8.html"
+    ]
+  },
+  "u08-vocab-308": {
+    "text": "qualche",
+    "file": "audio/vol1/u08/vocab-308.mp3",
+    "unit": 8,
+    "type": "vocab",
+    "type_zh": "词汇",
+    "num": 308,
     "pages": [
       "unita-8.html"
     ]
@@ -22253,6 +24222,17 @@
       "unita-9.html"
     ]
   },
+  "u09-phrase-068": {
+    "text": "la costruzione impersonale (si + verbo)",
+    "file": "audio/vol1/u09/phrase-068.mp3",
+    "unit": 9,
+    "type": "phrase",
+    "type_zh": "其他短语",
+    "num": 68,
+    "pages": [
+      "unita-9.html"
+    ]
+  },
   "u09-phrase-072": {
     "text": "Buone vacanze!",
     "file": "audio/vol1/u09/phrase-072.mp3",
@@ -22260,6 +24240,17 @@
     "type": "phrase",
     "type_zh": "其他短语",
     "num": 72,
+    "pages": [
+      "unita-9.html"
+    ]
+  },
+  "u09-phrase-076": {
+    "text": "parlare di prodotti tipici",
+    "file": "audio/vol1/u09/phrase-076.mp3",
+    "unit": 9,
+    "type": "phrase",
+    "type_zh": "其他短语",
+    "num": 76,
     "pages": [
       "unita-9.html"
     ]
@@ -22495,6 +24486,17 @@
       "unita-9.html"
     ]
   },
+  "u09-phrase-359": {
+    "text": "i suoni di b e p",
+    "file": "audio/vol1/u09/phrase-359.mp3",
+    "unit": 9,
+    "type": "phrase",
+    "type_zh": "其他短语",
+    "num": 359,
+    "pages": [
+      "unita-9.html"
+    ]
+  },
   "u09-phrase-362": {
     "text": "fino alle...",
     "file": "audio/vol1/u09/phrase-362.mp3",
@@ -22546,6 +24548,17 @@
     "type": "phrase",
     "type_zh": "其他短语",
     "num": 403,
+    "pages": [
+      "unita-9.html"
+    ]
+  },
+  "u09-phrase-404": {
+    "text": "confrontare le abitudini alimentari",
+    "file": "audio/vol1/u09/phrase-404.mp3",
+    "unit": 9,
+    "type": "phrase",
+    "type_zh": "其他短语",
+    "num": 404,
     "pages": [
       "unita-9.html"
     ]
@@ -22715,6 +24728,17 @@
       "unita-9.html"
     ]
   },
+  "u09-phrase-565": {
+    "text": "i prodotti alimentari e i loro contenitori",
+    "file": "audio/vol1/u09/phrase-565.mp3",
+    "unit": 9,
+    "type": "phrase",
+    "type_zh": "其他短语",
+    "num": 565,
+    "pages": [
+      "unita-9.html"
+    ]
+  },
   "u09-phrase-578": {
     "text": "qualche volta",
     "file": "audio/vol1/u09/phrase-578.mp3",
@@ -22880,6 +24904,17 @@
       "unita-9.html"
     ]
   },
+  "u09-phrase-680": {
+    "text": "descrivere un negozio",
+    "file": "audio/vol1/u09/phrase-680.mp3",
+    "unit": 9,
+    "type": "phrase",
+    "type_zh": "其他短语",
+    "num": 680,
+    "pages": [
+      "unita-9.html"
+    ]
+  },
   "u09-phrase-682": {
     "text": "il lunedì",
     "file": "audio/vol1/u09/phrase-682.mp3",
@@ -22887,6 +24922,17 @@
     "type": "phrase",
     "type_zh": "其他短语",
     "num": 682,
+    "pages": [
+      "unita-9.html"
+    ]
+  },
+  "u09-phrase-688": {
+    "text": "i partitivi (al singolare)",
+    "file": "audio/vol1/u09/phrase-688.mp3",
+    "unit": 9,
+    "type": "phrase",
+    "type_zh": "其他短语",
+    "num": 688,
     "pages": [
       "unita-9.html"
     ]
@@ -22942,6 +24988,28 @@
     "type": "phrase",
     "type_zh": "其他短语",
     "num": 742,
+    "pages": [
+      "unita-9.html"
+    ]
+  },
+  "u09-phrase-746": {
+    "text": "fare la spesa in un negozio di alimentari ed esprimere i propri desideri",
+    "file": "audio/vol1/u09/phrase-746.mp3",
+    "unit": 9,
+    "type": "phrase",
+    "type_zh": "其他短语",
+    "num": 746,
+    "pages": [
+      "unita-9.html"
+    ]
+  },
+  "u09-phrase-747": {
+    "text": "le stagioni",
+    "file": "audio/vol1/u09/phrase-747.mp3",
+    "unit": 9,
+    "type": "phrase",
+    "type_zh": "其他短语",
+    "num": 747,
     "pages": [
       "unita-9.html"
     ]
@@ -23023,6 +25091,28 @@
       "unita-9.html"
     ]
   },
+  "u09-phrase-856": {
+    "text": "i pronomi diretti lo, la, li, le e ne",
+    "file": "audio/vol1/u09/phrase-856.mp3",
+    "unit": 9,
+    "type": "phrase",
+    "type_zh": "其他短语",
+    "num": 856,
+    "pages": [
+      "unita-9.html"
+    ]
+  },
+  "u09-phrase-862": {
+    "text": "parlare degli acquisti e delle proprie abitudini in merito",
+    "file": "audio/vol1/u09/phrase-862.mp3",
+    "unit": 9,
+    "type": "phrase",
+    "type_zh": "其他短语",
+    "num": 862,
+    "pages": [
+      "unita-9.html"
+    ]
+  },
   "u09-phrase-871": {
     "text": "Cin cin!",
     "file": "audio/vol1/u09/phrase-871.mp3",
@@ -23030,6 +25120,17 @@
     "type": "phrase",
     "type_zh": "其他短语",
     "num": 871,
+    "pages": [
+      "unita-9.html"
+    ]
+  },
+  "u09-phrase-892": {
+    "text": "chiedere e capire una ricetta",
+    "file": "audio/vol1/u09/phrase-892.mp3",
+    "unit": 9,
+    "type": "phrase",
+    "type_zh": "其他短语",
+    "num": 892,
     "pages": [
       "unita-9.html"
     ]
@@ -23122,6 +25223,17 @@
       "unita-9.html"
     ]
   },
+  "u09-phrase-952": {
+    "text": "il prezzo",
+    "file": "audio/vol1/u09/phrase-952.mp3",
+    "unit": 9,
+    "type": "phrase",
+    "type_zh": "其他短语",
+    "num": 952,
+    "pages": [
+      "unita-9.html"
+    ]
+  },
   "u09-phrase-963": {
     "text": "5. Si può entrare?",
     "file": "audio/vol1/u09/phrase-963.mp3",
@@ -23140,6 +25252,17 @@
     "type": "phrase",
     "type_zh": "其他短语",
     "num": 967,
+    "pages": [
+      "unita-9.html"
+    ]
+  },
+  "u09-phrase-970": {
+    "text": "le quantità",
+    "file": "audio/vol1/u09/phrase-970.mp3",
+    "unit": 9,
+    "type": "phrase",
+    "type_zh": "其他短语",
+    "num": 970,
     "pages": [
       "unita-9.html"
     ]
@@ -23793,6 +25916,17 @@
       "unita-10.html"
     ]
   },
+  "u10-phrase-014": {
+    "text": "il passato prossimo dei verbi riflessivi",
+    "file": "audio/vol1/u10/phrase-014.mp3",
+    "unit": 10,
+    "type": "phrase",
+    "type_zh": "其他短语",
+    "num": 14,
+    "pages": [
+      "unita-10.html"
+    ]
+  },
   "u10-phrase-026": {
     "text": "la suocera",
     "file": "audio/vol1/u10/phrase-026.mp3",
@@ -23848,6 +25982,28 @@
       "unita-10.html"
     ]
   },
+  "u10-phrase-058": {
+    "text": "i vincoli di parentela",
+    "file": "audio/vol1/u10/phrase-058.mp3",
+    "unit": 10,
+    "type": "phrase",
+    "type_zh": "其他短语",
+    "num": 58,
+    "pages": [
+      "unita-10.html"
+    ]
+  },
+  "u10-phrase-060": {
+    "text": "parlare della famiglia",
+    "file": "audio/vol1/u10/phrase-060.mp3",
+    "unit": 10,
+    "type": "phrase",
+    "type_zh": "其他短语",
+    "num": 60,
+    "pages": [
+      "unita-10.html"
+    ]
+  },
   "u10-phrase-067": {
     "text": "la nuora",
     "file": "audio/vol1/u10/phrase-067.mp3",
@@ -23855,6 +26011,17 @@
     "type": "phrase",
     "type_zh": "其他短语",
     "num": 67,
+    "pages": [
+      "unita-10.html"
+    ]
+  },
+  "u10-phrase-073": {
+    "text": "il superlativo relativo",
+    "file": "audio/vol1/u10/phrase-073.mp3",
+    "unit": 10,
+    "type": "phrase",
+    "type_zh": "其他短语",
+    "num": 73,
     "pages": [
       "unita-10.html"
     ]
@@ -23888,6 +26055,17 @@
     "type": "phrase",
     "type_zh": "其他短语",
     "num": 81,
+    "pages": [
+      "unita-10.html"
+    ]
+  },
+  "u10-phrase-084": {
+    "text": "i suoni di gn e gl",
+    "file": "audio/vol1/u10/phrase-084.mp3",
+    "unit": 10,
+    "type": "phrase",
+    "type_zh": "其他短语",
+    "num": 84,
     "pages": [
       "unita-10.html"
     ]
@@ -24090,6 +26268,17 @@
       "unita-10.html"
     ]
   },
+  "u10-phrase-284": {
+    "text": "parlare del matrimonio",
+    "file": "audio/vol1/u10/phrase-284.mp3",
+    "unit": 10,
+    "type": "phrase",
+    "type_zh": "其他短语",
+    "num": 284,
+    "pages": [
+      "unita-10.html"
+    ]
+  },
   "u10-phrase-294": {
     "text": "il testimone",
     "file": "audio/vol1/u10/phrase-294.mp3",
@@ -24196,6 +26385,17 @@
     "type": "phrase",
     "type_zh": "其他短语",
     "num": 403,
+    "pages": [
+      "unita-10.html"
+    ]
+  },
+  "u10-phrase-412": {
+    "text": "indicare le proprie azioni quotidiane recenti",
+    "file": "audio/vol1/u10/phrase-412.mp3",
+    "unit": 10,
+    "type": "phrase",
+    "type_zh": "其他短语",
+    "num": 412,
     "pages": [
       "unita-10.html"
     ]
@@ -24464,6 +26664,17 @@
       "unita-10.html"
     ]
   },
+  "u10-phrase-622": {
+    "text": "non solo… ma anche",
+    "file": "audio/vol1/u10/phrase-622.mp3",
+    "unit": 10,
+    "type": "phrase",
+    "type_zh": "其他短语",
+    "num": 622,
+    "pages": [
+      "unita-10.html"
+    ]
+  },
   "u10-phrase-627": {
     "text": "la madre",
     "file": "audio/vol1/u10/phrase-627.mp3",
@@ -24597,7 +26808,7 @@
     ]
   },
   "u10-phrase-701": {
-    "text": "Un abbraccio,",
+    "text": "raccontare le azioni di un evento speciale",
     "file": "audio/vol1/u10/phrase-701.mp3",
     "unit": 10,
     "type": "phrase",
@@ -24827,6 +27038,17 @@
       "unita-10.html"
     ]
   },
+  "u10-phrase-854": {
+    "text": "il matrimonio in Italia",
+    "file": "audio/vol1/u10/phrase-854.mp3",
+    "unit": 10,
+    "type": "phrase",
+    "type_zh": "其他短语",
+    "num": 854,
+    "pages": [
+      "unita-10.html"
+    ]
+  },
   "u10-phrase-892": {
     "text": "il loro libro",
     "file": "audio/vol1/u10/phrase-892.mp3",
@@ -24845,6 +27067,17 @@
     "type": "phrase",
     "type_zh": "其他短语",
     "num": 896,
+    "pages": [
+      "unita-10.html"
+    ]
+  },
+  "u10-phrase-903": {
+    "text": "gli aggettivi possessivi con i nomi di parentela",
+    "file": "audio/vol1/u10/phrase-903.mp3",
+    "unit": 10,
+    "type": "phrase",
+    "type_zh": "其他短语",
+    "num": 903,
     "pages": [
       "unita-10.html"
     ]

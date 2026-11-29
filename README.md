@@ -34,7 +34,7 @@ nuovo-espresso-plus/
 │       ├── audio.js            ← 旧版接口（保留兼容）
 │       └── main.js             ← 旧版通用交互（保留兼容）
 └── audio/vol1/                 ← 录音音频目录
-    ├── manifest.json           ← 2287 个预留音频位清单
+    ├── manifest.json           ← 2490 个预留音频位清单
     ├── README.md               ← 命名与上传说明
     └── u00/ … u10/             ← 按单元分类的目录
 ```

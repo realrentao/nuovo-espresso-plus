@@ -803,3 +803,34 @@ body {
 }
 
 .page-section h2.vocab-heading { margin-top: 0; margin-bottom: 10px; }
+
+/* ===== PDF 教材原文区块 ===== */
+.pdf-source { background:#fff; border:1px solid var(--border-light); border-radius:14px; margin:24px auto; padding:20px 24px; box-shadow:0 2px 12px rgba(0,0,0,.04); }
+.pdf-source h2 { font-size:20px; }
+.pdf-meta { color:var(--ne-muted); font-size:12px; margin:6px 0 14px; }
+.pdf-source h3 { margin:18px 0 8px; font-size:15px; color:var(--ne-orange); }
+.pdf-list { list-style:none; padding:0; margin:0; display:grid; grid-template-columns:repeat(auto-fill,minmax(320px,1fr)); gap:6px 18px; }
+.pdf-list li { font-size:13px; line-height:1.5; padding:5px 8px; border-left:3px solid var(--ne-gold); background:#fffdf7; border-radius:0 6px 6px 0; }
+.pdf-list li .it { color:var(--ne-dark); font-weight:600; cursor:pointer; }
+.pdf-list li .it:hover, .pdf-list li .it.speaking { color:var(--ne-red); }
+.pdf-list li .zh { display:block; color:var(--ne-muted); font-size:12px; }
+.pdf-extra { display:grid; grid-template-columns:1fr 1fr; gap:14px; margin:16px 0; }
+.pdf-extra > div { background:linear-gradient(135deg,#f4f9fd,#fffdf7); border:1px solid var(--border-light); border-radius:10px; padding:12px 14px; font-size:13px; line-height:1.6; }
+@media (max-width:768px){ .pdf-extra{ grid-template-columns:1fr; } .pdf-list{ grid-template-columns:1fr; } }
+
+
+/* ===== PDF 课文精读 ===== */
+.pdf-dialog { border-left:3px solid var(--ne-blue); background:#f8fbfe; border-radius:0 8px 8px 0; padding:10px 16px; margin:10px 0; }
+.pdf-dialog-n { font-size:12px; font-weight:700; color:var(--ne-blue); margin-bottom:6px; }
+.pdf-dialog p { margin:4px 0; font-size:14px; line-height:1.6; }
+.pdf-grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(150px,1fr)); gap:6px; margin:10px 0; }
+.pdf-cell { background:#fffdf7; border:1px solid var(--border-light); border-radius:6px; padding:6px 10px; font-size:13px; }
+.pdf-cell b { color:var(--ne-red); margin-right:6px; }
+.pdf-table { width:100%; border-collapse:collapse; margin:10px 0; font-size:13px; }
+.pdf-table th { background:var(--ne-blue); color:#fff; padding:8px 10px; text-align:left; }
+.pdf-table td { padding:7px 10px; border-bottom:1px solid var(--border-light); }
+.pdf-table tr:nth-child(even) td { background:#fafafa; }
+.pdf-culture { background:#fffdf7; border:1px solid var(--border-light); border-radius:8px; padding:12px 16px; }
+.pdf-culture p { font-size:13px; line-height:1.7; margin:6px 0; }
+.pdf-source .zh { color:var(--ne-muted); font-size:12px; }
+@media (max-width:768px){ .pdf-grid{ grid-template-columns:repeat(auto-fill,minmax(110px,1fr)); } .pdf-table{ font-size:12px; } }
