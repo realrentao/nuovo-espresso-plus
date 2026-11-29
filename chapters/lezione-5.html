@@ -8,30 +8,49 @@
 <link rel="stylesheet" href="../assets/css/ne-styles.css">
 
 <style>
-:root{--ne-red:#b7412c;--ne-blue:#1d4e79;--ne-muted:#6b7280;--border-light:#e5e7eb;}
+:root{--red:#b7412c;--blue:#1d4e79;--muted:#777;--line:#e8e2d8;}
 body{background:#fdfcf9;color:#222;}
-.chapter-hero{background:linear-gradient(160deg,#fffaf3,#fff);border-bottom:3px solid var(--ne-red);padding:90px 20px 28px;text-align:center;}
-.chapter-hero .level-badge{display:inline-block;background:var(--ne-red);color:#fff;font-size:12px;letter-spacing:1px;padding:5px 14px;border-radius:20px;margin-bottom:14px;}
-.chapter-hero h1{font-family:Georgia,serif;font-size:38px;color:var(--ne-blue);margin:0 0 6px;}
-.chapter-hero .zh{font-size:17px;color:var(--ne-muted);margin:0 0 12px;}
+.chapter-hero{background:linear-gradient(160deg,#fffaf3,#fff);border-bottom:3px solid var(--red);padding:90px 20px 28px;text-align:center;}
+.chapter-hero .level-badge{display:inline-block;background:var(--red);color:#fff;font-size:12px;letter-spacing:1px;padding:5px 14px;border-radius:20px;margin-bottom:14px;}
+.chapter-hero h1{font-family:Georgia,serif;font-size:38px;color:var(--blue);margin:0 0 6px;}
+.chapter-hero .zh{font-size:17px;color:var(--muted);margin:0 0 12px;}
 .chapter-hero .meta{font-size:13px;color:#888;}
 .chapter-body{max-width:1080px;margin:0 auto;padding:26px 20px 50px;display:grid;grid-template-columns:190px 1fr;gap:28px;}
-.chapter-side{position:sticky;top:80px;align-self:start;background:#fff;border:1px solid var(--border-light);border-radius:10px;padding:14px;}
+.chapter-side{position:sticky;top:80px;align-self:start;background:#fff;border:1px solid var(--line);border-radius:10px;padding:14px;}
 .chapter-side h4{margin:0 0 8px;font-size:12px;color:#999;letter-spacing:1px;}
 .chapter-side a{display:block;padding:7px 9px;border-radius:6px;color:#444;text-decoration:none;font-size:14px;}
-.chapter-side a:hover{background:#f6efe8;color:var(--ne-red);}
+.chapter-side a:hover{background:#f6efe8;color:var(--red);}
 .chapter-main{min-width:0;}
-.sec{background:#fff;border:1px solid var(--border-light);border-radius:10px;padding:20px 22px;margin-bottom:20px;}
-.sec h2{font-family:Georgia,serif;color:var(--ne-red);font-size:20px;margin:0 0 4px;border-bottom:2px solid #f0e2d8;padding-bottom:8px;}
+.sec{background:#fff;border:1px solid var(--line);border-radius:10px;padding:20px 22px;margin-bottom:20px;}
+.sec h2{font-family:Georgia,serif;color:var(--red);font-size:20px;margin:0 0 4px;border-bottom:2px solid #f0e2d8;padding-bottom:8px;}
 .sec .sub{font-size:12px;color:#999;margin-bottom:14px;}
 .bilingual{list-style:none;padding:0;margin:0;}
-.bilingual li{display:flex;gap:12px;align-items:flex-start;padding:9px 4px;border-bottom:1px dashed #eee;}
+.bilingual li{display:flex;gap:12px;align-items:flex-start;padding:9px 4px;border-bottom:1px dashed #eee;cursor:pointer;}
 .bilingual li:last-child{border-bottom:0;}
+.bilingual li:hover{background:#fffdf8;}
 .bilingual .it{flex:1;font-size:15px;color:#222;}
 .bilingual .zh{flex:1;font-size:14px;color:#666;}
-.spk{border:0;background:#f3e9df;color:var(--ne-red);border-radius:5px;padding:2px 8px;cursor:pointer;font-size:13px;margin-right:6px;}
-.spk:hover{background:var(--ne-red);color:#fff;}
-.book-text{white-space:pre-wrap;line-height:1.75;font-size:14px;color:#333;background:#fffdf8;border-left:3px solid #e8c9a0;padding:14px 16px;border-radius:0 8px 8px 0;max-height:520px;overflow:auto;}
+.spk{border:0;background:#f3e9df;color:var(--red);border-radius:5px;padding:2px 8px;cursor:pointer;font-size:13px;margin-right:6px;}
+.spk:hover{background:var(--red);color:#fff;}
+/* 内嵌练习 */
+.ex{margin-top:18px;background:#fffdf8;border:1px dashed #e6c9a8;border-radius:10px;padding:14px;}
+.ex h3{font-family:Georgia,serif;font-size:15px;color:var(--blue);margin:0 0 4px;}
+.ex .ehint{font-size:12px;color:#999;margin-bottom:10px;}
+.opts{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:8px;}
+.opt{border:1px solid var(--line);background:#fff;border-radius:8px;padding:10px 12px;cursor:pointer;font-size:14px;text-align:left;color:#333;}
+.opt:hover{border-color:var(--blue);}
+.opt.correct{background:#e6f6e9;border-color:#4caf50;color:#1b6b2a;}
+.opt.wrong{background:#fdeaea;border-color:#e55353;color:#a12b2b;}
+.fb{min-height:22px;font-size:13px;margin-top:8px;}
+.fb.good{color:#2a8b3b;}.fb.bad{color:#b62f2f;}
+.qimg{max-width:100%;max-height:230px;border-radius:8px;border:1px solid var(--line);display:block;margin:0 auto 10px;}
+.pagewords{font-size:11px;color:#aaa;margin-top:8px;}
+.match-wrap{display:grid;grid-template-columns:1fr 1fr;gap:10px;}
+.match-col{display:flex;flex-direction:column;gap:6px;}
+.mitem{border:1px solid var(--line);border-radius:7px;padding:9px 11px;cursor:pointer;background:#fff;font-size:13px;}
+.mitem.sel{border-color:var(--red);background:#fff4ec;}
+.mitem.done{background:#e8f7ea;border-color:#66bb6a;color:#2c7a38;pointer-events:none;}
+.book-text{white-space:pre-wrap;line-height:1.75;font-size:14px;color:#333;background:#fffdf8;border-left:3px solid #e8c9a0;padding:14px 16px;border-radius:0 8px 8px 0;max-height:460px;overflow:auto;}
 .img-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px;}
 .img-grid figure{margin:0;background:#fafafa;border:1px solid #eee;border-radius:8px;padding:6px;text-align:center;}
 .img-grid img{max-width:100%;max-height:150px;object-fit:contain;display:block;margin:0 auto;}
@@ -41,89 +60,144 @@ body{background:#fdfcf9;color:#222;}
 .page-thumbs img{width:100%;display:block;}
 .page-thumbs figcaption{font-size:11px;color:#666;padding:5px;text-align:center;}
 .chapter-nav{display:flex;justify-content:space-between;max-width:1080px;margin:0 auto 40px;padding:0 20px;}
-.chapter-nav a{background:#fff;border:1px solid var(--border-light);border-radius:8px;padding:12px 18px;text-decoration:none;color:var(--ne-blue);font-size:14px;}
-.chapter-nav a:hover{border-color:var(--ne-red);}
+.chapter-nav a{background:#fff;border:1px solid var(--line);border-radius:8px;padding:12px 18px;text-decoration:none;color:var(--blue);font-size:14px;}
+.chapter-nav a:hover{border-color:var(--red);}
+.score{font-size:14px;color:var(--red);font-weight:700;}
 @media(max-width:768px){
- .chapter-body{grid-template-columns:1fr;padding:14px;}
- .chapter-side{position:static;}
- .chapter-hero h1{font-size:28px;}
- .bilingual li{flex-direction:column;gap:3px;}
+ .chapter-body{grid-template-columns:1fr;padding:14px;}.chapter-side{position:static;}
+ .chapter-hero h1{font-size:28px;}.bilingual li{flex-direction:column;gap:3px;}
+ .match-wrap{grid-template-columns:1fr;}
 }
 </style>
 </head>
 <body>
 <div class="scroll-progress" id="scrollProgress"></div>
-<nav class="top-nav" id="topNav">
- <div class="nav-inner">
-  <a href="../index.html" class="nav-logo"><div class="ne-icon"></div>NUOVO Espresso Plus <span style="font-weight:400;color:var(--ne-muted);font-size:14px;">按原书章节</span></a>
-  <ul class="nav-links">
-   <li><a href="../index.html">Indice 目录</a></li>
-   <li><a href="../learn/index.html">Interattivo 互动学习</a></li>
-   <li><a href="../volume-1/index.html">Libro 原书页</a></li>
-   <li><a href="../audio/vol1/README.md">Audio 发音</a></li>
-  </ul>
- </div>
-</nav>
+<nav class="top-nav" id="topNav"><div class="nav-inner">
+ <a href="../index.html" class="nav-logo"><div class="ne-icon"></div>NUOVO Espresso Plus <span style="font-weight:400;color:var(--ne-muted);font-size:14px;">按原书章节 · 互动版</span></a>
+ <ul class="nav-links"><li><a href="../index.html">Indice 目录</a></li><li><a href="../volume-1/index.html">Libro 原书页</a></li></ul>
+</div></nav>
 <section class="chapter-hero">
  <div class="level-badge">LEZIONE 5 · 原书 p.65</div>
- <h1>In albergo</h1>
- <p class="zh">在酒店</p>
- <p class="meta">NUOVO Espresso Plus 1 · ALMA Edizioni · A1</p>
+ <h1>In albergo</h1><p class="zh">在酒店</p>
+ <p class="meta">NUOVO Espresso Plus 1 · ALMA Edizioni · A1 · 本章内嵌互动练习</p>
 </section>
 <div class="chapter-body">
- <aside class="chapter-side"><h4>本章内容</h4><a href="#comunicazione">交际目标</a><a href="#lessico">语法词汇</a><a href="#sara">视频与文化</a><a href="#testo">原书正文</a><a href="#immagini">原书插图</a><a href="#pagine">原书页面</a></aside>
+ <aside class="chapter-side"><h4>本章板块</h4><a href="#comunicazione">1. 交际目标</a><a href="#lessico">2. 语法词汇</a><a href="#sara">3. 视频与文化</a><a href="#testo">4. 原书正文</a><a href="#immagini">5. 原书插图</a><a href="#pagine">6. 原书页面</a><a href="#prova">7. 本章小测</a></aside>
  <main class="chapter-main">
-  <section class="sec" id="comunicazione"><h2>Comunicazione · 交际目标</h2><div class="sub">本章要学会用意大利语做什么</div><ul class="bilingual">
-<li><span class="it"><button class="spk" data-audio="u05-phrase-563">🔊</button>prenotare una camera d’albergo</span><span class="zh">预订酒店房间</span></li>
-<li><span class="it"><button class="spk" data-audio="u05-phrase-118">🔊</button>prendere e dare informazioni</span><span class="zh">获取与提供信息</span></li>
-<li><span class="it"><button class="spk" data-audio="u05-phrase-333">🔊</button>chiedere e dire il prezzo di una camera</span><span class="zh">询问和告知房价</span></li>
-<li><span class="it"><button class="spk" data-audio="u05-phrase-285">🔊</button>parlare dell’arredamento di una stanza</span><span class="zh">谈论房间陈设</span></li>
-<li><span class="it"><button class="spk" data-audio="u05-phrase-344">🔊</button>informarsi sull’eventuale presenza di oggetti</span><span class="zh">询问是否有某些物品</span></li>
-<li><span class="it"><button class="spk" data-audio="u05-vocab-896">🔊</button>lamentarsi</span><span class="zh">抱怨投诉</span></li>
-<li><span class="it"><button class="spk" data-audio="u05-phrase-810">🔊</button>descrivere un appartamento</span><span class="zh">描述一套公寓</span></li>
-<li><span class="it"><button class="spk" data-audio="u05-phrase-505">🔊</button>prendere in affitto un alloggio</span><span class="zh">租住房屋</span></li>
-<li><span class="it"><button class="spk" data-audio="u05-phrase-669">🔊</button>motivare una scelta</span><span class="zh">说明选择理由</span></li>
+  <section class="sec" id="comunicazione"><h2>1. Comunicazione · 交际目标</h2><div class="sub">按原书板块顺序 · 点击词条显示/隐藏中文自测 · 🔊 发音</div><ul class="bilingual">
+<li data-audio="u05-phrase-563"><span class="it"><button class="spk">🔊</button>prenotare una camera d’albergo</span><span class="zh">预订酒店房间</span></li>
+<li data-audio="u05-phrase-118"><span class="it"><button class="spk">🔊</button>prendere e dare informazioni</span><span class="zh">获取与提供信息</span></li>
+<li data-audio="u05-phrase-333"><span class="it"><button class="spk">🔊</button>chiedere e dire il prezzo di una camera</span><span class="zh">询问和告知房价</span></li>
+<li data-audio="u05-phrase-285"><span class="it"><button class="spk">🔊</button>parlare dell’arredamento di una stanza</span><span class="zh">谈论房间陈设</span></li>
+<li data-audio="u05-phrase-344"><span class="it"><button class="spk">🔊</button>informarsi sull’eventuale presenza di oggetti</span><span class="zh">询问是否有某些物品</span></li>
+<li data-audio="u05-vocab-896"><span class="it"><button class="spk">🔊</button>lamentarsi</span><span class="zh">抱怨投诉</span></li>
+<li data-audio="u05-phrase-810"><span class="it"><button class="spk">🔊</button>descrivere un appartamento</span><span class="zh">描述一套公寓</span></li>
+<li data-audio="u05-phrase-505"><span class="it"><button class="spk">🔊</button>prendere in affitto un alloggio</span><span class="zh">租住房屋</span></li>
+<li data-audio="u05-phrase-669"><span class="it"><button class="spk">🔊</button>motivare una scelta</span><span class="zh">说明选择理由</span></li>
 </ul></section>
-  <section class="sec" id="lessico"><h2>Grammatica e lessico · 语法与词汇</h2><div class="sub">按原书目录顺序排列 · 点击 🔊 听发音（需上传录音）</div><ul class="bilingual">
-<li><span class="it"><button class="spk" data-audio="u05-phrase-376">🔊</button>c’è / ci sono</span><span class="zh">c’è / ci sono（有）</span></li>
-<li><span class="it"><button class="spk" data-audio="u05-phrase-735">🔊</button>i verbi potere e venire</span><span class="zh">动词 potere 与 venire</span></li>
-<li><span class="it"><button class="spk" data-audio="u05-phrase-693">🔊</button>le preposizioni di tempo da… a</span><span class="zh">时间介词 da… a</span></li>
-<li><span class="it"><button class="spk" data-audio="u05-phrase-894">🔊</button>le preposizioni articolate</span><span class="zh">缩合介词</span></li>
-<li><span class="it"><button class="spk" data-audio="u05-phrase-978">🔊</button>l’interrogativo quanto</span><span class="zh">疑问词 quanto</span></li>
-<li><span class="it"><button class="spk" data-audio="u05-phrase-442">🔊</button>le stanze e gli oggetti della casa</span><span class="zh">房间与家居物品</span></li>
-<li><span class="it"><button class="spk" data-audio="u05-phrase-743">🔊</button>i vari tipi di alloggio per le vacanze</span><span class="zh">各类度假住宿</span></li>
-<li><span class="it"><button class="spk" data-audio="u05-phrase-570">🔊</button>i mesi e la data</span><span class="zh">月份与日期</span></li>
-<li><span class="it"><button class="spk" data-audio="u05-phrase-824">🔊</button>i numeri ordinali</span><span class="zh">序数词</span></li>
-<li><span class="it"><button class="spk" data-audio="u05-phrase-601">🔊</button>i numeri cardinali dopo 100</span><span class="zh">100 以上基数词</span></li>
-<li><span class="it"><button class="spk" data-audio="u05-phrase-264">🔊</button>le doppie di b, c, d, g, p, t, z</span><span class="zh">双辅音 b, c, d, g, p, t, z</span></li>
-</ul></section>
-  <section class="sec" id="sara"><h2>In viaggio con Sara · 视频之旅 / Caffè culturale · 文化角</h2><ul class="bilingual"><li><span class="it">Siena [prima parte] · p.76</span><span class="zh">锡耶纳（上）</span></li>
-<li><span class="it">La mancia in Italia · p.77</span><span class="zh">意大利的小费</span></li></ul></section>
-  <section class="sec" id="testo"><h2>Dal libro · 原书正文</h2><div class="sub">按原书页顺序呈现文本层内容</div><p style="color:#888;">本单元在原书中以扫描页呈现，文字内容见上方交际目标与语法词汇清单；原书页面见下方缩略图。</p></section>
+  <section class="sec" id="lessico"><h2>2. Grammatica e lessico · 语法与词汇</h2><div class="sub">点击词条自测 · 🔊 发音</div><ul class="bilingual">
+<li data-audio="u05-phrase-376"><span class="it"><button class="spk">🔊</button>c’è / ci sono</span><span class="zh">c’è / ci sono（有）</span></li>
+<li data-audio="u05-phrase-735"><span class="it"><button class="spk">🔊</button>i verbi potere e venire</span><span class="zh">动词 potere 与 venire</span></li>
+<li data-audio="u05-phrase-693"><span class="it"><button class="spk">🔊</button>le preposizioni di tempo da… a</span><span class="zh">时间介词 da… a</span></li>
+<li data-audio="u05-phrase-894"><span class="it"><button class="spk">🔊</button>le preposizioni articolate</span><span class="zh">缩合介词</span></li>
+<li data-audio="u05-phrase-978"><span class="it"><button class="spk">🔊</button>l’interrogativo quanto</span><span class="zh">疑问词 quanto</span></li>
+<li data-audio="u05-phrase-442"><span class="it"><button class="spk">🔊</button>le stanze e gli oggetti della casa</span><span class="zh">房间与家居物品</span></li>
+<li data-audio="u05-phrase-743"><span class="it"><button class="spk">🔊</button>i vari tipi di alloggio per le vacanze</span><span class="zh">各类度假住宿</span></li>
+<li data-audio="u05-phrase-570"><span class="it"><button class="spk">🔊</button>i mesi e la data</span><span class="zh">月份与日期</span></li>
+<li data-audio="u05-phrase-824"><span class="it"><button class="spk">🔊</button>i numeri ordinali</span><span class="zh">序数词</span></li>
+<li data-audio="u05-phrase-601"><span class="it"><button class="spk">🔊</button>i numeri cardinali dopo 100</span><span class="zh">100 以上基数词</span></li>
+<li data-audio="u05-phrase-264"><span class="it"><button class="spk">🔊</button>le doppie di b, c, d, g, p, t, z</span><span class="zh">双辅音 b, c, d, g, p, t, z</span></li>
+</ul> <div class="ex"><h3>Abbina · 意中配对</h3><div class="ehint">先点左列意大利语，再点右列对应中文</div><div class="match-wrap"><div class="match-col" id="mIt"></div><div class="match-col" id="mZh"></div></div><p class="score" id="mScore"></p></div></section>
+  <section class="sec" id="sara"><h2>3. In viaggio con Sara / Caffè culturale · 视频与文化</h2><div class="sub">原书板块：视频之旅与文化角</div><ul class="bilingual"><li><span class="it">Siena [prima parte] · p.76</span><span class="zh">锡耶纳（上）</span></li>
+<li><span class="it">La mancia in Italia · p.77</span><span class="zh">意大利的小费</span></li></ul><div class="ex"><h3>Abbina le parole alle foto · 看图识词</h3><div class="ehint">图片来自原书，选项为本章词汇；对应关系可手动调整</div><div id="imgQuiz"></div></div> <div class="ex"><h3>Ascolta e scegli · 听音选词</h3><div class="ehint">点击播放意大利语发音（需上传录音），选出正确词条</div><div id="audQuiz"></div></div></section>
+  <section class="sec" id="testo"><h2>4. Dal libro · 原书正文</h2><div class="sub">按原书页顺序呈现文本层内容</div><p style="color:#888;">本单元在原书中以扫描页呈现，文字内容见上方意中对照清单；原书页面见下方缩略图。</p></section>
   
-  <section class="sec" id="pagine"><h2>Pagine del libro · 原书页面</h2><div class="sub">本章关键页缩略图，点击查看原书浏览器</div><div class="page-thumbs"><figure><img loading="lazy" src="../volume-1/pages/p067.webp" alt="原书 p.65"><figcaption>原书 p.65 · PDF p.67</figcaption></figure>
+  <section class="sec" id="pagine"><h2>Pagine del libro · 原书页面</h2><div class="sub">本章开头页缩略图</div><div class="page-thumbs"><figure><img loading="lazy" src="../volume-1/pages/p067.webp" alt="原书 p.65"><figcaption>原书 p.65 · PDF p.67</figcaption></figure>
 <figure><img loading="lazy" src="../volume-1/pages/p068.webp" alt="原书 p.66"><figcaption>原书 p.66 · PDF p.68</figcaption></figure>
-<figure><img loading="lazy" src="../volume-1/pages/p073.webp" alt="原书 p.71"><figcaption>原书 p.71 · PDF p.73</figcaption></figure>
-<figure><img loading="lazy" src="../volume-1/pages/p079.webp" alt="原书 p.77"><figcaption>原书 p.77 · PDF p.79</figcaption></figure></div></section>
+<figure><img loading="lazy" src="../volume-1/pages/p069.webp" alt="原书 p.67"><figcaption>原书 p.67 · PDF p.69</figcaption></figure>
+<figure><img loading="lazy" src="../volume-1/pages/p070.webp" alt="原书 p.68"><figcaption>原书 p.68 · PDF p.70</figcaption></figure></div></section>
+  <section class="sec" id="prova"><h2>Prova · 本章小测</h2><div class="sub">看中文选意大利语，8 题循环练习 · 进度自动保存</div><div id="quizBox"></div></section>
  </main>
 </div>
-<nav class="chapter-nav"><a href="lezione-4.html">← Tempo libero 闲暇时光</a><a href="facciamo-2.html">Facciamo il punto 2 阶段复习 2 →</a></nav>
-<footer class="site-footer">
- <div class="footer-logo">NUOVO Espresso Plus 1</div>
- <p>Corso di lingua italiana per stranieri · 按原书章节结构整理</p>
- <p style="margin-top:8px;opacity:.6;">Luciana Ziglio • Giovanna Rizzo · ALMA Edizioni</p>
-</footer>
+<nav class="chapter-nav"><a href="lezione-4.html">← Tempo libero 闲暇时光</a><a href="lezione-6.html">Tanti auguri! 许多祝福！ →</a></nav>
+<footer class="site-footer"><div class="footer-logo">NUOVO Espresso Plus 1</div><p>按原书章节结构整理 · 互动练习内嵌于各板块 · 图片与词汇对应可手动调整</p></footer>
 <script src="../assets/js/ne-audio-player.js"></script>
 <script>
-(function(){
-  var st=document.documentElement.scrollTop,sh=document.documentElement.scrollHeight-window.innerHeight;
-  var bar=document.getElementById('scrollProgress');
-  if(bar) window.addEventListener('scroll',function(){
-    var s=document.documentElement.scrollTop,h=document.documentElement.scrollHeight-window.innerHeight;
-    bar.style.width=(h>0?s/h*100:0)+'%';
+var D={"flash": [{"it": "prenotare una camera d’albergo", "zh": "预订酒店房间", "audio": "u05-phrase-563"}, {"it": "prendere e dare informazioni", "zh": "获取与提供信息", "audio": "u05-phrase-118"}, {"it": "chiedere e dire il prezzo di una camera", "zh": "询问和告知房价", "audio": "u05-phrase-333"}, {"it": "parlare dell’arredamento di una stanza", "zh": "谈论房间陈设", "audio": "u05-phrase-285"}, {"it": "informarsi sull’eventuale presenza di oggetti", "zh": "询问是否有某些物品", "audio": "u05-phrase-344"}, {"it": "lamentarsi", "zh": "抱怨投诉", "audio": "u05-vocab-896"}, {"it": "descrivere un appartamento", "zh": "描述一套公寓", "audio": "u05-phrase-810"}, {"it": "prendere in affitto un alloggio", "zh": "租住房屋", "audio": "u05-phrase-505"}, {"it": "motivare una scelta", "zh": "说明选择理由", "audio": "u05-phrase-669"}, {"it": "c’è / ci sono", "zh": "c’è / ci sono（有）", "audio": "u05-phrase-376"}, {"it": "i verbi potere e venire", "zh": "动词 potere 与 venire", "audio": "u05-phrase-735"}, {"it": "le preposizioni di tempo da… a", "zh": "时间介词 da… a", "audio": "u05-phrase-693"}, {"it": "le preposizioni articolate", "zh": "缩合介词", "audio": "u05-phrase-894"}, {"it": "l’interrogativo quanto", "zh": "疑问词 quanto", "audio": "u05-phrase-978"}, {"it": "le stanze e gli oggetti della casa", "zh": "房间与家居物品", "audio": "u05-phrase-442"}, {"it": "i vari tipi di alloggio per le vacanze", "zh": "各类度假住宿", "audio": "u05-phrase-743"}, {"it": "i mesi e la data", "zh": "月份与日期", "audio": "u05-phrase-570"}, {"it": "i numeri ordinali", "zh": "序数词", "audio": "u05-phrase-824"}, {"it": "i numeri cardinali dopo 100", "zh": "100 以上基数词", "audio": "u05-phrase-601"}, {"it": "le doppie di b, c, d, g, p, t, z", "zh": "双辅音 b, c, d, g, p, t, z", "audio": "u05-phrase-264"}], "imageQuiz": [{"image": "assets/book-images/crop_p072.jpg", "page": 72, "pageWords": [], "answer": "l’interrogativo quanto", "options": ["parlare dell’arredamento di una stanza", "i mesi e la data", "le doppie di b, c, d, g, p, t, z", "l’interrogativo quanto"], "audio": "u05-phrase-978"}], "audioQuiz": [{"q": "描述一套公寓", "answer": "descrivere un appartamento", "options": ["chiedere e dire il prezzo di una camera", "le preposizioni di tempo da… a", "descrivere un appartamento", "c’è / ci sono"], "audio": "u05-phrase-810"}, {"q": "100 以上基数词", "answer": "i numeri cardinali dopo 100", "options": ["prendere in affitto un alloggio", "prenotare una camera d’albergo", "i numeri cardinali dopo 100", "c’è / ci sono"], "audio": "u05-phrase-601"}, {"q": "动词 potere 与 venire", "answer": "i verbi potere e venire", "options": ["i mesi e la data", "i verbi potere e venire", "parlare dell’arredamento di una stanza", "c’è / ci sono"], "audio": "u05-phrase-735"}, {"q": "预订酒店房间", "answer": "prenotare una camera d’albergo", "options": ["prendere in affitto un alloggio", "prenotare una camera d’albergo", "informarsi sull’eventuale presenza di oggetti", "lamentarsi"], "audio": "u05-phrase-563"}, {"q": "c’è / ci sono（有）", "answer": "c’è / ci sono", "options": ["i numeri ordinali", "c’è / ci sono", "prenotare una camera d’albergo", "le stanze e gli oggetti della casa"], "audio": "u05-phrase-376"}, {"q": "抱怨投诉", "answer": "lamentarsi", "options": ["i numeri cardinali dopo 100", "chiedere e dire il prezzo di una camera", "lamentarsi", "c’è / ci sono"], "audio": "u05-vocab-896"}], "quiz": [{"q": "月份与日期", "answer": "i mesi e la data", "options": ["motivare una scelta", "c’è / ci sono", "le stanze e gli oggetti della casa", "i mesi e la data"], "audio": "u05-phrase-570"}, {"q": "100 以上基数词", "answer": "i numeri cardinali dopo 100", "options": ["c’è / ci sono", "motivare una scelta", "i numeri cardinali dopo 100", "le preposizioni articolate"], "audio": "u05-phrase-601"}, {"q": "抱怨投诉", "answer": "lamentarsi", "options": ["le preposizioni di tempo da… a", "motivare una scelta", "lamentarsi", "informarsi sull’eventuale presenza di oggetti"], "audio": "u05-vocab-896"}, {"q": "各类度假住宿", "answer": "i vari tipi di alloggio per le vacanze", "options": ["lamentarsi", "motivare una scelta", "i vari tipi di alloggio per le vacanze", "prenotare una camera d’albergo"], "audio": "u05-phrase-743"}, {"q": "房间与家居物品", "answer": "le stanze e gli oggetti della casa", "options": ["le preposizioni di tempo da… a", "i numeri ordinali", "i verbi potere e venire", "le stanze e gli oggetti della casa"], "audio": "u05-phrase-442"}, {"q": "获取与提供信息", "answer": "prendere e dare informazioni", "options": ["i numeri ordinali", "parlare dell’arredamento di una stanza", "prendere e dare informazioni", "i vari tipi di alloggio per le vacanze"], "audio": "u05-phrase-118"}, {"q": "租住房屋", "answer": "prendere in affitto un alloggio", "options": ["chiedere e dire il prezzo di una camera", "prendere in affitto un alloggio", "i mesi e la data", "motivare una scelta"], "audio": "u05-phrase-505"}, {"q": "双辅音 b, c, d, g, p, t, z", "answer": "le doppie di b, c, d, g, p, t, z", "options": ["i vari tipi di alloggio per le vacanze", "c’è / ci sono", "prendere in affitto un alloggio", "le doppie di b, c, d, g, p, t, z"], "audio": "u05-phrase-264"}], "pairs": [{"it": "i mesi e la data", "zh": "月份与日期", "audio": "u05-phrase-570"}, {"it": "lamentarsi", "zh": "抱怨投诉", "audio": "u05-vocab-896"}, {"it": "parlare dell’arredamento di una stanza", "zh": "谈论房间陈设", "audio": "u05-phrase-285"}, {"it": "descrivere un appartamento", "zh": "描述一套公寓", "audio": "u05-phrase-810"}, {"it": "prendere in affitto un alloggio", "zh": "租住房屋", "audio": "u05-phrase-505"}, {"it": "chiedere e dire il prezzo di una camera", "zh": "询问和告知房价", "audio": "u05-phrase-333"}, {"it": "i verbi potere e venire", "zh": "动词 potere 与 venire", "audio": "u05-phrase-735"}, {"it": "l’interrogativo quanto", "zh": "疑问词 quanto", "audio": "u05-phrase-978"}], "comunicativi": [{"it": "prenotare una camera d’albergo", "zh": "预订酒店房间", "audio": "u05-phrase-563"}, {"it": "prendere e dare informazioni", "zh": "获取与提供信息", "audio": "u05-phrase-118"}, {"it": "chiedere e dire il prezzo di una camera", "zh": "询问和告知房价", "audio": "u05-phrase-333"}, {"it": "parlare dell’arredamento di una stanza", "zh": "谈论房间陈设", "audio": "u05-phrase-285"}, {"it": "informarsi sull’eventuale presenza di oggetti", "zh": "询问是否有某些物品", "audio": "u05-phrase-344"}, {"it": "lamentarsi", "zh": "抱怨投诉", "audio": "u05-vocab-896"}, {"it": "descrivere un appartamento", "zh": "描述一套公寓", "audio": "u05-phrase-810"}, {"it": "prendere in affitto un alloggio", "zh": "租住房屋", "audio": "u05-phrase-505"}, {"it": "motivare una scelta", "zh": "说明选择理由", "audio": "u05-phrase-669"}], "grammatica": [{"it": "c’è / ci sono", "zh": "c’è / ci sono（有）", "audio": "u05-phrase-376"}, {"it": "i verbi potere e venire", "zh": "动词 potere 与 venire", "audio": "u05-phrase-735"}, {"it": "le preposizioni di tempo da… a", "zh": "时间介词 da… a", "audio": "u05-phrase-693"}, {"it": "le preposizioni articolate", "zh": "缩合介词", "audio": "u05-phrase-894"}, {"it": "l’interrogativo quanto", "zh": "疑问词 quanto", "audio": "u05-phrase-978"}, {"it": "le stanze e gli oggetti della casa", "zh": "房间与家居物品", "audio": "u05-phrase-442"}, {"it": "i vari tipi di alloggio per le vacanze", "zh": "各类度假住宿", "audio": "u05-phrase-743"}, {"it": "i mesi e la data", "zh": "月份与日期", "audio": "u05-phrase-570"}, {"it": "i numeri ordinali", "zh": "序数词", "audio": "u05-phrase-824"}, {"it": "i numeri cardinali dopo 100", "zh": "100 以上基数词", "audio": "u05-phrase-601"}, {"it": "le doppie di b, c, d, g, p, t, z", "zh": "双辅音 b, c, d, g, p, t, z", "audio": "u05-phrase-264"}], "sara": "Siena [prima parte] · p.76", "caffe": "La mancia in Italia · p.77", "imgCount": 1},KEY='lezione-5';
+function $(s,r){return (r||document).querySelector(s);}
+function $$(s,r){return Array.from((r||document).querySelectorAll(s));}
+function sh(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=a[i];a[i]=a[j];a[j]=t;}return a;}
+function speak(id){if(id&&window.NEAudio)NEAudio.play(id);}
+function save(k,v){try{localStorage.setItem(KEY+'_'+k,v);}catch(e){}}
+function load(k){try{return +localStorage.getItem(KEY+'_'+k)||0;}catch(e){return 0;}}
+
+/* 词条自测：点击切换中文显示 + 发音 */
+$$('.bilingual li').forEach(function(li){
+  var zh=$('.zh',li),aid=li.getAttribute('data-audio');
+  if(zh)zh.style.display='none';
+  li.onclick=function(e){
+    if(e.target.classList.contains('spk'))return;
+    if(zh)zh.style.display=(zh.style.display==='none'?'block':'none');
+  };
+  var b=$('.spk',li);if(b)b.onclick=function(e){e.stopPropagation();speak(aid);};
+});
+
+/* 通用选择题渲染 */
+function renderQ(list,box,qkey,mode){
+  var q=list[box.i%list.length],opts=sh(q.options);
+  var el=box.el;el.innerHTML='';
+  if(mode==='image'){
+    el.innerHTML='<img class="qimg" src="../'+q.image+'" alt="原书插图"><div class="opts"></div><div class="fb"></div><div class="pagewords">原书同页词：'+(q.pageWords||[]).join(' · ')+'</div>';
+  }else if(mode==='audio'){
+    el.innerHTML='<button class="btn" id="qspk">🔊 播放发音</button><div class="ehint" style="margin-top:8px;">'+q.zh+'</div><div class="opts"></div><div class="fb"></div>';
+    $('#qspk',el).onclick=function(){speak(q.audio);};
+  }else{
+    el.innerHTML='<div style="font-family:Georgia,serif;color:var(--blue);font-size:17px;margin-bottom:10px;">'+q.q+'</div><div class="opts"></div><div class="fb"></div>';
+  }
+  var ow=$('.opts',el);
+  opts.forEach(function(o){
+    var b=document.createElement('button');b.className='opt';b.textContent=o;
+    b.onclick=function(){
+      if(box.locked)return;box.locked=true;
+      var ok=(o===q.answer);b.classList.add(ok?'correct':'wrong');
+      if(!ok)$$('.opt',ow).forEach(function(x){if(x.textContent===q.answer)x.classList.add('correct');});
+      var fb=$('.fb',el);fb.className='fb '+(ok?'good':'bad');
+      fb.textContent=ok?'✅ 正确！':('❌ 正确答案：'+q.answer);
+      if(mode==='image'||mode==='audio')speak(q.audio);
+      setTimeout(function(){box.i++;box.locked=false;renderQ(list,box,qkey,mode);},ok?800:1600);
+      save(qkey+'_i',box.i);
+    };
+    ow.appendChild(b);
   });
-  if(window.NEAudio) NEAudio.bind(document);
-})();
+}
+function mk(id,list,key,mode){var b={el:$(id),i:load(key+'_i'),locked:false};renderQ(list,b,key,mode);return b;}
+if($('#imgQuiz')&&D.imageQuiz.length)mk('#imgQuiz',D.imageQuiz,'img','image');
+if($('#audQuiz')&&D.audioQuiz.length)mk('#audQuiz',D.audioQuiz,'aud','audio');
+if($('#quizBox')&&D.quiz.length)mk('#quizBox',D.quiz,'quiz','quiz');
+
+/* 意中配对 */
+var sel=null,done=0;
+function renderPairs(){
+  var a=$('#mIt'),b=$('#mZh');if(!a||!b)return;a.innerHTML='';b.innerHTML='';
+  sh(D.pairs).forEach(function(p){
+    var x=document.createElement('button');x.className='mitem';x.textContent=p.it;x.dataset.k=p.it;
+    x.onclick=function(){if(x.classList.contains('done'))return;$$('.mitem',a).forEach(function(y){y.classList.remove('sel');});x.classList.add('sel');sel=x;speak(p.audio);};
+    a.appendChild(x);
+  });
+  sh(D.pairs).forEach(function(p){
+    var x=document.createElement('button');x.className='mitem';x.textContent=p.zh;x.dataset.k=p.it;
+    x.onclick=function(){
+      if(x.classList.contains('done')||!sel)return;
+      if(sel.dataset.k===p.it){sel.classList.add('done');x.classList.add('done');sel=null;done++;
+        $('#mScore').textContent='已配对 '+done+' / '+D.pairs.length;
+        if(done===D.pairs.length)$('#mScore').textContent='🎉 全部配对完成！';
+      }else{x.classList.add('wrong');setTimeout(function(){x.classList.remove('wrong');},450);}
+    };
+    b.appendChild(x);
+  });
+  $('#mScore').textContent='已配对 '+done+' / '+D.pairs.length;
+}
+renderPairs();
 </script>
 </body>
 </html>
