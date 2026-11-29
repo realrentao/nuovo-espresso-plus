@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Lezione 7 · In giro in città | 互动学习</title>
+<link rel="icon" type="image/svg+xml" href="../favicon.svg">
+<link rel="stylesheet" href="../assets/css/ne-styles.css">
+
+<style>
+:root{--red:#b7412c;--blue:#1d4e79;--muted:#777;--line:#e8e2d8;}
+body{background:#fdfbf7;color:#222;}
+.lrn-hero{background:linear-gradient(160deg,#fffaf3,#fff);border-bottom:3px solid var(--red);padding:90px 20px 26px;text-align:center;}
+.lrn-hero h1{font-family:Georgia,serif;font-size:38px;color:var(--blue);margin:8px 0 4px;}
+.lrn-hero p{color:var(--muted);font-size:14px;margin:4px 0;}
+.wrap{max-width:1000px;margin:0 auto;padding:22px 18px 60px;}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;margin-bottom:20px;}
+.tab{border:1px solid var(--line);background:#fff;border-radius:22px;padding:9px 18px;cursor:pointer;color:#555;font-size:14px;}
+.tab.on{background:var(--red);color:#fff;border-color:var(--red);}
+.panel{display:none;background:#fff;border:1px solid var(--line);border-radius:14px;padding:22px;min-height:360px;}
+.panel.on{display:block;}
+.panel h2{font-family:Georgia,serif;color:var(--blue);font-size:22px;margin:0 0 4px;}
+.panel .hint{font-size:13px;color:#999;margin-bottom:18px;}
+/* 闪卡 */
+.fc-stage{display:flex;flex-direction:column;align-items:center;gap:16px;}
+.flipcard{width:min(100%,460px);height:230px;perspective:1000px;cursor:pointer;}
+.fc-inner{position:relative;width:100%;height:100%;transform-style:preserve-3d;transition:transform .5s;}
+.flipcard.flipped .fc-inner{transform:rotateY(180deg);}
+.fc-face{position:absolute;inset:0;backface-visibility:hidden;display:flex;flex-direction:column;align-items:center;justify-content:center;border-radius:14px;padding:20px;text-align:center;}
+.fc-front{background:linear-gradient(145deg,#fff,#faf3e9);border:2px solid var(--red);}
+.fc-back{background:linear-gradient(145deg,#f3f7fb,#e8f0f8);border:2px solid var(--blue);transform:rotateY(180deg);}
+.fc-face .word{font-family:Georgia,serif;font-size:28px;color:var(--blue);margin-bottom:10px;}
+.fc-face .zh{font-size:20px;color:#444;}
+.fc-btns{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;}
+.btn{border:1px solid var(--line);background:#fff;border-radius:8px;padding:9px 18px;cursor:pointer;color:var(--blue);font-size:14px;}
+.btn:hover{border-color:var(--red);}
+.btn.primary{background:var(--red);color:#fff;border-color:var(--red);}
+.progress{height:7px;background:#eee;border-radius:4px;overflow:hidden;width:100%;max-width:460px;}
+.progress i{display:block;height:100%;background:var(--red);width:0;transition:width .3s;}
+/* 图片题 */
+.qbox{text-align:center;}
+.qbox img{max-width:100%;max-height:300px;border-radius:10px;border:1px solid var(--line);object-fit:contain;background:#fff;}
+.opts{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px;margin:18px 0;}
+.opt{border:1px solid var(--line);background:#fff;border-radius:9px;padding:12px;cursor:pointer;font-size:15px;text-align:left;color:#333;}
+.opt:hover{border-color:var(--blue);}
+.opt.correct{background:#e6f6e9;border-color:#4caf50;color:#1b6b2a;}
+.opt.wrong{background:#fdeaea;border-color:#e55353;color:#a12b2b;}
+.fb{min-height:26px;font-size:14px;margin-top:8px;}
+.fb.good{color:#2a8b3b;}.fb.bad{color:#b62f2f;}
+.pagewords{font-size:12px;color:#999;margin-top:10px;}
+/* 配对 */
+.match-wrap{display:grid;grid-template-columns:1fr 1fr;gap:14px;}
+.match-col{display:flex;flex-direction:column;gap:8px;}
+.mitem{border:1px solid var(--line);border-radius:8px;padding:11px 13px;cursor:pointer;background:#fff;font-size:14px;}
+.mitem.sel{border-color:var(--red);background:#fff4ec;}
+.mitem.done{background:#e8f7ea;border-color:#66bb6a;color:#2c7a38;pointer-events:none;}
+/* 测验 */
+.quiz-q{font-size:19px;color:var(--blue);font-family:Georgia,serif;margin-bottom:16px;}
+.score{font-size:16px;color:var(--red);font-weight:700;}
+@media(max-width:768px){.lrn-hero h1{font-size:28px;}.match-wrap{grid-template-columns:1fr;}.panel{padding:14px;}.tab{padding:7px 12px;font-size:13px;}}
+</style>
+</head>
+<body>
+<div class="scroll-progress" id="scrollProgress"></div>
+<nav class="top-nav" id="topNav"><div class="nav-inner">
+ <a href="index.html" class="nav-logo"><div class="ne-icon"></div>NUOVO Espresso Plus <span style="font-weight:400;color:var(--ne-muted);font-size:14px;">互动学习</span></a>
+ <ul class="nav-links"><li><a href="index.html">Indice 学习目录</a></li><li><a href="../chapters/lezione-7.html">Libro 本章课文</a></li></ul>
+</div></nav>
+<section class="lrn-hero">
+ <div style="display:inline-block;background:var(--red);color:#fff;font-size:12px;padding:5px 14px;border-radius:20px;">LEZIONE 7 · 原书 p.101</div>
+ <h1>In giro in città</h1><p>城市漫游</p><p style="font-size:12px;">本单元从原书提取 3 张插图，看图识词按同单元语义对应（位置可手动调整）。</p>
+</section>
+<div class="wrap">
+ <div class="tabs">
+  <button class="tab on" data-k="flash">🃏 词汇闪卡</button>
+  <button class="tab" data-k="image">🖼️ 看图识词</button>
+  <button class="tab" data-k="audio">🔊 听音选词</button>
+  <button class="tab" data-k="match">🔗 意中配对</button>
+  <button class="tab" data-k="quiz">✅ 综合测验</button>
+ </div>
+
+ <div class="panel on" id="p-flash">
+  <h2>Flashcard · 词汇闪卡</h2><div class="hint">点击卡片翻转看中文 · 点击 🔊 听发音（需上传录音）· 掌握进度自动保存</div>
+  <div class="fc-stage">
+   <div class="flipcard"><div class="fc-inner">
+    <div class="fc-face fc-front"><div class="word" id="fcWord"></div><div class="hint">点击翻转看中文</div></div>
+    <div class="fc-face fc-back"><div class="zh" id="fcZh"></div><div class="hint">意大利语 · 点击返回</div></div>
+   </div></div>
+   <div class="progress"><i id="fcProg"></i></div>
+   <div class="fc-btns">
+    <button class="btn" id="fcPrev">← 上一个</button>
+    <button class="btn primary" id="fcFlip">翻转</button>
+    <button class="btn" id="fcSpeak">🔊 发音</button>
+    <button class="btn" id="fcNext">下一个 →</button>
+    <button class="btn" id="fcKnownBtn">✓ 已掌握</button>
+   </div>
+   <div class="hint" id="fcIdx"></div><div class="hint" id="fcKnown"></div>
+  </div>
+ </div>
+
+ <div class="panel" id="p-image"><h2>Guarda e scegli · 看图识词</h2><div class="hint">本单元从原书提取 3 张插图，看图识词按同单元语义对应（位置可手动调整）。</div><div id="imgQuiz"></div></div>
+ <div class="panel" id="p-audio"><h2>Ascolta e scegli · 听音选词</h2><div class="hint">点击播放按钮听意大利语发音，从选项中选出正确词条</div><div id="audQuiz"></div></div>
+ <div class="panel" id="p-match"><h2>Abbina · 意中配对</h2><div class="hint">先点左侧意大利语，再点右侧对应中文 · 进度自动保存</div><div class="match-wrap"><div class="match-col" id="mIt"></div><div class="match-col" id="mZh"></div></div><p class="score" id="mScore"></p></div>
+ <div class="panel" id="p-quiz"><h2>Prova · 综合测验</h2><div class="hint">看中文选意大利语，共 10 题，循环练习</div><div id="quizBox"></div></div>
+</div>
+<script src="../assets/js/ne-audio-player.js"></script>
+<script src="../assets/js/ne-audio-player.js"></script>
+<script>
+var D = {"unit": 7, "it": "In giro in città", "zh": "城市漫游", "ps": 101, "pe": 112, "flash": [{"it": "descrivere un luogo", "zh": "描述一个地点", "audio": "u07-phrase-776"}, {"it": "chiedere un’informazione e reagire", "zh": "询问信息并作出回应", "audio": "u07-phrase-723"}, {"it": "descrivere un percorso", "zh": "描述路线", "audio": "u07-phrase-017"}, {"it": "indirizzare qualcuno ad altre persone", "zh": "指引他人去找别人", "audio": "u07-phrase-411"}, {"it": "scusarsi", "zh": "道歉", "audio": "u07-vocab-554"}, {"it": "parlare degli orari di apertura e chiusura", "zh": "谈论营业与关门时间", "audio": "u07-phrase-964"}, {"it": "ci e il verbo andare", "zh": "ci 与动词 andare", "audio": "u07-phrase-491"}, {"it": "la concordanza aggettivo-sostantivo", "zh": "形容词与名词性数一致", "audio": "u07-phrase-062"}, {"it": "gli aggettivi in -co / -ca", "zh": "-co / -ca 结尾的形容词", "audio": "u07-phrase-969"}, {"it": "i partitivi al plurale", "zh": "复数部分冠词", "audio": "u07-phrase-457"}, {"it": "l’avverbio e l’aggettivo molto", "zh": "副词与形容词 molto", "audio": "u07-phrase-707"}, {"it": "indicazioni di luogo", "zh": "方位指示", "audio": "u07-phrase-756"}, {"it": "i verbi dovere, potere, volere", "zh": "动词 dovere, potere, volere", "audio": "u07-phrase-060"}, {"it": "c’è un…? / dov’è il…?", "zh": "c’è un…? / dov’è il…?", "audio": "u07-phrase-148"}, {"it": "gli interrogativi quando e quale", "zh": "疑问词 quando 与 quale", "audio": "u07-phrase-148"}, {"it": "l’orario (a che ora…?)", "zh": "时间（a che ora…?）", "audio": "u07-phrase-192"}, {"it": "i suoni di sc e sch", "zh": "sc 与 sch 的发音", "audio": "u07-phrase-324"}], "imageQuiz": [{"image": "assets/book-images/crop_p101.jpg", "page": 101, "pageWords": [], "answer": "la concordanza aggettivo-sostantivo", "options": ["la concordanza aggettivo-sostantivo", "gli aggettivi in -co / -ca", "gli interrogativi quando e quale", "c’è un…? / dov’è il…?"], "audio": "u07-phrase-062"}, {"image": "assets/book-images/crop_p103.jpg", "page": 103, "pageWords": [], "answer": "indirizzare qualcuno ad altre persone", "options": ["indirizzare qualcuno ad altre persone", "parlare degli orari di apertura e chiusura", "l’avverbio e l’aggettivo molto", "i partitivi al plurale"], "audio": "u07-phrase-411"}, {"image": "assets/book-images/crop_p106.jpg", "page": 106, "pageWords": [], "answer": "l’avverbio e l’aggettivo molto", "options": ["l’avverbio e l’aggettivo molto", "i partitivi al plurale", "ci e il verbo andare", "descrivere un percorso"], "audio": "u07-phrase-707"}], "audioQuiz": [{"audio": "u07-phrase-062", "answer": "la concordanza aggettivo-sostantivo", "options": ["i partitivi al plurale", "la concordanza aggettivo-sostantivo", "chiedere un’informazione e reagire", "indirizzare qualcuno ad altre persone"], "zh": "形容词与名词性数一致"}, {"audio": "u07-phrase-756", "answer": "indicazioni di luogo", "options": ["la concordanza aggettivo-sostantivo", "indicazioni di luogo", "chiedere un’informazione e reagire", "i partitivi al plurale"], "zh": "方位指示"}, {"audio": "u07-phrase-723", "answer": "chiedere un’informazione e reagire", "options": ["chiedere un’informazione e reagire", "c’è un…? / dov’è il…?", "l’orario (a che ora…?)", "l’avverbio e l’aggettivo molto"], "zh": "询问信息并作出回应"}, {"audio": "u07-phrase-148", "answer": "gli interrogativi quando e quale", "options": ["gli interrogativi quando e quale", "indirizzare qualcuno ad altre persone", "l’orario (a che ora…?)", "parlare degli orari di apertura e chiusura"], "zh": "疑问词 quando 与 quale"}, {"audio": "u07-phrase-017", "answer": "descrivere un percorso", "options": ["la concordanza aggettivo-sostantivo", "descrivere un percorso", "indicazioni di luogo", "c’è un…? / dov’è il…?"], "zh": "描述路线"}, {"audio": "u07-phrase-148", "answer": "c’è un…? / dov’è il…?", "options": ["i verbi dovere, potere, volere", "i suoni di sc e sch", "la concordanza aggettivo-sostantivo", "c’è un…? / dov’è il…?"], "zh": "c’è un…? / dov’è il…?"}, {"audio": "u07-phrase-324", "answer": "i suoni di sc e sch", "options": ["i suoni di sc e sch", "i partitivi al plurale", "gli interrogativi quando e quale", "i verbi dovere, potere, volere"], "zh": "sc 与 sch 的发音"}, {"audio": "u07-phrase-411", "answer": "indirizzare qualcuno ad altre persone", "options": ["indirizzare qualcuno ad altre persone", "scusarsi", "indicazioni di luogo", "i partitivi al plurale"], "zh": "指引他人去找别人"}, {"audio": "u07-phrase-060", "answer": "i verbi dovere, potere, volere", "options": ["la concordanza aggettivo-sostantivo", "i verbi dovere, potere, volere", "ci e il verbo andare", "indicazioni di luogo"], "zh": "动词 dovere, potere, volere"}, {"audio": "u07-phrase-707", "answer": "l’avverbio e l’aggettivo molto", "options": ["indicazioni di luogo", "c’è un…? / dov’è il…?", "l’avverbio e l’aggettivo molto", "gli interrogativi quando e quale"], "zh": "副词与形容词 molto"}], "pairs": [{"it": "i verbi dovere, potere, volere", "zh": "动词 dovere, potere, volere", "audio": "u07-phrase-060"}, {"it": "c’è un…? / dov’è il…?", "zh": "c’è un…? / dov’è il…?", "audio": "u07-phrase-148"}, {"it": "ci e il verbo andare", "zh": "ci 与动词 andare", "audio": "u07-phrase-491"}, {"it": "descrivere un percorso", "zh": "描述路线", "audio": "u07-phrase-017"}, {"it": "gli interrogativi quando e quale", "zh": "疑问词 quando 与 quale", "audio": "u07-phrase-148"}, {"it": "indicazioni di luogo", "zh": "方位指示", "audio": "u07-phrase-756"}, {"it": "la concordanza aggettivo-sostantivo", "zh": "形容词与名词性数一致", "audio": "u07-phrase-062"}, {"it": "i suoni di sc e sch", "zh": "sc 与 sch 的发音", "audio": "u07-phrase-324"}], "quiz": [{"q": "c’è un…? / dov’è il…?", "answer": "c’è un…? / dov’è il…?", "options": ["parlare degli orari di apertura e chiusura", "la concordanza aggettivo-sostantivo", "c’è un…? / dov’è il…?", "scusarsi"], "audio": "u07-phrase-148"}, {"q": "描述路线", "answer": "descrivere un percorso", "options": ["descrivere un percorso", "l’orario (a che ora…?)", "descrivere un luogo", "i verbi dovere, potere, volere"], "audio": "u07-phrase-017"}, {"q": "道歉", "answer": "scusarsi", "options": ["chiedere un’informazione e reagire", "scusarsi", "l’avverbio e l’aggettivo molto", "ci e il verbo andare"], "audio": "u07-vocab-554"}, {"q": "时间（a che ora…?）", "answer": "l’orario (a che ora…?)", "options": ["l’orario (a che ora…?)", "l’avverbio e l’aggettivo molto", "scusarsi", "ci e il verbo andare"], "audio": "u07-phrase-192"}, {"q": "sc 与 sch 的发音", "answer": "i suoni di sc e sch", "options": ["descrivere un percorso", "i suoni di sc e sch", "i partitivi al plurale", "scusarsi"], "audio": "u07-phrase-324"}, {"q": "询问信息并作出回应", "answer": "chiedere un’informazione e reagire", "options": ["descrivere un luogo", "chiedere un’informazione e reagire", "gli interrogativi quando e quale", "i verbi dovere, potere, volere"], "audio": "u07-phrase-723"}, {"q": "副词与形容词 molto", "answer": "l’avverbio e l’aggettivo molto", "options": ["parlare degli orari di apertura e chiusura", "l’avverbio e l’aggettivo molto", "gli aggettivi in -co / -ca", "indicazioni di luogo"], "audio": "u07-phrase-707"}, {"q": "动词 dovere, potere, volere", "answer": "i verbi dovere, potere, volere", "options": ["i verbi dovere, potere, volere", "descrivere un percorso", "l’orario (a che ora…?)", "i suoni di sc e sch"], "audio": "u07-phrase-060"}, {"q": "描述一个地点", "answer": "descrivere un luogo", "options": ["descrivere un luogo", "i partitivi al plurale", "la concordanza aggettivo-sostantivo", "gli aggettivi in -co / -ca"], "audio": "u07-phrase-776"}, {"q": "ci 与动词 andare", "answer": "ci e il verbo andare", "options": ["ci e il verbo andare", "l’avverbio e l’aggettivo molto", "i verbi dovere, potere, volere", "scusarsi"], "audio": "u07-phrase-491"}], "cover": "volume-1/pages/p101.webp"};
+function $(s){return document.querySelector(s);}
+function $$(s,root){return Array.from((root||document).querySelectorAll(s));}
+function shuffle(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=a[i];a[i]=a[j];a[j]=t;}return a;}
+function speak(id){if(id&&window.NEAudio)NEAudio.play(id);}
+function progress(key,val){try{localStorage.setItem('ne_'+D.unit+'_'+key,val);}catch(e){}}
+function getProgress(key){try{return +localStorage.getItem('ne_'+D.unit+'_'+key)||0;}catch(e){return 0;}}
+
+/* Tabs */
+$$('.tab').forEach(function(t){t.onclick=function(){
+  $$('.tab').forEach(function(x){x.classList.remove('on');});
+  $$('.panel').forEach(function(x){x.classList.remove('on');});
+  t.classList.add('on');$('#p-'+t.dataset.k).classList.add('on');
+};});
+
+/* 闪卡 */
+var fi=0, known=getProgress('known');
+function renderFlash(){
+  var f=D.flash[fi%D.flash.length];
+  $('#fcWord').textContent=f.it; $('#fcZh').textContent=f.zh;
+  $('.flipcard').classList.remove('flipped');
+  $('#fcIdx').textContent=(fi%D.flash.length+1)+' / '+D.flash.length;
+  $('#fcProg').style.width=((fi%D.flash.length+1)/D.flash.length*100)+'%';
+  $('#fcKnown').textContent='已掌握 '+known+' 词';
+}
+$('#fcFlip').onclick=function(){$('.flipcard').classList.toggle('flipped');};
+$('#fcPrev').onclick=function(){fi=(fi-1+D.flash.length)%D.flash.length;renderFlash();};
+$('#fcNext').onclick=function(){fi=(fi+1)%D.flash.length;renderFlash();};
+$('#fcKnownBtn').onclick=function(){known++;progress('known',known);renderFlash();};
+$('#fcSpeak').onclick=function(){speak(D.flash[fi%D.flash.length].audio);};
+renderFlash();
+
+/* 通用题目渲染 */
+function renderQuiz(list,box,qkey,mode){
+  var q=list[box.i%list.length];
+  var opts=shuffle(q.options);
+  box.el.innerHTML='';
+  if(mode==='image'){
+    box.el.innerHTML='<div class="qbox"><img src="../'+q.image+'" alt="原书插图">'
+      +'<div class="opts"></div><div class="fb"></div>'
+      +'<div class="pagewords">原书同页词：'+(q.pageWords||[]).join(' · ')+'</div></div>';
+  }else if(mode==='audio'){
+    box.el.innerHTML='<div class="qbox"><button class="btn primary" id="qSpeak">🔊 播放发音</button>'
+      +'<div class="hint" style="margin-top:12px;">'+q.zh+'</div><div class="opts"></div><div class="fb"></div></div>';
+    $('#qSpeak').onclick=function(){speak(q.audio);};
+  }else{
+    box.el.innerHTML='<div class="qbox"><div class="quiz-q">'+q.q+'</div><div class="opts"></div><div class="fb"></div></div>';
+  }
+  var ow=box.el.querySelector('.opts');
+  opts.forEach(function(o){
+    var b=document.createElement('button');b.className='opt';b.textContent=o;
+    b.onclick=function(){
+      if(box.locked)return;box.locked=true;
+      var ok=(o===q.answer);
+      b.classList.add(ok?'correct':'wrong');
+      if(!ok){$$('.opt',ow).forEach(function(x){if(x.textContent===q.answer)x.classList.add('correct');});}
+      var fb=box.el.querySelector('.fb');
+      fb.className='fb '+(ok?'good':'bad');
+      fb.textContent=ok?'✅ 正确！':('❌ 正确答案：'+q.answer);
+      if(mode==='image'||mode==='audio')speak(q.audio);
+      setTimeout(function(){box.i++;box.locked=false;renderQuiz(list,box,qkey,mode);},ok?900:1800);
+    };
+    ow.appendChild(b);
+  });
+  progress(qkey+'_i',box.i);
+}
+function mkQuiz(id,list,key,mode){
+  var box={el:$('#'+id),i:getProgress(key+'_i'),locked:false};
+  renderQuiz(list,box,key,mode);
+  return box;
+}
+var iq=mkQuiz('imgQuiz',D.imageQuiz,'img', 'image');
+var aq=mkQuiz('audQuiz',D.audioQuiz,'aud', 'audio');
+var qq=mkQuiz('quizBox', D.quiz, 'quiz','quiz');
+
+/* 配对 */
+var selIt=null, doneMatch=0;
+function renderPairs(){
+  var itWrap=$('#mIt'), zhWrap=$('#mZh');
+  itWrap.innerHTML=''; zhWrap.innerHTML='';
+  shuffle(D.pairs).forEach(function(p){
+    var b=document.createElement('button');b.className='mitem';b.textContent=p.it;b.dataset.k=p.it;
+    b.onclick=function(){
+      if(b.classList.contains('done'))return;
+      $$('.mitem',itWrap).forEach(function(x){x.classList.remove('sel');});
+      b.classList.add('sel');selIt=b;speak(p.audio);
+    };
+    itWrap.appendChild(b);
+  });
+  shuffle(D.pairs).forEach(function(p){
+    var b=document.createElement('button');b.className='mitem';b.textContent=p.zh;b.dataset.k=p.it;
+    b.onclick=function(){
+      if(b.classList.contains('done'))return;
+      if(!selIt){return;}
+      if(selIt.dataset.k===p.it){
+        selIt.classList.add('done');b.classList.add('done');selIt=null;doneMatch++;
+        $('#mScore').textContent='已配对 '+doneMatch+' / '+D.pairs.length;
+        if(doneMatch===D.pairs.length){$('#mScore').textContent='🎉 全部配对完成！';progress('match',1);}
+      }else{b.classList.add('wrong');setTimeout(function(){b.classList.remove('wrong');},500);}
+    };
+    zhWrap.appendChild(b);
+  });
+  $('#mScore').textContent='已配对 '+doneMatch+' / '+D.pairs.length;
+}
+renderPairs();
+</script>
+</body>
+</html>

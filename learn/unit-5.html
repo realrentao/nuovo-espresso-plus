@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Lezione 5 · In albergo | 互动学习</title>
+<link rel="icon" type="image/svg+xml" href="../favicon.svg">
+<link rel="stylesheet" href="../assets/css/ne-styles.css">
+
+<style>
+:root{--red:#b7412c;--blue:#1d4e79;--muted:#777;--line:#e8e2d8;}
+body{background:#fdfbf7;color:#222;}
+.lrn-hero{background:linear-gradient(160deg,#fffaf3,#fff);border-bottom:3px solid var(--red);padding:90px 20px 26px;text-align:center;}
+.lrn-hero h1{font-family:Georgia,serif;font-size:38px;color:var(--blue);margin:8px 0 4px;}
+.lrn-hero p{color:var(--muted);font-size:14px;margin:4px 0;}
+.wrap{max-width:1000px;margin:0 auto;padding:22px 18px 60px;}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;margin-bottom:20px;}
+.tab{border:1px solid var(--line);background:#fff;border-radius:22px;padding:9px 18px;cursor:pointer;color:#555;font-size:14px;}
+.tab.on{background:var(--red);color:#fff;border-color:var(--red);}
+.panel{display:none;background:#fff;border:1px solid var(--line);border-radius:14px;padding:22px;min-height:360px;}
+.panel.on{display:block;}
+.panel h2{font-family:Georgia,serif;color:var(--blue);font-size:22px;margin:0 0 4px;}
+.panel .hint{font-size:13px;color:#999;margin-bottom:18px;}
+/* 闪卡 */
+.fc-stage{display:flex;flex-direction:column;align-items:center;gap:16px;}
+.flipcard{width:min(100%,460px);height:230px;perspective:1000px;cursor:pointer;}
+.fc-inner{position:relative;width:100%;height:100%;transform-style:preserve-3d;transition:transform .5s;}
+.flipcard.flipped .fc-inner{transform:rotateY(180deg);}
+.fc-face{position:absolute;inset:0;backface-visibility:hidden;display:flex;flex-direction:column;align-items:center;justify-content:center;border-radius:14px;padding:20px;text-align:center;}
+.fc-front{background:linear-gradient(145deg,#fff,#faf3e9);border:2px solid var(--red);}
+.fc-back{background:linear-gradient(145deg,#f3f7fb,#e8f0f8);border:2px solid var(--blue);transform:rotateY(180deg);}
+.fc-face .word{font-family:Georgia,serif;font-size:28px;color:var(--blue);margin-bottom:10px;}
+.fc-face .zh{font-size:20px;color:#444;}
+.fc-btns{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;}
+.btn{border:1px solid var(--line);background:#fff;border-radius:8px;padding:9px 18px;cursor:pointer;color:var(--blue);font-size:14px;}
+.btn:hover{border-color:var(--red);}
+.btn.primary{background:var(--red);color:#fff;border-color:var(--red);}
+.progress{height:7px;background:#eee;border-radius:4px;overflow:hidden;width:100%;max-width:460px;}
+.progress i{display:block;height:100%;background:var(--red);width:0;transition:width .3s;}
+/* 图片题 */
+.qbox{text-align:center;}
+.qbox img{max-width:100%;max-height:300px;border-radius:10px;border:1px solid var(--line);object-fit:contain;background:#fff;}
+.opts{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px;margin:18px 0;}
+.opt{border:1px solid var(--line);background:#fff;border-radius:9px;padding:12px;cursor:pointer;font-size:15px;text-align:left;color:#333;}
+.opt:hover{border-color:var(--blue);}
+.opt.correct{background:#e6f6e9;border-color:#4caf50;color:#1b6b2a;}
+.opt.wrong{background:#fdeaea;border-color:#e55353;color:#a12b2b;}
+.fb{min-height:26px;font-size:14px;margin-top:8px;}
+.fb.good{color:#2a8b3b;}.fb.bad{color:#b62f2f;}
+.pagewords{font-size:12px;color:#999;margin-top:10px;}
+/* 配对 */
+.match-wrap{display:grid;grid-template-columns:1fr 1fr;gap:14px;}
+.match-col{display:flex;flex-direction:column;gap:8px;}
+.mitem{border:1px solid var(--line);border-radius:8px;padding:11px 13px;cursor:pointer;background:#fff;font-size:14px;}
+.mitem.sel{border-color:var(--red);background:#fff4ec;}
+.mitem.done{background:#e8f7ea;border-color:#66bb6a;color:#2c7a38;pointer-events:none;}
+/* 测验 */
+.quiz-q{font-size:19px;color:var(--blue);font-family:Georgia,serif;margin-bottom:16px;}
+.score{font-size:16px;color:var(--red);font-weight:700;}
+@media(max-width:768px){.lrn-hero h1{font-size:28px;}.match-wrap{grid-template-columns:1fr;}.panel{padding:14px;}.tab{padding:7px 12px;font-size:13px;}}
+</style>
+</head>
+<body>
+<div class="scroll-progress" id="scrollProgress"></div>
+<nav class="top-nav" id="topNav"><div class="nav-inner">
+ <a href="index.html" class="nav-logo"><div class="ne-icon"></div>NUOVO Espresso Plus <span style="font-weight:400;color:var(--ne-muted);font-size:14px;">互动学习</span></a>
+ <ul class="nav-links"><li><a href="index.html">Indice 学习目录</a></li><li><a href="../chapters/lezione-5.html">Libro 本章课文</a></li></ul>
+</div></nav>
+<section class="lrn-hero">
+ <div style="display:inline-block;background:var(--red);color:#fff;font-size:12px;padding:5px 14px;border-radius:20px;">LEZIONE 5 · 原书 p.67</div>
+ <h1>In albergo</h1><p>在酒店</p><p style="font-size:12px;">本单元从原书提取 1 张插图，看图识词按同单元语义对应（位置可手动调整）。</p>
+</section>
+<div class="wrap">
+ <div class="tabs">
+  <button class="tab on" data-k="flash">🃏 词汇闪卡</button>
+  <button class="tab" data-k="image">🖼️ 看图识词</button>
+  <button class="tab" data-k="audio">🔊 听音选词</button>
+  <button class="tab" data-k="match">🔗 意中配对</button>
+  <button class="tab" data-k="quiz">✅ 综合测验</button>
+ </div>
+
+ <div class="panel on" id="p-flash">
+  <h2>Flashcard · 词汇闪卡</h2><div class="hint">点击卡片翻转看中文 · 点击 🔊 听发音（需上传录音）· 掌握进度自动保存</div>
+  <div class="fc-stage">
+   <div class="flipcard"><div class="fc-inner">
+    <div class="fc-face fc-front"><div class="word" id="fcWord"></div><div class="hint">点击翻转看中文</div></div>
+    <div class="fc-face fc-back"><div class="zh" id="fcZh"></div><div class="hint">意大利语 · 点击返回</div></div>
+   </div></div>
+   <div class="progress"><i id="fcProg"></i></div>
+   <div class="fc-btns">
+    <button class="btn" id="fcPrev">← 上一个</button>
+    <button class="btn primary" id="fcFlip">翻转</button>
+    <button class="btn" id="fcSpeak">🔊 发音</button>
+    <button class="btn" id="fcNext">下一个 →</button>
+    <button class="btn" id="fcKnownBtn">✓ 已掌握</button>
+   </div>
+   <div class="hint" id="fcIdx"></div><div class="hint" id="fcKnown"></div>
+  </div>
+ </div>
+
+ <div class="panel" id="p-image"><h2>Guarda e scegli · 看图识词</h2><div class="hint">本单元从原书提取 1 张插图，看图识词按同单元语义对应（位置可手动调整）。</div><div id="imgQuiz"></div></div>
+ <div class="panel" id="p-audio"><h2>Ascolta e scegli · 听音选词</h2><div class="hint">点击播放按钮听意大利语发音，从选项中选出正确词条</div><div id="audQuiz"></div></div>
+ <div class="panel" id="p-match"><h2>Abbina · 意中配对</h2><div class="hint">先点左侧意大利语，再点右侧对应中文 · 进度自动保存</div><div class="match-wrap"><div class="match-col" id="mIt"></div><div class="match-col" id="mZh"></div></div><p class="score" id="mScore"></p></div>
+ <div class="panel" id="p-quiz"><h2>Prova · 综合测验</h2><div class="hint">看中文选意大利语，共 10 题，循环练习</div><div id="quizBox"></div></div>
+</div>
+<script src="../assets/js/ne-audio-player.js"></script>
+<script src="../assets/js/ne-audio-player.js"></script>
+<script>
+var D = {"unit": 5, "it": "In albergo", "zh": "在酒店", "ps": 67, "pe": 80, "flash": [{"it": "prenotare una camera d’albergo", "zh": "预订酒店房间", "audio": "u05-phrase-563"}, {"it": "prendere e dare informazioni", "zh": "获取与提供信息", "audio": "u05-phrase-118"}, {"it": "chiedere e dire il prezzo di una camera", "zh": "询问和告知房价", "audio": "u05-phrase-333"}, {"it": "parlare dell’arredamento di una stanza", "zh": "谈论房间陈设", "audio": "u05-phrase-285"}, {"it": "informarsi sull’eventuale presenza di oggetti", "zh": "询问是否有某些物品", "audio": "u05-phrase-344"}, {"it": "lamentarsi", "zh": "抱怨投诉", "audio": "u05-vocab-896"}, {"it": "descrivere un appartamento", "zh": "描述一套公寓", "audio": "u05-phrase-810"}, {"it": "prendere in affitto un alloggio", "zh": "租住房屋", "audio": "u05-phrase-505"}, {"it": "motivare una scelta", "zh": "说明选择理由", "audio": "u05-phrase-669"}, {"it": "c’è / ci sono", "zh": "c’è / ci sono（有）", "audio": "u05-phrase-376"}, {"it": "i verbi potere e venire", "zh": "动词 potere 与 venire", "audio": "u05-phrase-735"}, {"it": "le preposizioni di tempo da… a", "zh": "时间介词 da… a", "audio": "u05-phrase-693"}, {"it": "le preposizioni articolate", "zh": "缩合介词", "audio": "u05-phrase-894"}, {"it": "l’interrogativo quanto", "zh": "疑问词 quanto", "audio": "u05-phrase-978"}, {"it": "le stanze e gli oggetti della casa", "zh": "房间与家居物品", "audio": "u05-phrase-442"}, {"it": "i vari tipi di alloggio per le vacanze", "zh": "各类度假住宿", "audio": "u05-phrase-743"}, {"it": "i mesi e la data", "zh": "月份与日期", "audio": "u05-phrase-570"}, {"it": "i numeri ordinali", "zh": "序数词", "audio": "u05-phrase-824"}, {"it": "i numeri cardinali dopo 100", "zh": "100 以上基数词", "audio": "u05-phrase-601"}, {"it": "le doppie di b, c, d, g, p, t, z", "zh": "双辅音 b, c, d, g, p, t, z", "audio": "u05-phrase-264"}], "imageQuiz": [{"image": "assets/book-images/crop_p072.jpg", "page": 72, "pageWords": [], "answer": "i numeri cardinali dopo 100", "options": ["le preposizioni di tempo da… a", "parlare dell’arredamento di una stanza", "i numeri cardinali dopo 100", "prenotare una camera d’albergo"], "audio": "u05-phrase-601"}], "audioQuiz": [{"audio": "u05-phrase-376", "answer": "c’è / ci sono", "options": ["l’interrogativo quanto", "le stanze e gli oggetti della casa", "i vari tipi di alloggio per le vacanze", "c’è / ci sono"], "zh": "c’è / ci sono（有）"}, {"audio": "u05-vocab-896", "answer": "lamentarsi", "options": ["lamentarsi", "i verbi potere e venire", "descrivere un appartamento", "i numeri ordinali"], "zh": "抱怨投诉"}, {"audio": "u05-phrase-693", "answer": "le preposizioni di tempo da… a", "options": ["parlare dell’arredamento di una stanza", "le preposizioni articolate", "lamentarsi", "le preposizioni di tempo da… a"], "zh": "时间介词 da… a"}, {"audio": "u05-phrase-601", "answer": "i numeri cardinali dopo 100", "options": ["i numeri cardinali dopo 100", "le preposizioni articolate", "c’è / ci sono", "i mesi e la data"], "zh": "100 以上基数词"}, {"audio": "u05-phrase-344", "answer": "informarsi sull’eventuale presenza di oggetti", "options": ["c’è / ci sono", "informarsi sull’eventuale presenza di oggetti", "le preposizioni articolate", "i verbi potere e venire"], "zh": "询问是否有某些物品"}, {"audio": "u05-phrase-118", "answer": "prendere e dare informazioni", "options": ["prendere e dare informazioni", "prenotare una camera d’albergo", "l’interrogativo quanto", "le preposizioni articolate"], "zh": "获取与提供信息"}, {"audio": "u05-phrase-735", "answer": "i verbi potere e venire", "options": ["le preposizioni di tempo da… a", "lamentarsi", "le stanze e gli oggetti della casa", "i verbi potere e venire"], "zh": "动词 potere 与 venire"}, {"audio": "u05-phrase-810", "answer": "descrivere un appartamento", "options": ["prendere e dare informazioni", "chiedere e dire il prezzo di una camera", "descrivere un appartamento", "i numeri cardinali dopo 100"], "zh": "描述一套公寓"}, {"audio": "u05-phrase-570", "answer": "i mesi e la data", "options": ["le preposizioni di tempo da… a", "motivare una scelta", "prendere in affitto un alloggio", "i mesi e la data"], "zh": "月份与日期"}, {"audio": "u05-phrase-333", "answer": "chiedere e dire il prezzo di una camera", "options": ["informarsi sull’eventuale presenza di oggetti", "i mesi e la data", "chiedere e dire il prezzo di una camera", "le doppie di b, c, d, g, p, t, z"], "zh": "询问和告知房价"}], "pairs": [{"it": "chiedere e dire il prezzo di una camera", "zh": "询问和告知房价", "audio": "u05-phrase-333"}, {"it": "prendere in affitto un alloggio", "zh": "租住房屋", "audio": "u05-phrase-505"}, {"it": "prendere e dare informazioni", "zh": "获取与提供信息", "audio": "u05-phrase-118"}, {"it": "c’è / ci sono", "zh": "c’è / ci sono（有）", "audio": "u05-phrase-376"}, {"it": "descrivere un appartamento", "zh": "描述一套公寓", "audio": "u05-phrase-810"}, {"it": "parlare dell’arredamento di una stanza", "zh": "谈论房间陈设", "audio": "u05-phrase-285"}, {"it": "le preposizioni articolate", "zh": "缩合介词", "audio": "u05-phrase-894"}, {"it": "i numeri ordinali", "zh": "序数词", "audio": "u05-phrase-824"}], "quiz": [{"q": "时间介词 da… a", "answer": "le preposizioni di tempo da… a", "options": ["i numeri cardinali dopo 100", "le preposizioni di tempo da… a", "i mesi e la data", "i numeri ordinali"], "audio": "u05-phrase-693"}, {"q": "抱怨投诉", "answer": "lamentarsi", "options": ["prendere e dare informazioni", "informarsi sull’eventuale presenza di oggetti", "prendere in affitto un alloggio", "lamentarsi"], "audio": "u05-vocab-896"}, {"q": "月份与日期", "answer": "i mesi e la data", "options": ["i numeri cardinali dopo 100", "le doppie di b, c, d, g, p, t, z", "i mesi e la data", "le preposizioni di tempo da… a"], "audio": "u05-phrase-570"}, {"q": "描述一套公寓", "answer": "descrivere un appartamento", "options": ["parlare dell’arredamento di una stanza", "descrivere un appartamento", "l’interrogativo quanto", "le preposizioni di tempo da… a"], "audio": "u05-phrase-810"}, {"q": "说明选择理由", "answer": "motivare una scelta", "options": ["motivare una scelta", "le doppie di b, c, d, g, p, t, z", "chiedere e dire il prezzo di una camera", "c’è / ci sono"], "audio": "u05-phrase-669"}, {"q": "询问是否有某些物品", "answer": "informarsi sull’eventuale presenza di oggetti", "options": ["informarsi sull’eventuale presenza di oggetti", "chiedere e dire il prezzo di una camera", "le preposizioni articolate", "i numeri cardinali dopo 100"], "audio": "u05-phrase-344"}, {"q": "疑问词 quanto", "answer": "l’interrogativo quanto", "options": ["i mesi e la data", "le doppie di b, c, d, g, p, t, z", "i vari tipi di alloggio per le vacanze", "l’interrogativo quanto"], "audio": "u05-phrase-978"}, {"q": "获取与提供信息", "answer": "prendere e dare informazioni", "options": ["prendere e dare informazioni", "prenotare una camera d’albergo", "le doppie di b, c, d, g, p, t, z", "lamentarsi"], "audio": "u05-phrase-118"}, {"q": "租住房屋", "answer": "prendere in affitto un alloggio", "options": ["chiedere e dire il prezzo di una camera", "prendere in affitto un alloggio", "motivare una scelta", "lamentarsi"], "audio": "u05-phrase-505"}, {"q": "动词 potere 与 venire", "answer": "i verbi potere e venire", "options": ["i verbi potere e venire", "prendere e dare informazioni", "le stanze e gli oggetti della casa", "l’interrogativo quanto"], "audio": "u05-phrase-735"}], "cover": "volume-1/pages/p067.webp"};
+function $(s){return document.querySelector(s);}
+function $$(s,root){return Array.from((root||document).querySelectorAll(s));}
+function shuffle(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=a[i];a[i]=a[j];a[j]=t;}return a;}
+function speak(id){if(id&&window.NEAudio)NEAudio.play(id);}
+function progress(key,val){try{localStorage.setItem('ne_'+D.unit+'_'+key,val);}catch(e){}}
+function getProgress(key){try{return +localStorage.getItem('ne_'+D.unit+'_'+key)||0;}catch(e){return 0;}}
+
+/* Tabs */
+$$('.tab').forEach(function(t){t.onclick=function(){
+  $$('.tab').forEach(function(x){x.classList.remove('on');});
+  $$('.panel').forEach(function(x){x.classList.remove('on');});
+  t.classList.add('on');$('#p-'+t.dataset.k).classList.add('on');
+};});
+
+/* 闪卡 */
+var fi=0, known=getProgress('known');
+function renderFlash(){
+  var f=D.flash[fi%D.flash.length];
+  $('#fcWord').textContent=f.it; $('#fcZh').textContent=f.zh;
+  $('.flipcard').classList.remove('flipped');
+  $('#fcIdx').textContent=(fi%D.flash.length+1)+' / '+D.flash.length;
+  $('#fcProg').style.width=((fi%D.flash.length+1)/D.flash.length*100)+'%';
+  $('#fcKnown').textContent='已掌握 '+known+' 词';
+}
+$('#fcFlip').onclick=function(){$('.flipcard').classList.toggle('flipped');};
+$('#fcPrev').onclick=function(){fi=(fi-1+D.flash.length)%D.flash.length;renderFlash();};
+$('#fcNext').onclick=function(){fi=(fi+1)%D.flash.length;renderFlash();};
+$('#fcKnownBtn').onclick=function(){known++;progress('known',known);renderFlash();};
+$('#fcSpeak').onclick=function(){speak(D.flash[fi%D.flash.length].audio);};
+renderFlash();
+
+/* 通用题目渲染 */
+function renderQuiz(list,box,qkey,mode){
+  var q=list[box.i%list.length];
+  var opts=shuffle(q.options);
+  box.el.innerHTML='';
+  if(mode==='image'){
+    box.el.innerHTML='<div class="qbox"><img src="../'+q.image+'" alt="原书插图">'
+      +'<div class="opts"></div><div class="fb"></div>'
+      +'<div class="pagewords">原书同页词：'+(q.pageWords||[]).join(' · ')+'</div></div>';
+  }else if(mode==='audio'){
+    box.el.innerHTML='<div class="qbox"><button class="btn primary" id="qSpeak">🔊 播放发音</button>'
+      +'<div class="hint" style="margin-top:12px;">'+q.zh+'</div><div class="opts"></div><div class="fb"></div></div>';
+    $('#qSpeak').onclick=function(){speak(q.audio);};
+  }else{
+    box.el.innerHTML='<div class="qbox"><div class="quiz-q">'+q.q+'</div><div class="opts"></div><div class="fb"></div></div>';
+  }
+  var ow=box.el.querySelector('.opts');
+  opts.forEach(function(o){
+    var b=document.createElement('button');b.className='opt';b.textContent=o;
+    b.onclick=function(){
+      if(box.locked)return;box.locked=true;
+      var ok=(o===q.answer);
+      b.classList.add(ok?'correct':'wrong');
+      if(!ok){$$('.opt',ow).forEach(function(x){if(x.textContent===q.answer)x.classList.add('correct');});}
+      var fb=box.el.querySelector('.fb');
+      fb.className='fb '+(ok?'good':'bad');
+      fb.textContent=ok?'✅ 正确！':('❌ 正确答案：'+q.answer);
+      if(mode==='image'||mode==='audio')speak(q.audio);
+      setTimeout(function(){box.i++;box.locked=false;renderQuiz(list,box,qkey,mode);},ok?900:1800);
+    };
+    ow.appendChild(b);
+  });
+  progress(qkey+'_i',box.i);
+}
+function mkQuiz(id,list,key,mode){
+  var box={el:$('#'+id),i:getProgress(key+'_i'),locked:false};
+  renderQuiz(list,box,key,mode);
+  return box;
+}
+var iq=mkQuiz('imgQuiz',D.imageQuiz,'img', 'image');
+var aq=mkQuiz('audQuiz',D.audioQuiz,'aud', 'audio');
+var qq=mkQuiz('quizBox', D.quiz, 'quiz','quiz');
+
+/* 配对 */
+var selIt=null, doneMatch=0;
+function renderPairs(){
+  var itWrap=$('#mIt'), zhWrap=$('#mZh');
+  itWrap.innerHTML=''; zhWrap.innerHTML='';
+  shuffle(D.pairs).forEach(function(p){
+    var b=document.createElement('button');b.className='mitem';b.textContent=p.it;b.dataset.k=p.it;
+    b.onclick=function(){
+      if(b.classList.contains('done'))return;
+      $$('.mitem',itWrap).forEach(function(x){x.classList.remove('sel');});
+      b.classList.add('sel');selIt=b;speak(p.audio);
+    };
+    itWrap.appendChild(b);
+  });
+  shuffle(D.pairs).forEach(function(p){
+    var b=document.createElement('button');b.className='mitem';b.textContent=p.zh;b.dataset.k=p.it;
+    b.onclick=function(){
+      if(b.classList.contains('done'))return;
+      if(!selIt){return;}
+      if(selIt.dataset.k===p.it){
+        selIt.classList.add('done');b.classList.add('done');selIt=null;doneMatch++;
+        $('#mScore').textContent='已配对 '+doneMatch+' / '+D.pairs.length;
+        if(doneMatch===D.pairs.length){$('#mScore').textContent='🎉 全部配对完成！';progress('match',1);}
+      }else{b.classList.add('wrong');setTimeout(function(){b.classList.remove('wrong');},500);}
+    };
+    zhWrap.appendChild(b);
+  });
+  $('#mScore').textContent='已配对 '+doneMatch+' / '+D.pairs.length;
+}
+renderPairs();
+</script>
+</body>
+</html>
