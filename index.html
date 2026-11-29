@@ -1,264 +1,148 @@
 <!DOCTYPE html>
 <html lang="zh-CN">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>NUOVO Espresso Plus · Corso di italiano interattivo</title>
-  <link rel="icon" type="image/svg+xml" href="favicon.svg">
-  <link rel="stylesheet" href="assets/css/ne-styles.css">
-  <style>
-    /* ===== 总导航页专属样式 ===== */
-    .hero-main {
-      background: radial-gradient(ellipse 70% 50% at 50% 0%, rgba(212,230,241,0.5) 0%, transparent 60%),
-                  radial-gradient(ellipse 50% 40% at 30% 100%, rgba(254,249,231,0.7) 0%, transparent 50%),
-                  linear-gradient(180deg, #FEF9E7 0%, #FFF 50%, #FDFCFB 100%);
-      padding: 110px 24px 40px; text-align: center; position: relative; overflow: hidden;
-    }
-    .hero-main::before {
-      content: ""; position: absolute; top: 0; left: 0; right: 0; height: 5px;
-      background: linear-gradient(90deg, var(--ne-gold), var(--ne-orange), var(--ne-red));
-    }
-    .hero-main h1 {
-      font-family: var(--font-serif); font-size: clamp(32px, 5vw, 48px);
-      font-weight: 800; margin: 8px 0; color: var(--ne-blue);
-      background: linear-gradient(135deg, var(--ne-blue), var(--ne-blue-bright));
-      -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;
-    }
-    .hero-main .subtitle {
-      font-size: 18px; color: var(--ne-muted); font-style: italic; max-width: 600px; margin: 10px auto;
-    }
-    .hero-main .tagline {
-      max-width: 700px; margin: 16px auto 0; font-size: 14px; color: var(--ne-muted); line-height: 1.7;
-    }
-    .book-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
-      gap: 20px;
-      max-width: 960px;
-      margin: 0 auto;
-      padding: 10px 24px 40px;
-    }
-    .book-card {
-      background: #fff;
-      border: 1px solid var(--border-light);
-      border-radius: 16px;
-      padding: 24px 20px;
-      text-align: center;
-      box-shadow: 0 3px 15px rgba(0,0,0,0.05);
-      transition: transform 0.25s, box-shadow 0.25s;
-      position: relative;
-      overflow: hidden;
-    }
-    .book-card::before {
-      content: ""; position: absolute; top: 0; left: 0; right: 0; height: 4px;
-      background: linear-gradient(90deg, var(--ne-gold), var(--ne-orange), var(--ne-red));
-    }
-    .book-card:hover { transform: translateY(-5px); box-shadow: 0 8px 30px rgba(0,0,0,0.1); }
-    .book-card .level {
-      display: inline-block;
-      background: linear-gradient(135deg, var(--ne-light-blue), #D6EAF8);
-      color: var(--ne-blue);
-      font-size: 11px; font-weight: 700; padding: 4px 12px; border-radius: 100px;
-      text-transform: uppercase; letter-spacing: 0.5px;
-    }
-    .book-card h3 {
-      font-family: var(--font-serif);
-      font-size: 22px; font-weight: 800; color: var(--ne-dark);
-      margin: 12px 0 6px;
-    }
-    .book-card .book-subtitle {
-      font-size: 13px; color: var(--ne-muted); margin-bottom: 12px;
-    }
-    .book-card .desc {
-      font-size: 12px; color: var(--ne-muted); line-height: 1.6; margin-bottom: 16px;
-    }
-    .book-card .stats {
-      display: flex; justify-content: center; gap: 16px; margin-bottom: 16px; font-size: 12px; color: var(--ne-muted);
-    }
-    .book-card .stats span { display: flex; align-items: center; gap: 4px; }
-    .book-card .stats .num { font-weight: 700; color: var(--ne-red); font-size: 14px; }
-    .book-card .enter-btn {
-      display: inline-flex; align-items: center; gap: 6px;
-      padding: 10px 28px;
-      background: linear-gradient(135deg, var(--ne-red), var(--ne-red-dark));
-      color: #fff; border-radius: 100px; text-decoration: none;
-      font-weight: 600; font-size: 14px; transition: all 0.25s;
-      box-shadow: 0 3px 12px rgba(192,57,43,0.25);
-    }
-    .book-card .enter-btn:hover { transform: translateY(-2px); box-shadow: 0 6px 20px rgba(192,57,43,0.35); }
-    .page-section { max-width: 960px; margin: 0 auto; padding: 5px 24px; }
-    .page-section h2 {
-      font-family: var(--font-serif); font-size: 24px; font-weight: 800; color: var(--ne-blue);
-      margin: 5px 0 14px; display: flex; align-items: center; gap: 10px;
-      border-bottom: 3px solid var(--border-light); padding-bottom: 8px; position: relative;
-    }
-    .page-section h2::after {
-      content: ""; position: absolute; bottom: -3px; left: 0; width: 120px; height: 3px;
-      background: linear-gradient(90deg, var(--ne-gold), var(--ne-orange), var(--ne-red));
-      border-radius: 0 0 3px 3px;
-    }
-    .all-stats { display: grid; grid-template-columns: repeat(6,1fr); gap: 12px; max-width: 960px; margin: 20px auto; padding: 0 24px; }
-    .all-stats .stat-item { background: #fff; border: 1px solid var(--border-light); border-radius: 10px; padding: 14px 8px; text-align: center; }
-    .all-stats .stat-item .n { font-size: 22px; font-weight: 800; color: var(--ne-red); }
-    .all-stats .stat-item .l { font-size: 11px; color: var(--ne-muted); margin-top: 2px; }
-    footer { margin-top: 40px; }
-    @media (max-width: 768px) { .book-grid { grid-template-columns: 1fr; padding: 10px 16px 24px; } .all-stats { grid-template-columns: repeat(3,1fr); } }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>NUOVO Espresso Plus 1 · 按原书章节</title>
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="stylesheet" href="assets/css/ne-styles.css">
+
+<style>
+.home-hero{text-align:center;padding:54px 20px 40px;background:linear-gradient(160deg,#fffaf3,#fff);border-bottom:3px solid var(--ne-red);}
+.home-hero h1{font-family:Georgia,serif;font-size:44px;color:var(--ne-blue);margin:12px 0 6px;}
+.home-hero p{color:#777;font-size:15px;margin:4px 0;max-width:640px;margin-left:auto;margin-right:auto;line-height:1.7;}
+.chapter-grid{max-width:1180px;margin:0 auto;padding:34px 20px 60px;display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:18px;}
+.chapter-card{display:block;background:#fff;border:1px solid var(--border-light);border-radius:12px;overflow:hidden;text-decoration:none;color:inherit;transition:.2s;}
+.chapter-card:hover{transform:translateY(-3px);box-shadow:0 8px 24px rgba(0,0,0,.09);border-color:var(--ne-red);}
+.cc-cover{height:130px;background:#f3eee8;overflow:hidden;display:flex;align-items:center;justify-content:center;}
+.cc-cover img{height:100%;width:auto;object-fit:cover;opacity:.9;}
+.cc-body{padding:14px;}
+.cc-badge{display:inline-block;font-size:10px;letter-spacing:1px;color:var(--ne-red);font-weight:700;}
+.cc-body h3{font-family:Georgia,serif;font-size:18px;color:var(--ne-blue);margin:5px 0 3px;}
+.cc-body p{font-size:13px;color:#777;margin:0 0 8px;}
+.cc-page{font-size:11px;color:#aaa;}
+@media(max-width:768px){.home-hero h1{font-size:30px;}.chapter-grid{grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;}.cc-cover{height:100px;}}
+</style>
 </head>
 <body>
 <div class="scroll-progress" id="scrollProgress"></div>
 <nav class="top-nav" id="topNav">
-  <div class="nav-inner">
-    <a href="#" class="nav-logo">
-      <div class="ne-icon"></div>
-      NUOVO Espresso Plus <span style="font-weight:400;color:var(--ne-muted);font-size:14px;">Italiano A1 · 第一册</span>
-    </a>
-    <ul class="nav-links">
-      <li><a href="#books" class="active">Libri 教材</a></li>
-    </ul>
-  </div>
+ <div class="nav-inner">
+  <a href="index.html" class="nav-logo"><div class="ne-icon"></div>NUOVO Espresso Plus <span style="font-weight:400;color:var(--ne-muted);font-size:14px;">按原书章节</span></a>
+  <ul class="nav-links">
+   <li><a href="index.html" class="active">Indice 目录</a></li>
+   <li><a href="volume-1/index.html">Libro 原书页</a></li>
+   <li><a href="audio/vol1/README.md">Audio 发音</a></li>
+  </ul>
+ </div>
 </nav>
-
-<section class="hero-main">
-  <div class="level-badge"><span class="flag-it"></span> NUOVO Espresso Plus · 数字化课程</div>
-  <h1>NUOVO Espresso Plus</h1>
-  <p class="subtitle">Corso di italiano interattivo · Livello A1 · 第一册</p>
-  <p class="tagline">
-    用户上传 PDF 教材的原书电子版。<br>
-    保留原书 243 页扫描版式，支持目录直达、翻页缩放；意语词条发音走预录编号 mp3 接口。
-  </p>
+<section class="home-hero">
+ <div class="level-badge" style="display:inline-block;background:var(--ne-red);color:#fff;font-size:12px;padding:5px 14px;border-radius:20px;">ALMA Edizioni · A1</div>
+ <h1>NUOVO ESPRESSO PLUS 1</h1>
+ <p>按原书章节结构整理：10 课 · 4 个阶段复习 · 练习册 · 语法总表 · 不规则动词表</p>
+ <p>每章独立页面，含交际目标、语法词汇意中对照、原书插图与关键页</p>
 </section>
-
-
-<section class="page-section" id="pdf-intro" style="margin-top:26px;">
-  <h2 style="font-size:20px;">&#x1F4D8; Il libro · 教材介绍（据用户上传 PDF）</h2>
-  <div style="background:#fff;border:1px solid var(--border-light);border-radius:12px;padding:18px 22px;font-size:14px;line-height:1.8;color:var(--ne-dark);">
-    <p><strong>NUOVO ESPRESSO PLUS 1</strong> 是 <em>NUOVO ESPRESSO</em> 的全面更新版，凝聚了上千名教师多年使用反馈修订而成。第一册面向零起点初学者，提供约 <strong>90 课时</strong>课堂内容。</p>
-    <p>全书含 <strong>10 个教学单元</strong>，每单元配有：</p>
-    <ul style="margin:8px 0 12px 20px;">
-      <li>一页 <strong>Comunicazione e grammatica</strong>（交际与语法总结）</li>
-      <li>一页 <strong>In viaggio con Sara</strong> 视频栏目（跟随 Sara 游历意大利）</li>
-      <li>一页 <strong>Caffè culturale</strong> 文化角（短文与活动）</li>
-      <li>一页 <strong>Per finire</strong> 总结（词汇表、交际表、语法表、思维导图与语音练习）</li>
-    </ul>
-    <p>每 2–3 单元插入一个 <strong>Facciamo il punto</strong>（全书共 4 个），含创意总结、小组项目、游戏、<strong>认证考试模拟</strong>（听力/阅读/交际结构/写作/口语）与 <strong>Bilancio</strong> 自评。</p>
-    <p>视频栏目 <em>In viaggio con Sara</em> 带读者走遍意大利标志性地点：Portofino、Cinque Terre、Puglia、Siena、Capri、Lago di Garda 等。</p>
-    <p style="color:var(--ne-muted);font-size:12px;">出版社：ALMA Edizioni · 原书作者：Luciana Ziglio / Giovanna Rizzo</p>
-  </div>
-</section>
-
-<section class="page-section" id="books">
-  <h2>📚 Tutti i libri · 全部教材</h2>
-</section>
-
-<div class="book-grid">
-
-  <!-- NE1 -->
-  <div class="book-card">
-    <div class="level">A1 · 初级</div>
-    <h3>NUOVO Espresso Plus 1</h3>
-    <p class="book-subtitle">Libro dello studente e esercizi</p>
-    <div class="stats">
-      <span>📖 <span class="num">10</span> unità</span>
-      <span>📄 <span class="num">243</span> pagine 原书页</span>
-    </div>
-    <p class="desc">原书页面浏览器 · 10 单元 + 4 复习 + 语法与词汇表 · 完整保留教材版式</p>
-    <a href="volume-1/index.html" class="enter-btn">Entra &rarr;</a>
-  </div>
-
-  <!-- NE2 -->
-  <div class="book-card">
-    <div class="level">A2 · 初级</div>
-    <h3>NUOVO Espresso Plus 2</h3>
-    <p class="book-subtitle">Libro dello studente e esercizi</p>
-    <div class="stats">
-      <span>📖 <span class="num">10</span> unità</span>
-      <span>🔊 <span class="num">—</span> audio</span>
-    </div>
-    <p class="desc">内容待补充 · 🚧 即将上线</p>
-    <span style="opacity:.5;font-size:13px;">🚧 即将上线</span>
-  </div>
-
-  <!-- NE3 -->
-  <div class="book-card">
-    <div class="level">B1 · 中级</div>
-    <h3>NUOVO Espresso Plus 3</h3>
-    <p class="book-subtitle">Libro dello studente e esercizi</p>
-    <div class="stats">
-      <span>📖 <span class="num">10</span> unità</span>
-      <span>🔊 <span class="num">—</span> audio</span>
-    </div>
-    <p class="desc">内容待补充 · 🚧 即将上线</p>
-    <span style="opacity:.5;font-size:13px;">🚧 即将上线</span>
-  </div>
-
-  <!-- NE4 -->
-  <div class="book-card">
-    <div class="level">B2 · 中高级</div>
-    <h3>NUOVO Espresso Plus 4</h3>
-    <p class="book-subtitle">Libro dello studente e esercizi</p>
-    <div class="stats">
-      <span>📖 <span class="num">10</span> unità</span>
-      <span>🔊 <span class="num">—</span> audio</span>
-    </div>
-    <p class="desc">内容待补充 · 🚧 即将上线</p>
-    <span style="opacity:.5;font-size:13px;">🚧 即将上线</span>
-  </div>
-
-  <!-- NE5 -->
-  <div class="book-card">
-    <div class="level">C1 · 高级</div>
-    <h3>NUOVO Espresso Plus 5</h3>
-    <p class="book-subtitle">Libro dello studente e esercizi</p>
-    <div class="stats">
-      <span>📖 <span class="num">10</span> unità</span>
-      <span>🔊 <span class="num">—</span> audio</span>
-    </div>
-    <p class="desc">内容待补充 · 🚧 即将上线</p>
-    <span style="opacity:.5;font-size:13px;">🚧 即将上线</span>
-  </div>
-
-  <!-- NE6 -->
-  <div class="book-card">
-    <div class="level">C1 · 高级进阶</div>
-    <h3>NUOVO Espresso Plus 6</h3>
-    <p class="book-subtitle">Libro dello studente e esercizi</p>
-    <div class="stats">
-      <span>📖 <span class="num">10</span> unità</span>
-      <span>🔊 <span class="num">—</span> audio</span>
-    </div>
-    <p class="desc">内容待补充 · 🚧 即将上线</p>
-    <span style="opacity:.5;font-size:13px;">🚧 即将上线</span>
-  </div>
-
-</div>
-
-<section class="page-section">
-  <h2>📊 Statistiche · 总统计</h2>
-</section>
-
-<div class="all-stats">
-  <div class="stat-item"><div class="n">1</div><div class="l">libro 已上线</div></div>
-  <div class="stat-item"><div class="n">10</div><div class="l">unità 单元</div></div>
-  <div class="stat-item"><div class="n">243</div><div class="l">pagine 原书页面</div></div>
-  <div class="stat-item"><div class="n">2490</div><div class="l">audio 预留音频位</div></div>
-  <div class="stat-item"><div class="n">A1</div><div class="l">livello 级别</div></div>
-  <div class="stat-item"><div class="n">编号接口</div><div class="l">mp3 文件</div></div>
-</div>
-
+<div class="chapter-grid"><a class="chapter-card" href="chapters/lezione-1.html">
+ <div class="cc-cover"><img loading="lazy" src="volume-1/pages/p009.webp" alt=""></div>
+ <div class="cc-body"><span class="cc-badge">LEZIONE 1</span>
+ <h3>Primi contatti</h3><p>初次接触</p><span class="cc-page">原书 p.7</span></div>
+</a>
+<a class="chapter-card" href="chapters/lezione-2.html">
+ <div class="cc-cover"><img loading="lazy" src="volume-1/pages/p021.webp" alt=""></div>
+ <div class="cc-body"><span class="cc-badge">LEZIONE 2</span>
+ <h3>Io e gli altri</h3><p>我与他人</p><span class="cc-page">原书 p.19</span></div>
+</a>
+<a class="chapter-card" href="chapters/facciamo-1.html">
+ <div class="cc-cover"><img loading="lazy" src="volume-1/pages/p035.webp" alt=""></div>
+ <div class="cc-body"><span class="cc-badge">FACCIAMO IL PUNTO 1</span>
+ <h3>Facciamo il punto 1</h3><p>阶段复习 1</p><span class="cc-page">原书 p.33</span></div>
+</a>
+<a class="chapter-card" href="chapters/lezione-3.html">
+ <div class="cc-cover"><img loading="lazy" src="volume-1/pages/p041.webp" alt=""></div>
+ <div class="cc-body"><span class="cc-badge">LEZIONE 3</span>
+ <h3>Buon appetito!</h3><p>祝你胃口好！</p><span class="cc-page">原书 p.39</span></div>
+</a>
+<a class="chapter-card" href="chapters/lezione-4.html">
+ <div class="cc-cover"><img loading="lazy" src="volume-1/pages/p055.webp" alt=""></div>
+ <div class="cc-body"><span class="cc-badge">LEZIONE 4</span>
+ <h3>Tempo libero</h3><p>闲暇时光</p><span class="cc-page">原书 p.53</span></div>
+</a>
+<a class="chapter-card" href="chapters/lezione-5.html">
+ <div class="cc-cover"><img loading="lazy" src="volume-1/pages/p067.webp" alt=""></div>
+ <div class="cc-body"><span class="cc-badge">LEZIONE 5</span>
+ <h3>In albergo</h3><p>在酒店</p><span class="cc-page">原书 p.65</span></div>
+</a>
+<a class="chapter-card" href="chapters/facciamo-2.html">
+ <div class="cc-cover"><img loading="lazy" src="volume-1/pages/p081.webp" alt=""></div>
+ <div class="cc-body"><span class="cc-badge">FACCIAMO IL PUNTO 2</span>
+ <h3>Facciamo il punto 2</h3><p>阶段复习 2</p><span class="cc-page">原书 p.79</span></div>
+</a>
+<a class="chapter-card" href="chapters/lezione-6.html">
+ <div class="cc-cover"><img loading="lazy" src="volume-1/pages/p087.webp" alt=""></div>
+ <div class="cc-body"><span class="cc-badge">LEZIONE 6</span>
+ <h3>Tanti auguri!</h3><p>许多祝福！</p><span class="cc-page">原书 p.85</span></div>
+</a>
+<a class="chapter-card" href="chapters/lezione-7.html">
+ <div class="cc-cover"><img loading="lazy" src="volume-1/pages/p101.webp" alt=""></div>
+ <div class="cc-body"><span class="cc-badge">LEZIONE 7</span>
+ <h3>In giro in città</h3><p>城市漫游</p><span class="cc-page">原书 p.99</span></div>
+</a>
+<a class="chapter-card" href="chapters/lezione-8.html">
+ <div class="cc-cover"><img loading="lazy" src="volume-1/pages/p113.webp" alt=""></div>
+ <div class="cc-body"><span class="cc-badge">LEZIONE 8</span>
+ <h3>Italia da scoprire</h3><p>发现意大利</p><span class="cc-page">原书 p.111</span></div>
+</a>
+<a class="chapter-card" href="chapters/facciamo-3.html">
+ <div class="cc-cover"><img loading="lazy" src="volume-1/pages/p127.webp" alt=""></div>
+ <div class="cc-body"><span class="cc-badge">FACCIAMO IL PUNTO 3</span>
+ <h3>Facciamo il punto 3</h3><p>阶段复习 3</p><span class="cc-page">原书 p.125</span></div>
+</a>
+<a class="chapter-card" href="chapters/lezione-9.html">
+ <div class="cc-cover"><img loading="lazy" src="volume-1/pages/p133.webp" alt=""></div>
+ <div class="cc-body"><span class="cc-badge">LEZIONE 9</span>
+ <h3>Sapori d’Italia</h3><p>意大利风味</p><span class="cc-page">原书 p.131</span></div>
+</a>
+<a class="chapter-card" href="chapters/lezione-10.html">
+ <div class="cc-cover"><img loading="lazy" src="volume-1/pages/p145.webp" alt=""></div>
+ <div class="cc-body"><span class="cc-badge">LEZIONE 10</span>
+ <h3>La famiglia</h3><p>家庭</p><span class="cc-page">原书 p.143</span></div>
+</a>
+<a class="chapter-card" href="chapters/facciamo-4.html">
+ <div class="cc-cover"><img loading="lazy" src="volume-1/pages/p159.webp" alt=""></div>
+ <div class="cc-body"><span class="cc-badge">FACCIAMO IL PUNTO 4</span>
+ <h3>Facciamo il punto 4</h3><p>阶段复习 4</p><span class="cc-page">原书 p.157</span></div>
+</a>
+<a class="chapter-card" href="chapters/esercizi.html">
+ <div class="cc-cover"><img loading="lazy" src="volume-1/pages/p165.webp" alt=""></div>
+ <div class="cc-body"><span class="cc-badge">APPENDICE</span>
+ <h3>Eserciziario</h3><p>练习册</p><span class="cc-page">原书 p.163</span></div>
+</a>
+<a class="chapter-card" href="chapters/grammatica.html">
+ <div class="cc-cover"><img loading="lazy" src="volume-1/pages/p226.webp" alt=""></div>
+ <div class="cc-body"><span class="cc-badge">APPENDICE</span>
+ <h3>Grammatica</h3><p>语法总表</p><span class="cc-page">原书 p.224</span></div>
+</a>
+<a class="chapter-card" href="chapters/verbi-irregolari.html">
+ <div class="cc-cover"><img loading="lazy" src="volume-1/pages/p242.webp" alt=""></div>
+ <div class="cc-body"><span class="cc-badge">APPENDICE</span>
+ <h3>Lista dei verbi irregolari</h3><p>不规则动词表</p><span class="cc-page">原书 p.240</span></div>
+</a></div>
 <footer class="site-footer">
-  <div class="footer-logo">NUOVO Espresso Plus</div>
-  <p>Corso di lingua italiana per stranieri</p>
-  <p style="margin-top:8px;opacity:0.6;">Luciana Ziglio • Giovanna Rizzo · ALMA Edizioni</p>
+ <div class="footer-logo">NUOVO Espresso Plus 1</div>
+ <p>Corso di lingua italiana per stranieri · 按原书章节结构整理</p>
+ <p style="margin-top:8px;opacity:.6;">Luciana Ziglio • Giovanna Rizzo · ALMA Edizioni</p>
 </footer>
-
+<script src="assets/js/ne-audio-player.js"></script>
 <script>
-  window.addEventListener('scroll', () => {
-    const st = document.documentElement.scrollTop;
-    const sh = document.documentElement.scrollHeight - window.innerHeight;
-    document.getElementById('scrollProgress').style.width = (st/sh*100) + '%';
-    document.getElementById('topNav').classList.toggle('scrolled', st > 50);
+(function(){
+  var st=document.documentElement.scrollTop,sh=document.documentElement.scrollHeight-window.innerHeight;
+  var bar=document.getElementById('scrollProgress');
+  if(bar) window.addEventListener('scroll',function(){
+    var s=document.documentElement.scrollTop,h=document.documentElement.scrollHeight-window.innerHeight;
+    bar.style.width=(h>0?s/h*100:0)+'%';
   });
+  if(window.NEAudio) NEAudio.bind(document);
+})();
 </script>
 </body>
 </html>

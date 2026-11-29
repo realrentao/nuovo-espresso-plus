@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Eserciziario · 练习册 | NUOVO Espresso Plus 1</title>
+<link rel="icon" type="image/svg+xml" href="../favicon.svg">
+<link rel="stylesheet" href="../assets/css/ne-styles.css">
+
+<style>
+:root{--ne-red:#b7412c;--ne-blue:#1d4e79;--ne-muted:#6b7280;--border-light:#e5e7eb;}
+body{background:#fdfcf9;color:#222;}
+.chapter-hero{background:linear-gradient(160deg,#fffaf3,#fff);border-bottom:3px solid var(--ne-red);padding:90px 20px 28px;text-align:center;}
+.chapter-hero .level-badge{display:inline-block;background:var(--ne-red);color:#fff;font-size:12px;letter-spacing:1px;padding:5px 14px;border-radius:20px;margin-bottom:14px;}
+.chapter-hero h1{font-family:Georgia,serif;font-size:38px;color:var(--ne-blue);margin:0 0 6px;}
+.chapter-hero .zh{font-size:17px;color:var(--ne-muted);margin:0 0 12px;}
+.chapter-hero .meta{font-size:13px;color:#888;}
+.chapter-body{max-width:1080px;margin:0 auto;padding:26px 20px 50px;display:grid;grid-template-columns:190px 1fr;gap:28px;}
+.chapter-side{position:sticky;top:80px;align-self:start;background:#fff;border:1px solid var(--border-light);border-radius:10px;padding:14px;}
+.chapter-side h4{margin:0 0 8px;font-size:12px;color:#999;letter-spacing:1px;}
+.chapter-side a{display:block;padding:7px 9px;border-radius:6px;color:#444;text-decoration:none;font-size:14px;}
+.chapter-side a:hover{background:#f6efe8;color:var(--ne-red);}
+.chapter-main{min-width:0;}
+.sec{background:#fff;border:1px solid var(--border-light);border-radius:10px;padding:20px 22px;margin-bottom:20px;}
+.sec h2{font-family:Georgia,serif;color:var(--ne-red);font-size:20px;margin:0 0 4px;border-bottom:2px solid #f0e2d8;padding-bottom:8px;}
+.sec .sub{font-size:12px;color:#999;margin-bottom:14px;}
+.bilingual{list-style:none;padding:0;margin:0;}
+.bilingual li{display:flex;gap:12px;align-items:flex-start;padding:9px 4px;border-bottom:1px dashed #eee;}
+.bilingual li:last-child{border-bottom:0;}
+.bilingual .it{flex:1;font-size:15px;color:#222;}
+.bilingual .zh{flex:1;font-size:14px;color:#666;}
+.spk{border:0;background:#f3e9df;color:var(--ne-red);border-radius:5px;padding:2px 8px;cursor:pointer;font-size:13px;margin-right:6px;}
+.spk:hover{background:var(--ne-red);color:#fff;}
+.book-text{white-space:pre-wrap;line-height:1.75;font-size:14px;color:#333;background:#fffdf8;border-left:3px solid #e8c9a0;padding:14px 16px;border-radius:0 8px 8px 0;max-height:520px;overflow:auto;}
+.img-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px;}
+.img-grid figure{margin:0;background:#fafafa;border:1px solid #eee;border-radius:8px;padding:6px;text-align:center;}
+.img-grid img{max-width:100%;max-height:150px;object-fit:contain;display:block;margin:0 auto;}
+.img-grid figcaption{font-size:11px;color:#999;margin-top:5px;}
+.page-thumbs{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:10px;}
+.page-thumbs figure{margin:0;border:1px solid #ddd;border-radius:6px;overflow:hidden;background:#fff;}
+.page-thumbs img{width:100%;display:block;}
+.page-thumbs figcaption{font-size:11px;color:#666;padding:5px;text-align:center;}
+.chapter-nav{display:flex;justify-content:space-between;max-width:1080px;margin:0 auto 40px;padding:0 20px;}
+.chapter-nav a{background:#fff;border:1px solid var(--border-light);border-radius:8px;padding:12px 18px;text-decoration:none;color:var(--ne-blue);font-size:14px;}
+.chapter-nav a:hover{border-color:var(--ne-red);}
+@media(max-width:768px){
+ .chapter-body{grid-template-columns:1fr;padding:14px;}
+ .chapter-side{position:static;}
+ .chapter-hero h1{font-size:28px;}
+ .bilingual li{flex-direction:column;gap:3px;}
+}
+</style>
+</head>
+<body>
+<div class="scroll-progress" id="scrollProgress"></div>
+<nav class="top-nav" id="topNav">
+ <div class="nav-inner">
+  <a href="../index.html" class="nav-logo"><div class="ne-icon"></div>NUOVO Espresso Plus <span style="font-weight:400;color:var(--ne-muted);font-size:14px;">按原书章节</span></a>
+  <ul class="nav-links">
+   <li><a href="../index.html">Indice 目录</a></li>
+   <li><a href="../volume-1/index.html">Libro 原书页</a></li>
+   <li><a href="../audio/vol1/README.md">Audio 发音</a></li>
+  </ul>
+ </div>
+</nav>
+<section class="chapter-hero">
+ <div class="level-badge">ESERCIZIARIO · 原书 p.163</div>
+ <h1>Eserciziario</h1>
+ <p class="zh">练习册</p>
+ <p class="meta">NUOVO Espresso Plus 1 · ALMA Edizioni · A1</p>
+</section>
+<div class="chapter-body">
+ <aside class="chapter-side"><h4>本章内容</h4><a href="#comunicazione">交际目标</a><a href="#lessico">语法词汇</a><a href="#testo">原书正文</a><a href="#testo">原书正文</a><a href="#immagini">原书插图</a><a href="#pagine">原书页面</a></aside>
+ <main class="chapter-main">
+  <section class="sec" id="comunicazione"><h2>Comunicazione · 交际目标</h2><div class="sub">本章要学会用意大利语做什么</div><p style="color:#999;">—</p></section>
+  <section class="sec" id="lessico"><h2>Grammatica e lessico · 语法与词汇</h2><div class="sub">按原书目录顺序排列 · 点击 🔊 听发音（需上传录音）</div><p style="color:#999;">—</p></section>
+  
+  <section class="sec" id="testo"><h2>Dal libro · 原书正文</h2><div class="sub">按原书页顺序呈现文本层内容</div><p style="color:#888;">本单元在原书中以扫描页呈现，文字内容见上方交际目标与语法词汇清单；原书页面见下方缩略图。</p></section>
+  
+  <section class="sec" id="pagine"><h2>Pagine del libro · 原书页面</h2><div class="sub">本章关键页缩略图，点击查看原书浏览器</div><div class="page-thumbs"><figure><img loading="lazy" src="../volume-1/pages/p165.webp" alt="原书 p.163"><figcaption>原书 p.163 · PDF p.165</figcaption></figure>
+<figure><img loading="lazy" src="../volume-1/pages/p166.webp" alt="原书 p.164"><figcaption>原书 p.164 · PDF p.166</figcaption></figure>
+<figure><img loading="lazy" src="../volume-1/pages/p171.webp" alt="原书 p.169"><figcaption>原书 p.169 · PDF p.171</figcaption></figure>
+<figure><img loading="lazy" src="../volume-1/pages/p177.webp" alt="原书 p.175"><figcaption>原书 p.175 · PDF p.177</figcaption></figure></div></section>
+ </main>
+</div>
+<nav class="chapter-nav"><a href="facciamo-4.html">← Facciamo il punto 4 阶段复习 4</a><a href="grammatica.html">Grammatica 语法总表 →</a></nav>
+<footer class="site-footer">
+ <div class="footer-logo">NUOVO Espresso Plus 1</div>
+ <p>Corso di lingua italiana per stranieri · 按原书章节结构整理</p>
+ <p style="margin-top:8px;opacity:.6;">Luciana Ziglio • Giovanna Rizzo · ALMA Edizioni</p>
+</footer>
+<script src="../assets/js/ne-audio-player.js"></script>
+<script>
+(function(){
+  var st=document.documentElement.scrollTop,sh=document.documentElement.scrollHeight-window.innerHeight;
+  var bar=document.getElementById('scrollProgress');
+  if(bar) window.addEventListener('scroll',function(){
+    var s=document.documentElement.scrollTop,h=document.documentElement.scrollHeight-window.innerHeight;
+    bar.style.width=(h>0?s/h*100:0)+'%';
+  });
+  if(window.NEAudio) NEAudio.bind(document);
+})();
+</script>
+</body>
+</html>
