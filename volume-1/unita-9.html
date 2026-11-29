@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Unità 9 Sapori d’Italia — Nuovo Espresso Plus 1</title>
+<link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+<div class="italian-flag"><span class="green"></span><span class="white"></span><span class="red"></span></div>
+<div class="scroll-progress" id="scroll-progress"></div>
+<nav class="top-nav">
+  <a href="../index.html" class="logo">🇮🇹 Nuovo Espresso Plus</a>
+  <div class="nav-links">
+    <a href="../index.html">总导航</a>
+    <a href="index.html" class="active">第一册 A1</a>
+    <a href="facciamo-punto.html">复习</a>
+    <a href="grammatica.html">语法</a>
+    <a href="eserciziario.html">练习</a>
+  </div>
+  <button class="mobile-menu-toggle" aria-label="菜单">☰</button>
+  <div class="search-box"><input type="text" id="global-search" placeholder="Enter 全站搜索"></div>
+</nav>
+
+<div class="lesson-page">
+  <div class="lesson-header">
+    <div class="breadcrumb"><a href="../index.html">总导航</a> / <a href="index.html">第一册 · A1</a> / <span>Unità 9</span></div>
+    <h1>🇮🇹 Unità 9 — Sapori d’Italia</h1>
+    <p style="color:var(--text-secondary);margin-top:0.5rem;">意大利风味 · Nuovo Espresso Plus 1 · ALMA Edizioni</p>
+    <div class="unit-meta">
+      <span class="meta-chip">📖 原书 p.131 起</span>
+      <span class="meta-chip orange">🎧 录音音频接口已就绪</span>
+      <span class="meta-chip blue">🎬 In viaggio con Sara 9 — Il lago di Garda（第一部分）</span>
+    </div>
+    <div class="audio-note">
+      <h3>🎧 关于发音</h3>
+      <p>本页所有意大利语词汇与句子均可点击发音。发音使用<strong>预录音频文件</strong>，<strong>不使用浏览器语音合成</strong>。</p>
+      <p style="margin-top:.5rem;">音频按规则命名：<code>audio/vol1/u09/{类型}-{编号}.mp3</code>。上传对应录音后点击即自动生效；尚未上传时点击会显示「🔇 音频待上传」提示。</p>
+    </div>
+    <div class="section" style="margin-top:1.2rem;">
+      <div class="section-header" onclick="toggleSection(this)"><h2>🎯 Obiettivi · 本课目标</h2><span class="toggle-icon">▼</span></div>
+      <div class="section-body">
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:1.5rem;">
+          <div><h4 style="color:var(--italian-green);margin-bottom:.5rem;">💬 交际功能</h4><ul><li>谈论购物习惯</li><li>在食品店购物并表达愿望</li><li>谈论特产</li><li>比较饮食习惯</li><li>描述商店</li><li>询问并理解食谱</li></ul></div>
+          <div><h4 style="color:#e65100;margin-bottom:.5rem;">📐 语法与词汇</h4><ul><li>季节</li><li>食品及其容器</li><li>数量表达</li><li>单数部分冠词</li><li>直接宾语代词 lo / la / li / le 与 ne</li><li>无人称 si + 动词</li><li>价格</li><li>b 与 p 的发音</li></ul></div>
+        </div>
+        <p style="margin-top:1rem;padding:.8rem;background:#fff8e1;border-radius:8px;">
+          ☕ <strong>文化角：</strong>Prodotti tipici italiani · 意大利特产
+        </p>
+      </div>
+    </div>
+  </div>
+<div class="lesson-page">
+    <div class="lesson-header">
+      <div class="breadcrumb">
+        <a href="../index.html">总导航</a> / <a href="index.html">Nuovo Espresso Plus 1</a> / <span>Unità 8</span>
+      </div>
+      <h1>🇮🇹 Unità 9 — Sapori d’Italia</h1>
+      <p style="color:var(--text-secondary);margin-top:0.5rem;">
+        学习目标：购物买菜 · 食材配料 · 食谱 · 意大利美食 · 直接宾语代词
+      </p>
+      <div class="progress-bar"><div class="fill" style="width:0%"></div></div>
+    </div>
+
+    <!-- ===== VOCABOLARIO ===== -->
+    <div class="section">
+      <div class="section-header" onclick="toggleSection(this)">
+        <h2>📚 Vocabolario — 核心词汇</h2>
+        <span class="toggle-icon">▼</span>
+      </div>
+      <div class="section-body">
+        <div class="vocab-grid">
+          <div class="vocab-item"><span class="italian speak" data-audio="u09-vocab-001">il formaggio</span><span class="chinese">奶酪</span><button class="play-btn" data-audio="u09-vocab-001">🔊</button></div>
+          <div class="vocab-item"><span class="italian speak" data-audio="u09-vocab-002">il pane</span><span class="chinese">面包</span><button class="play-btn" data-audio="u09-vocab-002">🔊</button></div>
+          <div class="vocab-item"><span class="italian speak" data-audio="u09-vocab-003">la frutta</span><span class="chinese">水果</span><button class="play-btn" data-audio="u09-vocab-003">🔊</button></div>
+          <div class="vocab-item"><span class="italian speak" data-audio="u09-vocab-004">la verdura</span><span class="chinese">蔬菜</span><button class="play-btn" data-audio="u09-vocab-004">🔊</button></div>
+          <div class="vocab-item"><span class="italian speak" data-audio="u09-vocab-005">il mercato</span><span class="chinese">市场</span><button class="play-btn" data-audio="u09-vocab-005">🔊</button></div>
+          <div class="vocab-item"><span class="italian speak" data-audio="u09-vocab-006">la ricetta</span><span class="chinese">食谱</span><button class="play-btn" data-audio="u09-vocab-006">🔊</button></div>
+          <div class="vocab-item"><span class="italian speak" data-audio="u09-vocab-007">l'olio</span><span class="chinese">油</span><button class="play-btn" data-audio="u09-vocab-007">🔊</button></div>
+          <div class="vocab-item"><span class="italian speak" data-audio="u09-vocab-008">il sale</span><span class="chinese">盐</span><button class="play-btn" data-audio="u09-vocab-008">🔊</button></div>
+          <div class="vocab-item"><span class="italian speak" data-audio="u09-vocab-009">lo zucchero</span><span class="chinese">糖</span><button class="play-btn" data-audio="u09-vocab-009">🔊</button></div>
+          <div class="vocab-item"><span class="italian speak" data-audio="u09-vocab-010">la farina</span><span class="chinese">面粉</span><button class="play-btn" data-audio="u09-vocab-010">🔊</button></div>
+          <div class="vocab-item"><span class="italian speak" data-audio="u09-vocab-011">le uova</span><span class="chinese">鸡蛋</span><button class="play-btn" data-audio="u09-vocab-011">🔊</button></div>
+          <div class="vocab-item"><span class="italian speak" data-audio="u09-vocab-012">il latte</span><span class="chinese">牛奶</span><button class="play-btn" data-audio="u09-vocab-012">🔊</button></div>
+          <div class="vocab-item"><span class="italian speak" data-audio="u09-vocab-013">il prosciutto</span><span class="chinese">火腿</span><button class="play-btn" data-audio="u09-vocab-013">🔊</button></div>
+          <div class="vocab-item"><span class="italian speak" data-audio="u09-vocab-014">la spesa</span><span class="chinese">购物/采购</span><button class="play-btn" data-audio="u09-vocab-014">🔊</button></div>
+          <div class="vocab-item"><span class="italian speak" data-audio="u09-vocab-015">comprare</span><span class="chinese">买</span><button class="play-btn" data-audio="u09-vocab-015">🔊</button></div>
+          <div class="vocab-item"><span class="italian speak" data-audio="u09-vocab-016">cucinare</span><span class="chinese">做饭</span><button class="play-btn" data-audio="u09-vocab-016">🔊</button></div>
+          <div class="vocab-item"><span class="italian speak" data-audio="u09-vocab-017">tagliare</span><span class="chinese">切</span><button class="play-btn" data-audio="u09-vocab-017">🔊</button></div>
+          <div class="vocab-item"><span class="italian speak" data-audio="u09-vocab-018">mescolare</span><span class="chinese">混合</span><button class="play-btn" data-audio="u09-vocab-018">🔊</button></div>
+          <div class="vocab-item"><span class="italian speak" data-audio="u09-vocab-019">la ciotola</span><span class="chinese">碗</span><button class="play-btn" data-audio="u09-vocab-019">🔊</button></div>
+          <div class="vocab-item"><span class="italian speak" data-audio="u09-vocab-020">la padella</span><span class="chinese">平底锅</span><button class="play-btn" data-audio="u09-vocab-020">🔊</button></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ===== DIALOGHI ===== -->
+    <div class="section">
+      <div class="section-header" onclick="toggleSection(this)">
+        <h2>💬 Dialoghi — 情景对话</h2>
+        <span class="toggle-icon">▼</span>
+      </div>
+      <div class="section-body">
+        <h4 style="margin-bottom:0.5rem;">Dialogo 1: Al mercato</h4>
+        <div class="dialogue" id="dialogo1">
+          <div class="line">
+            <span class="speaker">Signora:</span>
+            <div class="text"><span class="ita speak" data-audio="u09-dialog-001">Buongiorno, quanto costano i pomodori?</span><div class="translation">早上好，西红柿多少钱？</div></div>
+          </div>
+          <div class="line">
+            <span class="speaker">Venditore:</span>
+            <div class="text"><span class="ita speak" data-audio="u09-dialog-002">3 euro al chilo. Sono molto freschi!</span><div class="translation">每公斤3欧元。非常新鲜！</div></div>
+          </div>
+          <div class="line">
+            <span class="speaker">Signora:</span>
+            <div class="text"><span class="ita speak" data-audio="u09-dialog-003">Ne prendo due chili. E quant'è la lattuga?</span><div class="translation">我要两公斤。生菜多少钱？</div></div>
+          </div>
+          <div class="line">
+            <span class="speaker">Venditore:</span>
+            <div class="text"><span class="ita speak" data-audio="u09-dialog-004">Un euro e cinquanta l'una. Un'altra cosa?</span><div class="translation">每棵1欧元50分。还要别的吗？</div></div>
+          </div>
+          <div class="line">
+            <span class="speaker">Signora:</span>
+            <div class="text"><span class="ita speak" data-audio="u09-dialog-005">No, grazie. Ecco 7 euro e 50.</span><div class="translation">不了，谢谢。这是7欧元50分。</div></div>
+          </div>
+          <button class="check-btn" onclick="NEAudio.playAll(this.closest('.dialogue'))">🔊 播放全部对话</button>
+        </div>
+
+        <h4 style="margin:1.5rem 0 0.5rem;">Dialogo 2: In cucina</h4>
+        <div class="dialogue" id="dialogo2">
+          <div class="line">
+            <span class="speaker">Marco:</span>
+            <div class="text"><span class="ita speak" data-audio="u09-dialog-006">Cosa prepari per cena?</span><div class="translation">你晚餐准备做什么？</div></div>
+          </div>
+          <div class="line">
+            <span class="speaker">Anna:</span>
+            <div class="text"><span class="ita speak" data-audio="u09-dialog-007">Faccio la pasta alla carbonara. È una ricetta tipica romana.</span><div class="translation">我做意大利面培根蛋酱。这是一道经典的罗马菜。</div></div>
+          </div>
+          <div class="line">
+            <span class="speaker">Marco:</span>
+            <div class="text"><span class="ita speak" data-audio="u09-dialog-008">Che ingredienti servono?</span><div class="translation">需要什么材料？</div></div>
+          </div>
+          <div class="line">
+            <span class="speaker">Anna:</span>
+            <div class="text"><span class="ita speak" data-audio="u09-dialog-009">Uova, guanciale, pecorino, pepe... e naturalmente la pasta!</span><div class="translation">鸡蛋、猪脸颊肉、佩科里诺奶酪、胡椒...当然还有意面！</div></div>
+          </div>
+          <div class="line">
+            <span class="speaker">Marco:</span>
+            <div class="text"><span class="ita speak" data-audio="u09-dialog-010">Che buona! Ti aiuto a cucinare.</span><div class="translation">真美味！我帮你做饭。</div></div>
+          </div>
+          <button class="check-btn" onclick="NEAudio.playAll(this.closest('.dialogue'))">🔊 播放全部对话</button>
+        </div>
+
+        <h4 style="margin:1.5rem 0 0.5rem;">Dialogo 3: Al supermercato</h4>
+        <div class="dialogue" id="dialogo3">
+          <div class="line">
+            <span class="speaker">Paolo:</span>
+            <div class="text"><span class="ita speak" data-audio="u09-dialog-011">Scusi, dov'è l'olio d'oliva?</span><div class="translation">打扰一下，橄榄油在哪里？</div></div>
+          </div>
+          <div class="line">
+            <span class="speaker">Commesso:</span>
+            <div class="text"><span class="ita speak" data-audio="u09-dialog-012">È al secondo scaffale, a sinistra.</span><div class="translation">在第二个货架，左边。</div></div>
+          </div>
+          <div class="line">
+            <span class="speaker">Paolo:</span>
+            <div class="text"><span class="ita speak" data-audio="u09-dialog-013">Grazie. Quanto costa questo formato?</span><div class="translation">谢谢。这种规格多少钱？</div></div>
+          </div>
+          <div class="line">
+            <span class="speaker">Commesso:</span>
+            <div class="text"><span class="ita speak" data-audio="u09-dialog-014">5 euro e 90 litro. È di ottima qualità.</span><div class="translation">每升5欧元90分。质量非常好。</div></div>
+          </div>
+          <button class="check-btn" onclick="NEAudio.playAll(this.closest('.dialogue'))">🔊 播放全部对话</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- ===== GRAMMATICA ===== -->
+    <div class="section">
+      <div class="section-header" onclick="toggleSection(this)">
+        <h2>📐 Grammatica — 语法详解</h2>
+        <span class="toggle-icon">▼</span>
+      </div>
+      <div class="section-body">
+        <div class="grammar-box">
+          <h4>1. 直接宾语代词 (Pronomi diretti)</h4>
+          <p>直接宾语代词代替已经提到过的人或物，避免重复。</p>
+          <table>
+            <tr><th>人称</th><th>代&nbsp;&nbsp;词</th><th>中文</th></tr>
+            <tr><td>io</td><td>mi</td><td>我</td></tr>
+            <tr><td>tu</td><td>ti</td><td>你</td></tr>
+            <tr><td>lui/lei/Lei</td><td>lo / la / La</td><td>他/她/您</td></tr>
+            <tr><td>noi</td><td>ci</td><td>我们</td></tr>
+            <tr><td>voi</td><td>vi</td><td>你们</td></tr>
+            <tr><td>loro</td><td>li / le</td><td>他们(阳)/她们(阴)</td></tr>
+          </table>
+          <p><strong>位置：</strong>置于变位动词之前。若动词是不定式，则附着于词尾（去掉 -e）。</p>
+          <p class="example">📌 Compri il pane? — Sì, <strong>lo</strong> compro. (你买面包吗？— 是的，我买它。)<br>
+          Hai comprato la frutta? — Sì, <strong>l'</strong>ho comprata. (你买了水果吗？— 是的，我买了它。)<br>
+          Voglio comprare le mele → Voglio comprar<strong>le</strong>. (我想买苹果 → 我想买它们。)</p>
+        </div>
+
+        <div class="grammar-box">
+          <h4>2. 直接宾语代词 + Passato Prossimo</h4>
+          <p>在近过去时中，当直接宾语代词为 <strong>lo, la, li, le</strong> 时，过去分词必须与代词性数一致：</p>
+          <table>
+            <tr><th>代词</th><th>例子</th><th>中文</th></tr>
+            <tr><td>lo (阳单)</td><td>L'ho comprato.</td><td>我买了它(阳)。</td></tr>
+            <tr><td>la (阴单)</td><td>L'ho comprata.</td><td>我买了它(阴)。</td></tr>
+            <tr><td>li (阳复)</td><td>Li ho comprati.</td><td>我买了它们(阳)。</td></tr>
+            <tr><td>le (阴复)</td><td>Le ho comprate.</td><td>我买了它们(阴)。</td></tr>
+          </table>
+          <p class="example">📌 Dove hai comprato la verdura? — <strong>L'</strong>ho comprata al mercato. (你蔬菜在哪儿买的？— 我在市场买的。)<br>
+          Hai preso i biglietti? — Sì, <strong>li</strong> ho presi ieri. (你拿到票了吗？— 是的，我昨天拿到的。)</p>
+        </div>
+
+        <div class="grammar-box">
+          <h4>3. 代词 ne 的用法</h4>
+          <p>Ne 代替 <strong>di + 名词</strong>，或表示部分/数量：</p>
+          <table>
+            <tr><th>用法</th><th>例子</th><th>中文</th></tr>
+            <tr><td>数量</td><td>Quante mele prendi? Ne prendo tre.</td><td>你拿几个苹果？我拿三个。</td></tr>
+            <tr><td>部分</td><td>Vuoi del pane? Sì, ne voglio un po'.</td><td>你想要面包吗？是的，我要一些。</td></tr>
+            <tr><td>介词 di</td><td>Parliamo del viaggio. Ne parliamo dopo.</td><td>我们谈旅行。我们稍后谈它。</td></tr>
+          </table>
+          <p class="example">📌 Quanta frutta vuoi? — <strong>Ne</strong> voglio due etti. (你要多少水果？— 我要两百克。)<br>
+          Hai dello zucchero? — Sì, <strong>ne</strong> ho. (你有糖吗？— 是的，我有。)</p>
+        </div>
+
+        <div class="grammar-box">
+          <h4>4. 无人称形式 Si (Il si impersonale)</h4>
+          <p>无人称 si 用于表达"人们"、"大家都"或泛指：</p>
+          <table>
+            <tr><th>结构</th><th>例子</th><th>中文</th></tr>
+            <tr><td>si + 第三人称单数</td><td>In Italia si mangia bene.</td><td>在意大利吃得很好。</td></tr>
+            <tr><td>si + 第三人称复数</td><td>Si vendono prodotti freschi.</td><td>这里出售新鲜产品。</td></tr>
+          </table>
+          <p class="example">📌 Come si dice in italiano? (用意大利语怎么说？)<br>
+          Qui si parla italiano. (这里说意大利语。)<br>
+          Si mangia la pasta tutti i giorni. (人们每天都吃意面。)</p>
+        </div>
+
+        <div class="grammar-box">
+          <h4>5. 重量和数量表达</h4>
+          <table>
+            <tr><th>意大利语</th><th>中文</th></tr>
+            <tr><td>un chilo (kg)</td><td>一公斤</td></tr>
+            <tr><td>un etto (hg)</td><td>一百克 (1/10公斤)</td></tr>
+            <tr><td>un grammo</td><td>一克</td></tr>
+            <tr><td>un litro</td><td>一升</td></tr>
+            <tr><td>un pezzo</td><td>一块/一片</td></tr>
+            <tr><td>una confezione</td><td>一包</td></tr>
+            <tr><td>un po' di</td><td>一点儿</td></tr>
+          </table>
+          <p class="example">📌 Vorrei un chilo di mele. (我想要一公斤苹果。)<br>
+          Due etti di prosciutto, per favore. (请来两百克火腿。)</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- ===== ESERCIZI ===== -->
+    <div class="section">
+      <div class="section-header" onclick="toggleSection(this)">
+        <h2>✏️ Esercizi — 交互练习</h2>
+        <span class="toggle-icon">▼</span>
+      </div>
+      <div class="section-body">
+        <p style="margin-bottom:1rem;">得分: <strong id="quiz-score">0/0</strong></p>
+
+        <div class="exercise" data-type="multiple" data-correct="lo">
+          <h4>Esercizio 1: 直接宾语代词 (阳单)</h4>
+          <div class="question">"Compri il pane?" — "Sì, _____ compro."</div>
+          <div class="options">
+            <label><input type="radio" name="q1" value="la"> la</label>
+            <label><input type="radio" name="q1" value="lo"> lo</label>
+            <label><input type="radio" name="q1" value="li"> li</label>
+          </div>
+          <button class="check-btn">检查答案</button>
+          <div class="feedback"></div>
+        </div>
+
+        <div class="exercise" data-type="multiple" data-correct="l'ho comprata">
+          <h4>Esercizio 2: 代词 + passato prossimo</h4>
+          <div class="question">"Hai comprato la frutta?" — "Sì, _____ al mercato."</div>
+          <div class="options">
+            <label><input type="radio" name="q2" value="l'ho comprato"> l'ho comprato</label>
+            <label><input type="radio" name="q2" value="l'ho comprata"> l'ho comprata</label>
+            <label><input type="radio" name="q2" value="l'ho comprate"> l'ho comprate</label>
+          </div>
+          <button class="check-btn">检查答案</button>
+          <div class="feedback"></div>
+        </div>
+
+        <div class="exercise" data-type="multiple" data-correct="Ne">
+          <h4>Esercizio 3: 代词 ne</h4>
+          <div class="question">"Quante mele prendi?" — "_____ prendo tre."</div>
+          <div class="options">
+            <label><input type="radio" name="q3" value="Li"> Li</label>
+            <label><input type="radio" name="q3" value="Ne"> Ne</label>
+            <label><input type="radio" name="q3" value="Le"> Le</label>
+          </div>
+          <button class="check-btn">检查答案</button>
+          <div class="feedback"></div>
+        </div>
+
+        <div class="exercise" data-type="multiple" data-correct="si mangia">
+          <h4>Esercizio 4: 无人称 si</h4>
+          <div class="question">In Italia _____ bene.</div>
+          <div class="options">
+            <label><input type="radio" name="q4" value="si mangia"> si mangia</label>
+            <label><input type="radio" name="q4" value="si mangiano"> si mangiano</label>
+            <label><input type="radio" name="q4" value="mangia"> mangia</label>
+          </div>
+          <button class="check-btn">检查答案</button>
+          <div class="feedback"></div>
+        </div>
+
+        <div class="exercise" data-type="multiple" data-correct="cucinare">
+          <h4>Esercizio 5: 厨房词汇</h4>
+          <div class="question">"Preparare il cibo" significa _____.</div>
+          <div class="options">
+            <label><input type="radio" name="q5" value="cucinare"> cucinare</label>
+            <label><input type="radio" name="q5" value="comprare"> comprare</label>
+            <label><input type="radio" name="q5" value="mangiare"> mangiare</label>
+          </div>
+          <button class="check-btn">检查答案</button>
+          <div class="feedback"></div>
+        </div>
+
+        <div class="exercise" data-type="fill">
+          <h4>Esercizio 6: 填空 — 买食材</h4>
+          <div class="question">
+            Buongiorno, <input type="text" class="fill-input" data-answer="vorrei" placeholder="?"> un chilo di mele.
+            Quanto <input type="text" class="fill-input" data-answer="costano" placeholder="?"> i pomodori?
+            <input type="text" class="fill-input" data-answer="Li" placeholder="?"> prendo.
+            <input type="text" class="fill-input" data-answer="Grazie" placeholder="?"> e arrivederci!
+          </div>
+          <button class="check-btn">检查答案</button>
+          <div class="feedback"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ===== FLASHCARDS ===== -->
+    <div class="section">
+      <div class="section-header" onclick="toggleSection(this)">
+        <h2>🃏 Flashcard — 单词卡片</h2>
+        <span class="toggle-icon">▼</span>
+      </div>
+      <div class="section-body">
+        <div id="flashcard-deck"></div>
+        <script>
+          const deck = new FlashCardDeck([
+            { front: 'il formaggio', back: '奶酪', example: 'Il formaggio parmigiano è buono.' },
+            { front: 'il pane', back: '面包', example: 'Compro il pane fresco.' },
+            { front: 'la frutta', back: '水果', example: 'La frutta è fresca.' },
+            { front: 'la verdura', back: '蔬菜', example: 'Mangio molta verdura.' },
+            { front: 'il mercato', back: '市场', example: 'Vado al mercato.' },
+            { front: 'la ricetta', back: '食谱', example: 'Questa ricetta è facile.' },
+            { front: 'comprare', back: '买', example: 'Compro la pasta.' },
+            { front: 'cucinare', back: '做饭', example: 'Cucino per la famiglia.' },
+            { front: 'lo', back: '他/它（直接代词）', example: 'Lo compro.' },
+            { front: 'ne', back: '（部分代词）', example: 'Ne voglio due.' },
+          ]);
+          document.addEventListener('DOMContentLoaded', () => deck.render('flashcard-deck'));
+        </script>
+      </div>
+    </div>
+
+    <!-- ===== RIEPILOGO ===== -->
+    <div class="section">
+      <div class="section-header" onclick="toggleSection(this)">
+        <h2>📝 Riepilogo — 本单元总结</h2>
+        <span class="toggle-icon">▼</span>
+      </div>
+      <div class="section-body">
+        <p>✅ 在本单元中，你学到了：</p>
+        <ul style="margin:1rem 0;padding-left:1.5rem;line-height:2;">
+          <li>食材和调味品词汇</li>
+          <li>市场和超市购物表达</li>
+          <li>直接宾语代词：<strong>mi, ti, lo, la, ci, vi, li, le</strong></li>
+          <li>代词 + passato prossimo 的性数一致</li>
+          <li>部分代词 <strong>ne</strong> 的用法</li>
+          <li>无人称形式 <strong>si</strong></li>
+          <li>重量和数量单位</li>
+        </ul>
+        <p style="text-align:center;margin-top:1.5rem;">
+          <a href="unit9.html" class="check-btn" style="text-decoration:none;display:inline-block;">继续 → Unità 9: Vita quotidiana</a>
+        </p>
+      </div>
+    </div>
+  </div>
+
+  
+
+    <div class="nav-buttons">
+      <a class="prev" href="unita-8.html">← 上一单元</a>
+      <a class="home" href="index.html">📚 返回第一册</a>
+      <a href="unita-10.html">下一单元 →</a>
+    </div>
+</div>
+
+<div class="audio-status" id="audio-status">🔇 音频待上传</div>
+<footer style="background:#2d3436;color:#b2bec3;padding:2rem;text-align:center;margin-top:2rem;">
+  <p style="color:#fff;font-weight:700;">🇮🇹 Nuovo Espresso Plus 1 · Unità 9 — Sapori d’Italia</p>
+  <p style="font-size:.85rem;">面向中国学习者的意中对照学习站 · 音频为外置录音接口</p>
+</footer>
+<script src="../assets/js/audio.js"></script>
+<script src="../assets/js/main.js"></script>
+</body>
+</html>

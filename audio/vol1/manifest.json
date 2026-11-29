@@ -1,0 +1,4952 @@
+{
+  "u00-gram-001": {
+    "text": "il / lo / la / i / gli / le",
+    "file": "audio/vol1/u00/gram-001.mp3",
+    "unit": 0,
+    "type": "gram",
+    "type_zh": "语法例句",
+    "num": 1,
+    "pages": [
+      "grammatica.html"
+    ]
+  },
+  "u00-gram-002": {
+    "text": "un / uno / una / un’",
+    "file": "audio/vol1/u00/gram-002.mp3",
+    "unit": 0,
+    "type": "gram",
+    "type_zh": "语法例句",
+    "num": 2,
+    "pages": [
+      "grammatica.html"
+    ]
+  },
+  "u00-gram-003": {
+    "text": "-o → -i；-a → -e；-e → -i",
+    "file": "audio/vol1/u00/gram-003.mp3",
+    "unit": 0,
+    "type": "gram",
+    "type_zh": "语法例句",
+    "num": 3,
+    "pages": [
+      "grammatica.html"
+    ]
+  },
+  "u00-gram-004": {
+    "text": "不变名词",
+    "file": "audio/vol1/u00/gram-004.mp3",
+    "unit": 0,
+    "type": "gram",
+    "type_zh": "语法例句",
+    "num": 4,
+    "pages": [
+      "grammatica.html"
+    ]
+  },
+  "u00-gram-005": {
+    "text": "io sono / tu sei / lui è",
+    "file": "audio/vol1/u00/gram-005.mp3",
+    "unit": 0,
+    "type": "gram",
+    "type_zh": "语法例句",
+    "num": 5,
+    "pages": [
+      "grammatica.html"
+    ]
+  },
+  "u00-gram-006": {
+    "text": "noi siamo / voi siete / loro sono",
+    "file": "audio/vol1/u00/gram-006.mp3",
+    "unit": 0,
+    "type": "gram",
+    "type_zh": "语法例句",
+    "num": 6,
+    "pages": [
+      "grammatica.html"
+    ]
+  },
+  "u00-gram-007": {
+    "text": "io ho / tu hai / lui ha",
+    "file": "audio/vol1/u00/gram-007.mp3",
+    "unit": 0,
+    "type": "gram",
+    "type_zh": "语法例句",
+    "num": 7,
+    "pages": [
+      "grammatica.html"
+    ]
+  },
+  "u00-gram-008": {
+    "text": "noi abbiamo / voi avete / loro hanno",
+    "file": "audio/vol1/u00/gram-008.mp3",
+    "unit": 0,
+    "type": "gram",
+    "type_zh": "语法例句",
+    "num": 8,
+    "pages": [
+      "grammatica.html"
+    ]
+  },
+  "u00-gram-009": {
+    "text": "parlo / parli / parla / parliamo / parlate / parlano",
+    "file": "audio/vol1/u00/gram-009.mp3",
+    "unit": 0,
+    "type": "gram",
+    "type_zh": "语法例句",
+    "num": 9,
+    "pages": [
+      "grammatica.html"
+    ]
+  },
+  "u00-gram-010": {
+    "text": "abitare, lavorare, studiare",
+    "file": "audio/vol1/u00/gram-010.mp3",
+    "unit": 0,
+    "type": "gram",
+    "type_zh": "语法例句",
+    "num": 10,
+    "pages": [
+      "grammatica.html"
+    ]
+  },
+  "u00-gram-011": {
+    "text": "vendo / vendi / vende / vendiamo / vendete / vendono",
+    "file": "audio/vol1/u00/gram-011.mp3",
+    "unit": 0,
+    "type": "gram",
+    "type_zh": "语法例句",
+    "num": 11,
+    "pages": [
+      "grammatica.html"
+    ]
+  },
+  "u00-gram-012": {
+    "text": "prendere, bere, leggere",
+    "file": "audio/vol1/u00/gram-012.mp3",
+    "unit": 0,
+    "type": "gram",
+    "type_zh": "语法例句",
+    "num": 12,
+    "pages": [
+      "grammatica.html"
+    ]
+  },
+  "u00-gram-013": {
+    "text": "dormo / dormi / dorme / dormiamo / dormite / dormono",
+    "file": "audio/vol1/u00/gram-013.mp3",
+    "unit": 0,
+    "type": "gram",
+    "type_zh": "语法例句",
+    "num": 13,
+    "pages": [
+      "grammatica.html"
+    ]
+  },
+  "u00-gram-014": {
+    "text": "andare, uscire, finire",
+    "file": "audio/vol1/u00/gram-014.mp3",
+    "unit": 0,
+    "type": "gram",
+    "type_zh": "语法例句",
+    "num": 14,
+    "pages": [
+      "grammatica.html"
+    ]
+  },
+  "u00-gram-015": {
+    "text": "avere/essere + 过去分词",
+    "file": "audio/vol1/u00/gram-015.mp3",
+    "unit": 0,
+    "type": "gram",
+    "type_zh": "语法例句",
+    "num": 15,
+    "pages": [
+      "grammatica.html"
+    ]
+  },
+  "u00-gram-016": {
+    "text": "规则分词 -ato / -uto / -ito",
+    "file": "audio/vol1/u00/gram-016.mp3",
+    "unit": 0,
+    "type": "gram",
+    "type_zh": "语法例句",
+    "num": 16,
+    "pages": [
+      "grammatica.html"
+    ]
+  },
+  "u00-gram-017": {
+    "text": "不规则分词",
+    "file": "audio/vol1/u00/gram-017.mp3",
+    "unit": 0,
+    "type": "gram",
+    "type_zh": "语法例句",
+    "num": 17,
+    "pages": [
+      "grammatica.html"
+    ]
+  },
+  "u00-gram-018": {
+    "text": "mi / ti / si / ci / vi / si + 动词",
+    "file": "audio/vol1/u00/gram-018.mp3",
+    "unit": 0,
+    "type": "gram",
+    "type_zh": "语法例句",
+    "num": 18,
+    "pages": [
+      "grammatica.html"
+    ]
+  },
+  "u00-gram-019": {
+    "text": "passato prossimo 中用 essere",
+    "file": "audio/vol1/u00/gram-019.mp3",
+    "unit": 0,
+    "type": "gram",
+    "type_zh": "语法例句",
+    "num": 19,
+    "pages": [
+      "grammatica.html"
+    ]
+  },
+  "u00-gram-020": {
+    "text": "mio / tuo / suo / nostro / vostro / loro",
+    "file": "audio/vol1/u00/gram-020.mp3",
+    "unit": 0,
+    "type": "gram",
+    "type_zh": "语法例句",
+    "num": 20,
+    "pages": [
+      "grammatica.html"
+    ]
+  },
+  "u00-gram-021": {
+    "text": "与名词性数一致",
+    "file": "audio/vol1/u00/gram-021.mp3",
+    "unit": 0,
+    "type": "gram",
+    "type_zh": "语法例句",
+    "num": 21,
+    "pages": [
+      "grammatica.html"
+    ]
+  },
+  "u00-gram-022": {
+    "text": "lo / la / li / le",
+    "file": "audio/vol1/u00/gram-022.mp3",
+    "unit": 0,
+    "type": "gram",
+    "type_zh": "语法例句",
+    "num": 22,
+    "pages": [
+      "grammatica.html"
+    ]
+  },
+  "u00-gram-023": {
+    "text": "ne",
+    "file": "audio/vol1/u00/gram-023.mp3",
+    "unit": 0,
+    "type": "gram",
+    "type_zh": "语法例句",
+    "num": 23,
+    "pages": [
+      "grammatica.html"
+    ]
+  },
+  "u00-gram-024": {
+    "text": "mi / ti / gli / le / ci / vi / loro",
+    "file": "audio/vol1/u00/gram-024.mp3",
+    "unit": 0,
+    "type": "gram",
+    "type_zh": "语法例句",
+    "num": 24,
+    "pages": [
+      "grammatica.html"
+    ]
+  },
+  "u00-gram-025": {
+    "text": "piacere 的用法",
+    "file": "audio/vol1/u00/gram-025.mp3",
+    "unit": 0,
+    "type": "gram",
+    "type_zh": "语法例句",
+    "num": 25,
+    "pages": [
+      "grammatica.html"
+    ]
+  },
+  "u00-gram-026": {
+    "text": "a + il = al, a + la = alla",
+    "file": "audio/vol1/u00/gram-026.mp3",
+    "unit": 0,
+    "type": "gram",
+    "type_zh": "语法例句",
+    "num": 26,
+    "pages": [
+      "grammatica.html"
+    ]
+  },
+  "u00-gram-027": {
+    "text": "di + il = del, in + il = nel",
+    "file": "audio/vol1/u00/gram-027.mp3",
+    "unit": 0,
+    "type": "gram",
+    "type_zh": "语法例句",
+    "num": 27,
+    "pages": [
+      "grammatica.html"
+    ]
+  },
+  "u00-gram-028": {
+    "text": "del / della / dei / delle",
+    "file": "audio/vol1/u00/gram-028.mp3",
+    "unit": 0,
+    "type": "gram",
+    "type_zh": "语法例句",
+    "num": 28,
+    "pages": [
+      "grammatica.html"
+    ]
+  },
+  "u00-gram-029": {
+    "text": "单数不可数",
+    "file": "audio/vol1/u00/gram-029.mp3",
+    "unit": 0,
+    "type": "gram",
+    "type_zh": "语法例句",
+    "num": 29,
+    "pages": [
+      "grammatica.html"
+    ]
+  },
+  "u00-gram-030": {
+    "text": "come / chi / che / cosa / dove",
+    "file": "audio/vol1/u00/gram-030.mp3",
+    "unit": 0,
+    "type": "gram",
+    "type_zh": "语法例句",
+    "num": 30,
+    "pages": [
+      "grammatica.html"
+    ]
+  },
+  "u00-gram-031": {
+    "text": "quando / perché / quanto / quale / quanti",
+    "file": "audio/vol1/u00/gram-031.mp3",
+    "unit": 0,
+    "type": "gram",
+    "type_zh": "语法例句",
+    "num": 31,
+    "pages": [
+      "grammatica.html"
+    ]
+  },
+  "u00-gram-032": {
+    "text": "non + 动词",
+    "file": "audio/vol1/u00/gram-032.mp3",
+    "unit": 0,
+    "type": "gram",
+    "type_zh": "语法例句",
+    "num": 32,
+    "pages": [
+      "grammatica.html"
+    ]
+  },
+  "u00-gram-033": {
+    "text": "non… mai / non… più",
+    "file": "audio/vol1/u00/gram-033.mp3",
+    "unit": 0,
+    "type": "gram",
+    "type_zh": "语法例句",
+    "num": 33,
+    "pages": [
+      "grammatica.html"
+    ]
+  },
+  "u00-gram-034": {
+    "text": "两性四形",
+    "file": "audio/vol1/u00/gram-034.mp3",
+    "unit": 0,
+    "type": "gram",
+    "type_zh": "语法例句",
+    "num": 34,
+    "pages": [
+      "grammatica.html"
+    ]
+  },
+  "u00-gram-035": {
+    "text": "-co/-ca、-go/-ga",
+    "file": "audio/vol1/u00/gram-035.mp3",
+    "unit": 0,
+    "type": "gram",
+    "type_zh": "语法例句",
+    "num": 35,
+    "pages": [
+      "grammatica.html"
+    ]
+  },
+  "u00-gram-036": {
+    "text": "sempre / spesso / di solito / a volte / mai",
+    "file": "audio/vol1/u00/gram-036.mp3",
+    "unit": 0,
+    "type": "gram",
+    "type_zh": "语法例句",
+    "num": 36,
+    "pages": [
+      "grammatica.html"
+    ]
+  },
+  "u00-gram-037": {
+    "text": "时间的表达",
+    "file": "audio/vol1/u00/gram-037.mp3",
+    "unit": 0,
+    "type": "gram",
+    "type_zh": "语法例句",
+    "num": 37,
+    "pages": [
+      "grammatica.html"
+    ]
+  },
+  "u01-alfabeto-001": {
+    "text": "A - a",
+    "file": "audio/vol1/u01/alfabeto-001.mp3",
+    "unit": 1,
+    "type": "alfabeto",
+    "type_zh": "字母",
+    "num": 1,
+    "pages": [
+      "unita-1.html"
+    ]
+  },
+  "u01-alfabeto-002": {
+    "text": "B - bi",
+    "file": "audio/vol1/u01/alfabeto-002.mp3",
+    "unit": 1,
+    "type": "alfabeto",
+    "type_zh": "字母",
+    "num": 2,
+    "pages": [
+      "unita-1.html"
+    ]
+  },
+  "u01-alfabeto-003": {
+    "text": "C - ci",
+    "file": "audio/vol1/u01/alfabeto-003.mp3",
+    "unit": 1,
+    "type": "alfabeto",
+    "type_zh": "字母",
+    "num": 3,
+    "pages": [
+      "unita-1.html"
+    ]
+  },
+  "u01-alfabeto-004": {
+    "text": "D - di",
+    "file": "audio/vol1/u01/alfabeto-004.mp3",
+    "unit": 1,
+    "type": "alfabeto",
+    "type_zh": "字母",
+    "num": 4,
+    "pages": [
+      "unita-1.html"
+    ]
+  },
+  "u01-alfabeto-005": {
+    "text": "E - e",
+    "file": "audio/vol1/u01/alfabeto-005.mp3",
+    "unit": 1,
+    "type": "alfabeto",
+    "type_zh": "字母",
+    "num": 5,
+    "pages": [
+      "unita-1.html"
+    ]
+  },
+  "u01-alfabeto-006": {
+    "text": "F - effe",
+    "file": "audio/vol1/u01/alfabeto-006.mp3",
+    "unit": 1,
+    "type": "alfabeto",
+    "type_zh": "字母",
+    "num": 6,
+    "pages": [
+      "unita-1.html"
+    ]
+  },
+  "u01-alfabeto-007": {
+    "text": "G - gi",
+    "file": "audio/vol1/u01/alfabeto-007.mp3",
+    "unit": 1,
+    "type": "alfabeto",
+    "type_zh": "字母",
+    "num": 7,
+    "pages": [
+      "unita-1.html"
+    ]
+  },
+  "u01-alfabeto-008": {
+    "text": "H - acca",
+    "file": "audio/vol1/u01/alfabeto-008.mp3",
+    "unit": 1,
+    "type": "alfabeto",
+    "type_zh": "字母",
+    "num": 8,
+    "pages": [
+      "unita-1.html"
+    ]
+  },
+  "u01-alfabeto-009": {
+    "text": "I - i",
+    "file": "audio/vol1/u01/alfabeto-009.mp3",
+    "unit": 1,
+    "type": "alfabeto",
+    "type_zh": "字母",
+    "num": 9,
+    "pages": [
+      "unita-1.html"
+    ]
+  },
+  "u01-alfabeto-010": {
+    "text": "L - elle",
+    "file": "audio/vol1/u01/alfabeto-010.mp3",
+    "unit": 1,
+    "type": "alfabeto",
+    "type_zh": "字母",
+    "num": 10,
+    "pages": [
+      "unita-1.html"
+    ]
+  },
+  "u01-alfabeto-011": {
+    "text": "M - emme",
+    "file": "audio/vol1/u01/alfabeto-011.mp3",
+    "unit": 1,
+    "type": "alfabeto",
+    "type_zh": "字母",
+    "num": 11,
+    "pages": [
+      "unita-1.html"
+    ]
+  },
+  "u01-alfabeto-012": {
+    "text": "N - enne",
+    "file": "audio/vol1/u01/alfabeto-012.mp3",
+    "unit": 1,
+    "type": "alfabeto",
+    "type_zh": "字母",
+    "num": 12,
+    "pages": [
+      "unita-1.html"
+    ]
+  },
+  "u01-alfabeto-013": {
+    "text": "O - o",
+    "file": "audio/vol1/u01/alfabeto-013.mp3",
+    "unit": 1,
+    "type": "alfabeto",
+    "type_zh": "字母",
+    "num": 13,
+    "pages": [
+      "unita-1.html"
+    ]
+  },
+  "u01-alfabeto-014": {
+    "text": "P - pi",
+    "file": "audio/vol1/u01/alfabeto-014.mp3",
+    "unit": 1,
+    "type": "alfabeto",
+    "type_zh": "字母",
+    "num": 14,
+    "pages": [
+      "unita-1.html"
+    ]
+  },
+  "u01-alfabeto-015": {
+    "text": "Q - cu",
+    "file": "audio/vol1/u01/alfabeto-015.mp3",
+    "unit": 1,
+    "type": "alfabeto",
+    "type_zh": "字母",
+    "num": 15,
+    "pages": [
+      "unita-1.html"
+    ]
+  },
+  "u01-alfabeto-016": {
+    "text": "R - erre",
+    "file": "audio/vol1/u01/alfabeto-016.mp3",
+    "unit": 1,
+    "type": "alfabeto",
+    "type_zh": "字母",
+    "num": 16,
+    "pages": [
+      "unita-1.html"
+    ]
+  },
+  "u01-alfabeto-017": {
+    "text": "S - esse",
+    "file": "audio/vol1/u01/alfabeto-017.mp3",
+    "unit": 1,
+    "type": "alfabeto",
+    "type_zh": "字母",
+    "num": 17,
+    "pages": [
+      "unita-1.html"
+    ]
+  },
+  "u01-alfabeto-018": {
+    "text": "T - ti",
+    "file": "audio/vol1/u01/alfabeto-018.mp3",
+    "unit": 1,
+    "type": "alfabeto",
+    "type_zh": "字母",
+    "num": 18,
+    "pages": [
+      "unita-1.html"
+    ]
+  },
+  "u01-alfabeto-019": {
+    "text": "U - u",
+    "file": "audio/vol1/u01/alfabeto-019.mp3",
+    "unit": 1,
+    "type": "alfabeto",
+    "type_zh": "字母",
+    "num": 19,
+    "pages": [
+      "unita-1.html"
+    ]
+  },
+  "u01-alfabeto-020": {
+    "text": "V - vi",
+    "file": "audio/vol1/u01/alfabeto-020.mp3",
+    "unit": 1,
+    "type": "alfabeto",
+    "type_zh": "字母",
+    "num": 20,
+    "pages": [
+      "unita-1.html"
+    ]
+  },
+  "u01-alfabeto-021": {
+    "text": "Z - zeta",
+    "file": "audio/vol1/u01/alfabeto-021.mp3",
+    "unit": 1,
+    "type": "alfabeto",
+    "type_zh": "字母",
+    "num": 21,
+    "pages": [
+      "unita-1.html"
+    ]
+  },
+  "u01-alfabeto-022": {
+    "text": "🔊 播放整个字母表",
+    "file": "audio/vol1/u01/alfabeto-022.mp3",
+    "unit": 1,
+    "type": "alfabeto",
+    "type_zh": "字母",
+    "num": 22,
+    "pages": [
+      "unita-1.html"
+    ]
+  },
+  "u01-dialog-001": {
+    "text": "Ciao! Come ti chiami?",
+    "file": "audio/vol1/u01/dialog-001.mp3",
+    "unit": 1,
+    "type": "dialog",
+    "type_zh": "对话",
+    "num": 1,
+    "pages": [
+      "unita-1.html"
+    ]
+  },
+  "u01-dialog-002": {
+    "text": "Ciao! Mi chiamo Laura. E tu?",
+    "file": "audio/vol1/u01/dialog-002.mp3",
+    "unit": 1,
+    "type": "dialog",
+    "type_zh": "对话",
+    "num": 2,
+    "pages": [
+      "unita-1.html"
+    ]
+  },
+  "u01-dialog-003": {
+    "text": "Io sono Marco. Piacere!",
+    "file": "audio/vol1/u01/dialog-003.mp3",
+    "unit": 1,
+    "type": "dialog",
+    "type_zh": "对话",
+    "num": 3,
+    "pages": [
+      "unita-1.html"
+    ]
+  },
+  "u01-dialog-004": {
+    "text": "Piacere, Marco!",
+    "file": "audio/vol1/u01/dialog-004.mp3",
+    "unit": 1,
+    "type": "dialog",
+    "type_zh": "对话",
+    "num": 4,
+    "pages": [
+      "unita-1.html"
+    ]
+  },
+  "u01-dialog-005": {
+    "text": "Ciao, sono Paolo. Di dove sei?",
+    "file": "audio/vol1/u01/dialog-005.mp3",
+    "unit": 1,
+    "type": "dialog",
+    "type_zh": "对话",
+    "num": 5,
+    "pages": [
+      "unita-1.html"
+    ]
+  },
+  "u01-dialog-006": {
+    "text": "Sono italiana, di Roma. E tu?",
+    "file": "audio/vol1/u01/dialog-006.mp3",
+    "unit": 1,
+    "type": "dialog",
+    "type_zh": "对话",
+    "num": 6,
+    "pages": [
+      "unita-1.html"
+    ]
+  },
+  "u01-dialog-007": {
+    "text": "Io sono americano, di New York.",
+    "file": "audio/vol1/u01/dialog-007.mp3",
+    "unit": 1,
+    "type": "dialog",
+    "type_zh": "对话",
+    "num": 7,
+    "pages": [
+      "unita-1.html"
+    ]
+  },
+  "u01-dialog-008": {
+    "text": "Ah, che bello! Benvenuto in Italia!",
+    "file": "audio/vol1/u01/dialog-008.mp3",
+    "unit": 1,
+    "type": "dialog",
+    "type_zh": "对话",
+    "num": 8,
+    "pages": [
+      "unita-1.html"
+    ]
+  },
+  "u01-dialog-009": {
+    "text": "Buongiorno! Lei come si chiama?",
+    "file": "audio/vol1/u01/dialog-009.mp3",
+    "unit": 1,
+    "type": "dialog",
+    "type_zh": "对话",
+    "num": 9,
+    "pages": [
+      "unita-1.html"
+    ]
+  },
+  "u01-dialog-010": {
+    "text": "Buongiorno! Mi chiamo Maria Bianchi. E Lei?",
+    "file": "audio/vol1/u01/dialog-010.mp3",
+    "unit": 1,
+    "type": "dialog",
+    "type_zh": "对话",
+    "num": 10,
+    "pages": [
+      "unita-1.html"
+    ]
+  },
+  "u01-dialog-011": {
+    "text": "Io sono Carlo Verdi. Piacere, signora!",
+    "file": "audio/vol1/u01/dialog-011.mp3",
+    "unit": 1,
+    "type": "dialog",
+    "type_zh": "对话",
+    "num": 11,
+    "pages": [
+      "unita-1.html"
+    ]
+  },
+  "u01-dialog-012": {
+    "text": "Molto lieta, signor Verdi!",
+    "file": "audio/vol1/u01/dialog-012.mp3",
+    "unit": 1,
+    "type": "dialog",
+    "type_zh": "对话",
+    "num": 12,
+    "pages": [
+      "unita-1.html"
+    ]
+  },
+  "u01-gram-001": {
+    "text": "io",
+    "file": "audio/vol1/u01/gram-001.mp3",
+    "unit": 1,
+    "type": "gram",
+    "type_zh": "语法例句",
+    "num": 1,
+    "pages": [
+      "unita-1.html"
+    ]
+  },
+  "u01-gram-002": {
+    "text": "tu",
+    "file": "audio/vol1/u01/gram-002.mp3",
+    "unit": 1,
+    "type": "gram",
+    "type_zh": "语法例句",
+    "num": 2,
+    "pages": [
+      "unita-1.html"
+    ]
+  },
+  "u01-gram-003": {
+    "text": "Lei",
+    "file": "audio/vol1/u01/gram-003.mp3",
+    "unit": 1,
+    "type": "gram",
+    "type_zh": "语法例句",
+    "num": 3,
+    "pages": [
+      "unita-1.html"
+    ]
+  },
+  "u01-gram-004": {
+    "text": "lui",
+    "file": "audio/vol1/u01/gram-004.mp3",
+    "unit": 1,
+    "type": "gram",
+    "type_zh": "语法例句",
+    "num": 4,
+    "pages": [
+      "unita-1.html"
+    ]
+  },
+  "u01-gram-005": {
+    "text": "lei",
+    "file": "audio/vol1/u01/gram-005.mp3",
+    "unit": 1,
+    "type": "gram",
+    "type_zh": "语法例句",
+    "num": 5,
+    "pages": [
+      "unita-1.html"
+    ]
+  },
+  "u01-gram-006": {
+    "text": "noi",
+    "file": "audio/vol1/u01/gram-006.mp3",
+    "unit": 1,
+    "type": "gram",
+    "type_zh": "语法例句",
+    "num": 6,
+    "pages": [
+      "unita-1.html"
+    ]
+  },
+  "u01-gram-007": {
+    "text": "voi",
+    "file": "audio/vol1/u01/gram-007.mp3",
+    "unit": 1,
+    "type": "gram",
+    "type_zh": "语法例句",
+    "num": 7,
+    "pages": [
+      "unita-1.html"
+    ]
+  },
+  "u01-gram-008": {
+    "text": "loro",
+    "file": "audio/vol1/u01/gram-008.mp3",
+    "unit": 1,
+    "type": "gram",
+    "type_zh": "语法例句",
+    "num": 8,
+    "pages": [
+      "unita-1.html"
+    ]
+  },
+  "u01-gram-009": {
+    "text": "sono",
+    "file": "audio/vol1/u01/gram-009.mp3",
+    "unit": 1,
+    "type": "gram",
+    "type_zh": "语法例句",
+    "num": 9,
+    "pages": [
+      "unita-1.html"
+    ]
+  },
+  "u01-gram-010": {
+    "text": "sei",
+    "file": "audio/vol1/u01/gram-010.mp3",
+    "unit": 1,
+    "type": "gram",
+    "type_zh": "语法例句",
+    "num": 10,
+    "pages": [
+      "unita-1.html"
+    ]
+  },
+  "u01-gram-011": {
+    "text": "è",
+    "file": "audio/vol1/u01/gram-011.mp3",
+    "unit": 1,
+    "type": "gram",
+    "type_zh": "语法例句",
+    "num": 11,
+    "pages": [
+      "unita-1.html"
+    ]
+  },
+  "u01-gram-012": {
+    "text": "siamo",
+    "file": "audio/vol1/u01/gram-012.mp3",
+    "unit": 1,
+    "type": "gram",
+    "type_zh": "语法例句",
+    "num": 12,
+    "pages": [
+      "unita-1.html"
+    ]
+  },
+  "u01-gram-013": {
+    "text": "siete",
+    "file": "audio/vol1/u01/gram-013.mp3",
+    "unit": 1,
+    "type": "gram",
+    "type_zh": "语法例句",
+    "num": 13,
+    "pages": [
+      "unita-1.html"
+    ]
+  },
+  "u01-gram-014": {
+    "text": "sono",
+    "file": "audio/vol1/u01/gram-014.mp3",
+    "unit": 1,
+    "type": "gram",
+    "type_zh": "语法例句",
+    "num": 14,
+    "pages": [
+      "unita-1.html"
+    ]
+  },
+  "u01-gram-015": {
+    "text": "ho",
+    "file": "audio/vol1/u01/gram-015.mp3",
+    "unit": 1,
+    "type": "gram",
+    "type_zh": "语法例句",
+    "num": 15,
+    "pages": [
+      "unita-1.html"
+    ]
+  },
+  "u01-gram-016": {
+    "text": "hai",
+    "file": "audio/vol1/u01/gram-016.mp3",
+    "unit": 1,
+    "type": "gram",
+    "type_zh": "语法例句",
+    "num": 16,
+    "pages": [
+      "unita-1.html"
+    ]
+  },
+  "u01-gram-017": {
+    "text": "ha",
+    "file": "audio/vol1/u01/gram-017.mp3",
+    "unit": 1,
+    "type": "gram",
+    "type_zh": "语法例句",
+    "num": 17,
+    "pages": [
+      "unita-1.html"
+    ]
+  },
+  "u01-gram-018": {
+    "text": "abbiamo",
+    "file": "audio/vol1/u01/gram-018.mp3",
+    "unit": 1,
+    "type": "gram",
+    "type_zh": "语法例句",
+    "num": 18,
+    "pages": [
+      "unita-1.html"
+    ]
+  },
+  "u01-gram-019": {
+    "text": "avete",
+    "file": "audio/vol1/u01/gram-019.mp3",
+    "unit": 1,
+    "type": "gram",
+    "type_zh": "语法例句",
+    "num": 19,
+    "pages": [
+      "unita-1.html"
+    ]
+  },
+  "u01-gram-020": {
+    "text": "hanno",
+    "file": "audio/vol1/u01/gram-020.mp3",
+    "unit": 1,
+    "type": "gram",
+    "type_zh": "语法例句",
+    "num": 20,
+    "pages": [
+      "unita-1.html"
+    ]
+  },
+  "u01-num-001": {
+    "text": "0 - zero",
+    "file": "audio/vol1/u01/num-001.mp3",
+    "unit": 1,
+    "type": "num",
+    "type_zh": "数字",
+    "num": 1,
+    "pages": [
+      "unita-1.html"
+    ]
+  },
+  "u01-num-002": {
+    "text": "1 - uno",
+    "file": "audio/vol1/u01/num-002.mp3",
+    "unit": 1,
+    "type": "num",
+    "type_zh": "数字",
+    "num": 2,
+    "pages": [
+      "unita-1.html"
+    ]
+  },
+  "u01-num-003": {
+    "text": "2 - due",
+    "file": "audio/vol1/u01/num-003.mp3",
+    "unit": 1,
+    "type": "num",
+    "type_zh": "数字",
+    "num": 3,
+    "pages": [
+      "unita-1.html"
+    ]
+  },
+  "u01-num-004": {
+    "text": "3 - tre",
+    "file": "audio/vol1/u01/num-004.mp3",
+    "unit": 1,
+    "type": "num",
+    "type_zh": "数字",
+    "num": 4,
+    "pages": [
+      "unita-1.html"
+    ]
+  },
+  "u01-num-005": {
+    "text": "4 - quattro",
+    "file": "audio/vol1/u01/num-005.mp3",
+    "unit": 1,
+    "type": "num",
+    "type_zh": "数字",
+    "num": 5,
+    "pages": [
+      "unita-1.html"
+    ]
+  },
+  "u01-num-006": {
+    "text": "5 - cinque",
+    "file": "audio/vol1/u01/num-006.mp3",
+    "unit": 1,
+    "type": "num",
+    "type_zh": "数字",
+    "num": 6,
+    "pages": [
+      "unita-1.html"
+    ]
+  },
+  "u01-num-007": {
+    "text": "6 - sei",
+    "file": "audio/vol1/u01/num-007.mp3",
+    "unit": 1,
+    "type": "num",
+    "type_zh": "数字",
+    "num": 7,
+    "pages": [
+      "unita-1.html"
+    ]
+  },
+  "u01-num-008": {
+    "text": "7 - sette",
+    "file": "audio/vol1/u01/num-008.mp3",
+    "unit": 1,
+    "type": "num",
+    "type_zh": "数字",
+    "num": 8,
+    "pages": [
+      "unita-1.html"
+    ]
+  },
+  "u01-num-009": {
+    "text": "8 - otto",
+    "file": "audio/vol1/u01/num-009.mp3",
+    "unit": 1,
+    "type": "num",
+    "type_zh": "数字",
+    "num": 9,
+    "pages": [
+      "unita-1.html"
+    ]
+  },
+  "u01-num-010": {
+    "text": "9 - nove",
+    "file": "audio/vol1/u01/num-010.mp3",
+    "unit": 1,
+    "type": "num",
+    "type_zh": "数字",
+    "num": 10,
+    "pages": [
+      "unita-1.html"
+    ]
+  },
+  "u01-num-011": {
+    "text": "10 - dieci",
+    "file": "audio/vol1/u01/num-011.mp3",
+    "unit": 1,
+    "type": "num",
+    "type_zh": "数字",
+    "num": 11,
+    "pages": [
+      "unita-1.html"
+    ]
+  },
+  "u01-num-012": {
+    "text": "11 - undici",
+    "file": "audio/vol1/u01/num-012.mp3",
+    "unit": 1,
+    "type": "num",
+    "type_zh": "数字",
+    "num": 12,
+    "pages": [
+      "unita-1.html"
+    ]
+  },
+  "u01-num-013": {
+    "text": "12 - dodici",
+    "file": "audio/vol1/u01/num-013.mp3",
+    "unit": 1,
+    "type": "num",
+    "type_zh": "数字",
+    "num": 13,
+    "pages": [
+      "unita-1.html"
+    ]
+  },
+  "u01-num-014": {
+    "text": "13 - tredici",
+    "file": "audio/vol1/u01/num-014.mp3",
+    "unit": 1,
+    "type": "num",
+    "type_zh": "数字",
+    "num": 14,
+    "pages": [
+      "unita-1.html"
+    ]
+  },
+  "u01-num-015": {
+    "text": "14 - quattordici",
+    "file": "audio/vol1/u01/num-015.mp3",
+    "unit": 1,
+    "type": "num",
+    "type_zh": "数字",
+    "num": 15,
+    "pages": [
+      "unita-1.html"
+    ]
+  },
+  "u01-num-016": {
+    "text": "15 - quindici",
+    "file": "audio/vol1/u01/num-016.mp3",
+    "unit": 1,
+    "type": "num",
+    "type_zh": "数字",
+    "num": 16,
+    "pages": [
+      "unita-1.html"
+    ]
+  },
+  "u01-num-017": {
+    "text": "16 - sedici",
+    "file": "audio/vol1/u01/num-017.mp3",
+    "unit": 1,
+    "type": "num",
+    "type_zh": "数字",
+    "num": 17,
+    "pages": [
+      "unita-1.html"
+    ]
+  },
+  "u01-num-018": {
+    "text": "17 - diciassette",
+    "file": "audio/vol1/u01/num-018.mp3",
+    "unit": 1,
+    "type": "num",
+    "type_zh": "数字",
+    "num": 18,
+    "pages": [
+      "unita-1.html"
+    ]
+  },
+  "u01-num-019": {
+    "text": "18 - diciotto",
+    "file": "audio/vol1/u01/num-019.mp3",
+    "unit": 1,
+    "type": "num",
+    "type_zh": "数字",
+    "num": 19,
+    "pages": [
+      "unita-1.html"
+    ]
+  },
+  "u01-num-020": {
+    "text": "19 - diciannove",
+    "file": "audio/vol1/u01/num-020.mp3",
+    "unit": 1,
+    "type": "num",
+    "type_zh": "数字",
+    "num": 20,
+    "pages": [
+      "unita-1.html"
+    ]
+  },
+  "u01-num-021": {
+    "text": "20 - venti",
+    "file": "audio/vol1/u01/num-021.mp3",
+    "unit": 1,
+    "type": "num",
+    "type_zh": "数字",
+    "num": 21,
+    "pages": [
+      "unita-1.html"
+    ]
+  },
+  "u01-vocab-001": {
+    "text": "ciao",
+    "file": "audio/vol1/u01/vocab-001.mp3",
+    "unit": 1,
+    "type": "vocab",
+    "type_zh": "词汇",
+    "num": 1,
+    "pages": [
+      "unita-1.html"
+    ]
+  },
+  "u01-vocab-002": {
+    "text": "buongiorno",
+    "file": "audio/vol1/u01/vocab-002.mp3",
+    "unit": 1,
+    "type": "vocab",
+    "type_zh": "词汇",
+    "num": 2,
+    "pages": [
+      "unita-1.html"
+    ]
+  },
+  "u01-vocab-003": {
+    "text": "buonasera",
+    "file": "audio/vol1/u01/vocab-003.mp3",
+    "unit": 1,
+    "type": "vocab",
+    "type_zh": "词汇",
+    "num": 3,
+    "pages": [
+      "unita-1.html"
+    ]
+  },
+  "u01-vocab-004": {
+    "text": "arrivederci",
+    "file": "audio/vol1/u01/vocab-004.mp3",
+    "unit": 1,
+    "type": "vocab",
+    "type_zh": "词汇",
+    "num": 4,
+    "pages": [
+      "unita-1.html"
+    ]
+  },
+  "u01-vocab-005": {
+    "text": "il nome",
+    "file": "audio/vol1/u01/vocab-005.mp3",
+    "unit": 1,
+    "type": "vocab",
+    "type_zh": "词汇",
+    "num": 5,
+    "pages": [
+      "unita-1.html"
+    ]
+  },
+  "u01-vocab-006": {
+    "text": "mi chiamo",
+    "file": "audio/vol1/u01/vocab-006.mp3",
+    "unit": 1,
+    "type": "vocab",
+    "type_zh": "词汇",
+    "num": 6,
+    "pages": [
+      "unita-1.html"
+    ]
+  },
+  "u01-vocab-007": {
+    "text": "come ti chiami?",
+    "file": "audio/vol1/u01/vocab-007.mp3",
+    "unit": 1,
+    "type": "vocab",
+    "type_zh": "词汇",
+    "num": 7,
+    "pages": [
+      "unita-1.html"
+    ]
+  },
+  "u01-vocab-008": {
+    "text": "di dove sei?",
+    "file": "audio/vol1/u01/vocab-008.mp3",
+    "unit": 1,
+    "type": "vocab",
+    "type_zh": "词汇",
+    "num": 8,
+    "pages": [
+      "unita-1.html"
+    ]
+  },
+  "u01-vocab-009": {
+    "text": "italiano/a",
+    "file": "audio/vol1/u01/vocab-009.mp3",
+    "unit": 1,
+    "type": "vocab",
+    "type_zh": "词汇",
+    "num": 9,
+    "pages": [
+      "unita-1.html"
+    ]
+  },
+  "u01-vocab-010": {
+    "text": "il/la",
+    "file": "audio/vol1/u01/vocab-010.mp3",
+    "unit": 1,
+    "type": "vocab",
+    "type_zh": "词汇",
+    "num": 10,
+    "pages": [
+      "unita-1.html"
+    ]
+  },
+  "u01-vocab-011": {
+    "text": "sì",
+    "file": "audio/vol1/u01/vocab-011.mp3",
+    "unit": 1,
+    "type": "vocab",
+    "type_zh": "词汇",
+    "num": 11,
+    "pages": [
+      "unita-1.html"
+    ]
+  },
+  "u01-vocab-012": {
+    "text": "no",
+    "file": "audio/vol1/u01/vocab-012.mp3",
+    "unit": 1,
+    "type": "vocab",
+    "type_zh": "词汇",
+    "num": 12,
+    "pages": [
+      "unita-1.html"
+    ]
+  },
+  "u01-vocab-013": {
+    "text": "grazie",
+    "file": "audio/vol1/u01/vocab-013.mp3",
+    "unit": 1,
+    "type": "vocab",
+    "type_zh": "词汇",
+    "num": 13,
+    "pages": [
+      "unita-1.html"
+    ]
+  },
+  "u01-vocab-014": {
+    "text": "prego",
+    "file": "audio/vol1/u01/vocab-014.mp3",
+    "unit": 1,
+    "type": "vocab",
+    "type_zh": "词汇",
+    "num": 14,
+    "pages": [
+      "unita-1.html"
+    ]
+  },
+  "u01-vocab-015": {
+    "text": "scusi",
+    "file": "audio/vol1/u01/vocab-015.mp3",
+    "unit": 1,
+    "type": "vocab",
+    "type_zh": "词汇",
+    "num": 15,
+    "pages": [
+      "unita-1.html"
+    ]
+  },
+  "u01-vocab-016": {
+    "text": "scusa",
+    "file": "audio/vol1/u01/vocab-016.mp3",
+    "unit": 1,
+    "type": "vocab",
+    "type_zh": "词汇",
+    "num": 16,
+    "pages": [
+      "unita-1.html"
+    ]
+  },
+  "u01-vocab-017": {
+    "text": "piacere",
+    "file": "audio/vol1/u01/vocab-017.mp3",
+    "unit": 1,
+    "type": "vocab",
+    "type_zh": "词汇",
+    "num": 17,
+    "pages": [
+      "unita-1.html"
+    ]
+  },
+  "u01-vocab-018": {
+    "text": "molto lieto",
+    "file": "audio/vol1/u01/vocab-018.mp3",
+    "unit": 1,
+    "type": "vocab",
+    "type_zh": "词汇",
+    "num": 18,
+    "pages": [
+      "unita-1.html"
+    ]
+  },
+  "u01-vocab-019": {
+    "text": "il numero",
+    "file": "audio/vol1/u01/vocab-019.mp3",
+    "unit": 1,
+    "type": "vocab",
+    "type_zh": "词汇",
+    "num": 19,
+    "pages": [
+      "unita-1.html"
+    ]
+  },
+  "u01-vocab-020": {
+    "text": "l'indirizzo",
+    "file": "audio/vol1/u01/vocab-020.mp3",
+    "unit": 1,
+    "type": "vocab",
+    "type_zh": "词汇",
+    "num": 20,
+    "pages": [
+      "unita-1.html"
+    ]
+  },
+  "u02-dialog-001": {
+    "text": "Ciao Laura, come stai?",
+    "file": "audio/vol1/u02/dialog-001.mp3",
+    "unit": 2,
+    "type": "dialog",
+    "type_zh": "对话",
+    "num": 1,
+    "pages": [
+      "unita-2.html"
+    ]
+  },
+  "u02-dialog-002": {
+    "text": "Bene, grazie! E tu?",
+    "file": "audio/vol1/u02/dialog-002.mp3",
+    "unit": 2,
+    "type": "dialog",
+    "type_zh": "对话",
+    "num": 2,
+    "pages": [
+      "unita-2.html"
+    ]
+  },
+  "u02-dialog-003": {
+    "text": "Non male, grazie. Come va?",
+    "file": "audio/vol1/u02/dialog-003.mp3",
+    "unit": 2,
+    "type": "dialog",
+    "type_zh": "对话",
+    "num": 3,
+    "pages": [
+      "unita-2.html"
+    ]
+  },
+  "u02-dialog-004": {
+    "text": "Tutto bene, grazie!",
+    "file": "audio/vol1/u02/dialog-004.mp3",
+    "unit": 2,
+    "type": "dialog",
+    "type_zh": "对话",
+    "num": 4,
+    "pages": [
+      "unita-2.html"
+    ]
+  },
+  "u02-dialog-005": {
+    "text": "Ciao, sono Paolo. Che lavoro fai?",
+    "file": "audio/vol1/u02/dialog-005.mp3",
+    "unit": 2,
+    "type": "dialog",
+    "type_zh": "对话",
+    "num": 5,
+    "pages": [
+      "unita-2.html"
+    ]
+  },
+  "u02-dialog-006": {
+    "text": "Faccio l'insegnante. E tu?",
+    "file": "audio/vol1/u02/dialog-006.mp3",
+    "unit": 2,
+    "type": "dialog",
+    "type_zh": "对话",
+    "num": 6,
+    "pages": [
+      "unita-2.html"
+    ]
+  },
+  "u02-dialog-007": {
+    "text": "Faccio il dottore. Lavoro in ospedale.",
+    "file": "audio/vol1/u02/dialog-007.mp3",
+    "unit": 2,
+    "type": "dialog",
+    "type_zh": "对话",
+    "num": 7,
+    "pages": [
+      "unita-2.html"
+    ]
+  },
+  "u02-dialog-008": {
+    "text": "Che bello! Abiti qui a Roma?",
+    "file": "audio/vol1/u02/dialog-008.mp3",
+    "unit": 2,
+    "type": "dialog",
+    "type_zh": "对话",
+    "num": 8,
+    "pages": [
+      "unita-2.html"
+    ]
+  },
+  "u02-dialog-009": {
+    "text": "Sì, abito in centro.",
+    "file": "audio/vol1/u02/dialog-009.mp3",
+    "unit": 2,
+    "type": "dialog",
+    "type_zh": "对话",
+    "num": 9,
+    "pages": [
+      "unita-2.html"
+    ]
+  },
+  "u02-dialog-010": {
+    "text": "Quanti anni hai, Martina?",
+    "file": "audio/vol1/u02/dialog-010.mp3",
+    "unit": 2,
+    "type": "dialog",
+    "type_zh": "对话",
+    "num": 10,
+    "pages": [
+      "unita-2.html"
+    ]
+  },
+  "u02-dialog-011": {
+    "text": "Ho venticinque anni. E tu?",
+    "file": "audio/vol1/u02/dialog-011.mp3",
+    "unit": 2,
+    "type": "dialog",
+    "type_zh": "对话",
+    "num": 11,
+    "pages": [
+      "unita-2.html"
+    ]
+  },
+  "u02-dialog-012": {
+    "text": "Io ho trent'anni. Qual è il tuo numero di telefono?",
+    "file": "audio/vol1/u02/dialog-012.mp3",
+    "unit": 2,
+    "type": "dialog",
+    "type_zh": "对话",
+    "num": 12,
+    "pages": [
+      "unita-2.html"
+    ]
+  },
+  "u02-dialog-013": {
+    "text": "Il mio numero è 339 12 45 67.",
+    "file": "audio/vol1/u02/dialog-013.mp3",
+    "unit": 2,
+    "type": "dialog",
+    "type_zh": "对话",
+    "num": 13,
+    "pages": [
+      "unita-2.html"
+    ]
+  },
+  "u02-num-001": {
+    "text": "21 - ventuno",
+    "file": "audio/vol1/u02/num-001.mp3",
+    "unit": 2,
+    "type": "num",
+    "type_zh": "数字",
+    "num": 1,
+    "pages": [
+      "unita-2.html"
+    ]
+  },
+  "u02-num-002": {
+    "text": "22 - ventidue",
+    "file": "audio/vol1/u02/num-002.mp3",
+    "unit": 2,
+    "type": "num",
+    "type_zh": "数字",
+    "num": 2,
+    "pages": [
+      "unita-2.html"
+    ]
+  },
+  "u02-num-003": {
+    "text": "30 - trenta",
+    "file": "audio/vol1/u02/num-003.mp3",
+    "unit": 2,
+    "type": "num",
+    "type_zh": "数字",
+    "num": 3,
+    "pages": [
+      "unita-2.html"
+    ]
+  },
+  "u02-num-004": {
+    "text": "40 - quaranta",
+    "file": "audio/vol1/u02/num-004.mp3",
+    "unit": 2,
+    "type": "num",
+    "type_zh": "数字",
+    "num": 4,
+    "pages": [
+      "unita-2.html"
+    ]
+  },
+  "u02-num-005": {
+    "text": "50 - cinquanta",
+    "file": "audio/vol1/u02/num-005.mp3",
+    "unit": 2,
+    "type": "num",
+    "type_zh": "数字",
+    "num": 5,
+    "pages": [
+      "unita-2.html"
+    ]
+  },
+  "u02-num-006": {
+    "text": "60 - sessanta",
+    "file": "audio/vol1/u02/num-006.mp3",
+    "unit": 2,
+    "type": "num",
+    "type_zh": "数字",
+    "num": 6,
+    "pages": [
+      "unita-2.html"
+    ]
+  },
+  "u02-num-007": {
+    "text": "70 - settanta",
+    "file": "audio/vol1/u02/num-007.mp3",
+    "unit": 2,
+    "type": "num",
+    "type_zh": "数字",
+    "num": 7,
+    "pages": [
+      "unita-2.html"
+    ]
+  },
+  "u02-num-008": {
+    "text": "80 - ottanta",
+    "file": "audio/vol1/u02/num-008.mp3",
+    "unit": 2,
+    "type": "num",
+    "type_zh": "数字",
+    "num": 8,
+    "pages": [
+      "unita-2.html"
+    ]
+  },
+  "u02-num-009": {
+    "text": "90 - novanta",
+    "file": "audio/vol1/u02/num-009.mp3",
+    "unit": 2,
+    "type": "num",
+    "type_zh": "数字",
+    "num": 9,
+    "pages": [
+      "unita-2.html"
+    ]
+  },
+  "u02-num-010": {
+    "text": "100 - cento",
+    "file": "audio/vol1/u02/num-010.mp3",
+    "unit": 2,
+    "type": "num",
+    "type_zh": "数字",
+    "num": 10,
+    "pages": [
+      "unita-2.html"
+    ]
+  },
+  "u02-vocab-001": {
+    "text": "come stai?",
+    "file": "audio/vol1/u02/vocab-001.mp3",
+    "unit": 2,
+    "type": "vocab",
+    "type_zh": "词汇",
+    "num": 1,
+    "pages": [
+      "unita-2.html"
+    ]
+  },
+  "u02-vocab-002": {
+    "text": "come sta?",
+    "file": "audio/vol1/u02/vocab-002.mp3",
+    "unit": 2,
+    "type": "vocab",
+    "type_zh": "词汇",
+    "num": 2,
+    "pages": [
+      "unita-2.html"
+    ]
+  },
+  "u02-vocab-003": {
+    "text": "bene",
+    "file": "audio/vol1/u02/vocab-003.mp3",
+    "unit": 2,
+    "type": "vocab",
+    "type_zh": "词汇",
+    "num": 3,
+    "pages": [
+      "unita-2.html"
+    ]
+  },
+  "u02-vocab-004": {
+    "text": "male",
+    "file": "audio/vol1/u02/vocab-004.mp3",
+    "unit": 2,
+    "type": "vocab",
+    "type_zh": "词汇",
+    "num": 4,
+    "pages": [
+      "unita-2.html"
+    ]
+  },
+  "u02-vocab-005": {
+    "text": "così così",
+    "file": "audio/vol1/u02/vocab-005.mp3",
+    "unit": 2,
+    "type": "vocab",
+    "type_zh": "词汇",
+    "num": 5,
+    "pages": [
+      "unita-2.html"
+    ]
+  },
+  "u02-vocab-006": {
+    "text": "il lavoro",
+    "file": "audio/vol1/u02/vocab-006.mp3",
+    "unit": 2,
+    "type": "vocab",
+    "type_zh": "词汇",
+    "num": 6,
+    "pages": [
+      "unita-2.html"
+    ]
+  },
+  "u02-vocab-007": {
+    "text": "lo studente",
+    "file": "audio/vol1/u02/vocab-007.mp3",
+    "unit": 2,
+    "type": "vocab",
+    "type_zh": "词汇",
+    "num": 7,
+    "pages": [
+      "unita-2.html"
+    ]
+  },
+  "u02-vocab-008": {
+    "text": "la studentessa",
+    "file": "audio/vol1/u02/vocab-008.mp3",
+    "unit": 2,
+    "type": "vocab",
+    "type_zh": "词汇",
+    "num": 8,
+    "pages": [
+      "unita-2.html"
+    ]
+  },
+  "u02-vocab-009": {
+    "text": "l'insegnante",
+    "file": "audio/vol1/u02/vocab-009.mp3",
+    "unit": 2,
+    "type": "vocab",
+    "type_zh": "词汇",
+    "num": 9,
+    "pages": [
+      "unita-2.html"
+    ]
+  },
+  "u02-vocab-010": {
+    "text": "il dottore",
+    "file": "audio/vol1/u02/vocab-010.mp3",
+    "unit": 2,
+    "type": "vocab",
+    "type_zh": "词汇",
+    "num": 10,
+    "pages": [
+      "unita-2.html"
+    ]
+  },
+  "u02-vocab-011": {
+    "text": "l'ingegnere",
+    "file": "audio/vol1/u02/vocab-011.mp3",
+    "unit": 2,
+    "type": "vocab",
+    "type_zh": "词汇",
+    "num": 11,
+    "pages": [
+      "unita-2.html"
+    ]
+  },
+  "u02-vocab-012": {
+    "text": "la lingua",
+    "file": "audio/vol1/u02/vocab-012.mp3",
+    "unit": 2,
+    "type": "vocab",
+    "type_zh": "词汇",
+    "num": 12,
+    "pages": [
+      "unita-2.html"
+    ]
+  },
+  "u02-vocab-013": {
+    "text": "l'età",
+    "file": "audio/vol1/u02/vocab-013.mp3",
+    "unit": 2,
+    "type": "vocab",
+    "type_zh": "词汇",
+    "num": 13,
+    "pages": [
+      "unita-2.html"
+    ]
+  },
+  "u02-vocab-014": {
+    "text": "il numero di telefono",
+    "file": "audio/vol1/u02/vocab-014.mp3",
+    "unit": 2,
+    "type": "vocab",
+    "type_zh": "词汇",
+    "num": 14,
+    "pages": [
+      "unita-2.html"
+    ]
+  },
+  "u02-vocab-015": {
+    "text": "parlare",
+    "file": "audio/vol1/u02/vocab-015.mp3",
+    "unit": 2,
+    "type": "vocab",
+    "type_zh": "词汇",
+    "num": 15,
+    "pages": [
+      "unita-2.html"
+    ]
+  },
+  "u02-vocab-016": {
+    "text": "lavorare",
+    "file": "audio/vol1/u02/vocab-016.mp3",
+    "unit": 2,
+    "type": "vocab",
+    "type_zh": "词汇",
+    "num": 16,
+    "pages": [
+      "unita-2.html"
+    ]
+  },
+  "u02-vocab-017": {
+    "text": "abitare",
+    "file": "audio/vol1/u02/vocab-017.mp3",
+    "unit": 2,
+    "type": "vocab",
+    "type_zh": "词汇",
+    "num": 17,
+    "pages": [
+      "unita-2.html"
+    ]
+  },
+  "u02-vocab-018": {
+    "text": "stare",
+    "file": "audio/vol1/u02/vocab-018.mp3",
+    "unit": 2,
+    "type": "vocab",
+    "type_zh": "词汇",
+    "num": 18,
+    "pages": [
+      "unita-2.html"
+    ]
+  },
+  "u02-vocab-019": {
+    "text": "fare",
+    "file": "audio/vol1/u02/vocab-019.mp3",
+    "unit": 2,
+    "type": "vocab",
+    "type_zh": "词汇",
+    "num": 19,
+    "pages": [
+      "unita-2.html"
+    ]
+  },
+  "u02-vocab-020": {
+    "text": "tu",
+    "file": "audio/vol1/u02/vocab-020.mp3",
+    "unit": 2,
+    "type": "vocab",
+    "type_zh": "词汇",
+    "num": 20,
+    "pages": [
+      "unita-2.html"
+    ]
+  },
+  "u03-dialog-001": {
+    "text": "Buongiorno! Vorrei un caffè, per favore.",
+    "file": "audio/vol1/u03/dialog-001.mp3",
+    "unit": 3,
+    "type": "dialog",
+    "type_zh": "对话",
+    "num": 1,
+    "pages": [
+      "unita-3.html"
+    ]
+  },
+  "u03-dialog-002": {
+    "text": "Buongiorno! Lo prendi qui o da asporto?",
+    "file": "audio/vol1/u03/dialog-002.mp3",
+    "unit": 3,
+    "type": "dialog",
+    "type_zh": "对话",
+    "num": 2,
+    "pages": [
+      "unita-3.html"
+    ]
+  },
+  "u03-dialog-003": {
+    "text": "Lo prendo qui. Quanto costa?",
+    "file": "audio/vol1/u03/dialog-003.mp3",
+    "unit": 3,
+    "type": "dialog",
+    "type_zh": "对话",
+    "num": 3,
+    "pages": [
+      "unita-3.html"
+    ]
+  },
+  "u03-dialog-004": {
+    "text": "Un euro e venti centesimi.",
+    "file": "audio/vol1/u03/dialog-004.mp3",
+    "unit": 3,
+    "type": "dialog",
+    "type_zh": "对话",
+    "num": 4,
+    "pages": [
+      "unita-3.html"
+    ]
+  },
+  "u03-dialog-005": {
+    "text": "Ecco. Grazie!",
+    "file": "audio/vol1/u03/dialog-005.mp3",
+    "unit": 3,
+    "type": "dialog",
+    "type_zh": "对话",
+    "num": 5,
+    "pages": [
+      "unita-3.html"
+    ]
+  },
+  "u03-dialog-006": {
+    "text": "Buonasera, avete prenotato?",
+    "file": "audio/vol1/u03/dialog-006.mp3",
+    "unit": 3,
+    "type": "dialog",
+    "type_zh": "对话",
+    "num": 6,
+    "pages": [
+      "unita-3.html"
+    ]
+  },
+  "u03-dialog-007": {
+    "text": "Buonasera, sì, abbiamo prenotato per due.",
+    "file": "audio/vol1/u03/dialog-007.mp3",
+    "unit": 3,
+    "type": "dialog",
+    "type_zh": "对话",
+    "num": 7,
+    "pages": [
+      "unita-3.html"
+    ]
+  },
+  "u03-dialog-008": {
+    "text": "Perfetto. Ecco il menu. Cosa desiderate?",
+    "file": "audio/vol1/u03/dialog-008.mp3",
+    "unit": 3,
+    "type": "dialog",
+    "type_zh": "对话",
+    "num": 8,
+    "pages": [
+      "unita-3.html"
+    ]
+  },
+  "u03-dialog-009": {
+    "text": "Io prendo la pasta al pomodoro e un'insalata.",
+    "file": "audio/vol1/u03/dialog-009.mp3",
+    "unit": 3,
+    "type": "dialog",
+    "type_zh": "对话",
+    "num": 9,
+    "pages": [
+      "unita-3.html"
+    ]
+  },
+  "u03-dialog-010": {
+    "text": "Per me, la pizza margherita e un'acqua naturale.",
+    "file": "audio/vol1/u03/dialog-010.mp3",
+    "unit": 3,
+    "type": "dialog",
+    "type_zh": "对话",
+    "num": 10,
+    "pages": [
+      "unita-3.html"
+    ]
+  },
+  "u03-dialog-011": {
+    "text": "Scusi, cameriere, il conto, per favore.",
+    "file": "audio/vol1/u03/dialog-011.mp3",
+    "unit": 3,
+    "type": "dialog",
+    "type_zh": "对话",
+    "num": 11,
+    "pages": [
+      "unita-3.html"
+    ]
+  },
+  "u03-dialog-012": {
+    "text": "Subito. Sono 32 euro e 50.",
+    "file": "audio/vol1/u03/dialog-012.mp3",
+    "unit": 3,
+    "type": "dialog",
+    "type_zh": "对话",
+    "num": 12,
+    "pages": [
+      "unita-3.html"
+    ]
+  },
+  "u03-dialog-013": {
+    "text": "Ecco 35 euro, tenga il resto.",
+    "file": "audio/vol1/u03/dialog-013.mp3",
+    "unit": 3,
+    "type": "dialog",
+    "type_zh": "对话",
+    "num": 13,
+    "pages": [
+      "unita-3.html"
+    ]
+  },
+  "u03-dialog-014": {
+    "text": "Grazie mille! Buonasera!",
+    "file": "audio/vol1/u03/dialog-014.mp3",
+    "unit": 3,
+    "type": "dialog",
+    "type_zh": "对话",
+    "num": 14,
+    "pages": [
+      "unita-3.html"
+    ]
+  },
+  "u03-vocab-001": {
+    "text": "il caffè",
+    "file": "audio/vol1/u03/vocab-001.mp3",
+    "unit": 3,
+    "type": "vocab",
+    "type_zh": "词汇",
+    "num": 1,
+    "pages": [
+      "unita-3.html"
+    ]
+  },
+  "u03-vocab-002": {
+    "text": "la pizza",
+    "file": "audio/vol1/u03/vocab-002.mp3",
+    "unit": 3,
+    "type": "vocab",
+    "type_zh": "词汇",
+    "num": 2,
+    "pages": [
+      "unita-3.html"
+    ]
+  },
+  "u03-vocab-003": {
+    "text": "la pasta",
+    "file": "audio/vol1/u03/vocab-003.mp3",
+    "unit": 3,
+    "type": "vocab",
+    "type_zh": "词汇",
+    "num": 3,
+    "pages": [
+      "unita-3.html"
+    ]
+  },
+  "u03-vocab-004": {
+    "text": "il vino",
+    "file": "audio/vol1/u03/vocab-004.mp3",
+    "unit": 3,
+    "type": "vocab",
+    "type_zh": "词汇",
+    "num": 4,
+    "pages": [
+      "unita-3.html"
+    ]
+  },
+  "u03-vocab-005": {
+    "text": "il conto",
+    "file": "audio/vol1/u03/vocab-005.mp3",
+    "unit": 3,
+    "type": "vocab",
+    "type_zh": "词汇",
+    "num": 5,
+    "pages": [
+      "unita-3.html"
+    ]
+  },
+  "u03-vocab-006": {
+    "text": "il menu",
+    "file": "audio/vol1/u03/vocab-006.mp3",
+    "unit": 3,
+    "type": "vocab",
+    "type_zh": "词汇",
+    "num": 6,
+    "pages": [
+      "unita-3.html"
+    ]
+  },
+  "u03-vocab-007": {
+    "text": "il cameriere",
+    "file": "audio/vol1/u03/vocab-007.mp3",
+    "unit": 3,
+    "type": "vocab",
+    "type_zh": "词汇",
+    "num": 7,
+    "pages": [
+      "unita-3.html"
+    ]
+  },
+  "u03-vocab-008": {
+    "text": "la cameriera",
+    "file": "audio/vol1/u03/vocab-008.mp3",
+    "unit": 3,
+    "type": "vocab",
+    "type_zh": "词汇",
+    "num": 8,
+    "pages": [
+      "unita-3.html"
+    ]
+  },
+  "u03-vocab-009": {
+    "text": "buono",
+    "file": "audio/vol1/u03/vocab-009.mp3",
+    "unit": 3,
+    "type": "vocab",
+    "type_zh": "词汇",
+    "num": 9,
+    "pages": [
+      "unita-3.html"
+    ]
+  },
+  "u03-vocab-010": {
+    "text": "cattivo",
+    "file": "audio/vol1/u03/vocab-010.mp3",
+    "unit": 3,
+    "type": "vocab",
+    "type_zh": "词汇",
+    "num": 10,
+    "pages": [
+      "unita-3.html"
+    ]
+  },
+  "u03-vocab-011": {
+    "text": "prendere",
+    "file": "audio/vol1/u03/vocab-011.mp3",
+    "unit": 3,
+    "type": "vocab",
+    "type_zh": "词汇",
+    "num": 11,
+    "pages": [
+      "unita-3.html"
+    ]
+  },
+  "u03-vocab-012": {
+    "text": "vedere",
+    "file": "audio/vol1/u03/vocab-012.mp3",
+    "unit": 3,
+    "type": "vocab",
+    "type_zh": "词汇",
+    "num": 12,
+    "pages": [
+      "unita-3.html"
+    ]
+  },
+  "u03-vocab-013": {
+    "text": "volere",
+    "file": "audio/vol1/u03/vocab-013.mp3",
+    "unit": 3,
+    "type": "vocab",
+    "type_zh": "词汇",
+    "num": 13,
+    "pages": [
+      "unita-3.html"
+    ]
+  },
+  "u03-vocab-014": {
+    "text": "preferire",
+    "file": "audio/vol1/u03/vocab-014.mp3",
+    "unit": 3,
+    "type": "vocab",
+    "type_zh": "词汇",
+    "num": 14,
+    "pages": [
+      "unita-3.html"
+    ]
+  },
+  "u03-vocab-015": {
+    "text": "l'acqua",
+    "file": "audio/vol1/u03/vocab-015.mp3",
+    "unit": 3,
+    "type": "vocab",
+    "type_zh": "词汇",
+    "num": 15,
+    "pages": [
+      "unita-3.html"
+    ]
+  },
+  "u03-vocab-016": {
+    "text": "la birra",
+    "file": "audio/vol1/u03/vocab-016.mp3",
+    "unit": 3,
+    "type": "vocab",
+    "type_zh": "词汇",
+    "num": 16,
+    "pages": [
+      "unita-3.html"
+    ]
+  },
+  "u03-vocab-017": {
+    "text": "il dolce",
+    "file": "audio/vol1/u03/vocab-017.mp3",
+    "unit": 3,
+    "type": "vocab",
+    "type_zh": "词汇",
+    "num": 17,
+    "pages": [
+      "unita-3.html"
+    ]
+  },
+  "u03-vocab-018": {
+    "text": "l'antipasto",
+    "file": "audio/vol1/u03/vocab-018.mp3",
+    "unit": 3,
+    "type": "vocab",
+    "type_zh": "词汇",
+    "num": 18,
+    "pages": [
+      "unita-3.html"
+    ]
+  },
+  "u03-vocab-019": {
+    "text": "il primo",
+    "file": "audio/vol1/u03/vocab-019.mp3",
+    "unit": 3,
+    "type": "vocab",
+    "type_zh": "词汇",
+    "num": 19,
+    "pages": [
+      "unita-3.html"
+    ]
+  },
+  "u03-vocab-020": {
+    "text": "il secondo",
+    "file": "audio/vol1/u03/vocab-020.mp3",
+    "unit": 3,
+    "type": "vocab",
+    "type_zh": "词汇",
+    "num": 20,
+    "pages": [
+      "unita-3.html"
+    ]
+  },
+  "u04-dialog-001": {
+    "text": "Cosa fai di solito nel tempo libero?",
+    "file": "audio/vol1/u04/dialog-001.mp3",
+    "unit": 4,
+    "type": "dialog",
+    "type_zh": "对话",
+    "num": 1,
+    "pages": [
+      "unita-4.html"
+    ]
+  },
+  "u04-dialog-002": {
+    "text": "Spesso vado al cinema. E tu?",
+    "file": "audio/vol1/u04/dialog-002.mp3",
+    "unit": 4,
+    "type": "dialog",
+    "type_zh": "对话",
+    "num": 2,
+    "pages": [
+      "unita-4.html"
+    ]
+  },
+  "u04-dialog-003": {
+    "text": "Io gioco a calcio il sabato. Mi piace molto!",
+    "file": "audio/vol1/u04/dialog-003.mp3",
+    "unit": 4,
+    "type": "dialog",
+    "type_zh": "对话",
+    "num": 3,
+    "pages": [
+      "unita-4.html"
+    ]
+  },
+  "u04-dialog-004": {
+    "text": "Che bello! Anch'io voglio giocare.",
+    "file": "audio/vol1/u04/dialog-004.mp3",
+    "unit": 4,
+    "type": "dialog",
+    "type_zh": "对话",
+    "num": 4,
+    "pages": [
+      "unita-4.html"
+    ]
+  },
+  "u04-dialog-005": {
+    "text": "Scusa, che ore sono?",
+    "file": "audio/vol1/u04/dialog-005.mp3",
+    "unit": 4,
+    "type": "dialog",
+    "type_zh": "对话",
+    "num": 5,
+    "pages": [
+      "unita-4.html"
+    ]
+  },
+  "u04-dialog-006": {
+    "text": "Sono le tre e mezza.",
+    "file": "audio/vol1/u04/dialog-006.mp3",
+    "unit": 4,
+    "type": "dialog",
+    "type_zh": "对话",
+    "num": 6,
+    "pages": [
+      "unita-4.html"
+    ]
+  },
+  "u04-dialog-007": {
+    "text": "A che ora comincia il film?",
+    "file": "audio/vol1/u04/dialog-007.mp3",
+    "unit": 4,
+    "type": "dialog",
+    "type_zh": "对话",
+    "num": 7,
+    "pages": [
+      "unita-4.html"
+    ]
+  },
+  "u04-dialog-008": {
+    "text": "Comincia alle quattro. Abbiamo tempo!",
+    "file": "audio/vol1/u04/dialog-008.mp3",
+    "unit": 4,
+    "type": "dialog",
+    "type_zh": "对话",
+    "num": 8,
+    "pages": [
+      "unita-4.html"
+    ]
+  },
+  "u04-dialog-009": {
+    "text": "Ti piace la musica classica?",
+    "file": "audio/vol1/u04/dialog-009.mp3",
+    "unit": 4,
+    "type": "dialog",
+    "type_zh": "对话",
+    "num": 9,
+    "pages": [
+      "unita-4.html"
+    ]
+  },
+  "u04-dialog-010": {
+    "text": "Sì, mi piace molto. Vado spesso al teatro.",
+    "file": "audio/vol1/u04/dialog-010.mp3",
+    "unit": 4,
+    "type": "dialog",
+    "type_zh": "对话",
+    "num": 10,
+    "pages": [
+      "unita-4.html"
+    ]
+  },
+  "u04-dialog-011": {
+    "text": "Anche a me piace. Domani sera c'è un concerto. Vuoi venire?",
+    "file": "audio/vol1/u04/dialog-011.mp3",
+    "unit": 4,
+    "type": "dialog",
+    "type_zh": "对话",
+    "num": 11,
+    "pages": [
+      "unita-4.html"
+    ]
+  },
+  "u04-dialog-012": {
+    "text": "Certo! Volentieri!",
+    "file": "audio/vol1/u04/dialog-012.mp3",
+    "unit": 4,
+    "type": "dialog",
+    "type_zh": "对话",
+    "num": 12,
+    "pages": [
+      "unita-4.html"
+    ]
+  },
+  "u04-phrase-001": {
+    "text": "lunedì",
+    "file": "audio/vol1/u04/phrase-001.mp3",
+    "unit": 4,
+    "type": "phrase",
+    "type_zh": "其他短语",
+    "num": 1,
+    "pages": [
+      "unita-4.html"
+    ]
+  },
+  "u04-phrase-002": {
+    "text": "martedì",
+    "file": "audio/vol1/u04/phrase-002.mp3",
+    "unit": 4,
+    "type": "phrase",
+    "type_zh": "其他短语",
+    "num": 2,
+    "pages": [
+      "unita-4.html"
+    ]
+  },
+  "u04-phrase-003": {
+    "text": "mercoledì",
+    "file": "audio/vol1/u04/phrase-003.mp3",
+    "unit": 4,
+    "type": "phrase",
+    "type_zh": "其他短语",
+    "num": 3,
+    "pages": [
+      "unita-4.html"
+    ]
+  },
+  "u04-phrase-004": {
+    "text": "giovedì",
+    "file": "audio/vol1/u04/phrase-004.mp3",
+    "unit": 4,
+    "type": "phrase",
+    "type_zh": "其他短语",
+    "num": 4,
+    "pages": [
+      "unita-4.html"
+    ]
+  },
+  "u04-phrase-005": {
+    "text": "venerdì",
+    "file": "audio/vol1/u04/phrase-005.mp3",
+    "unit": 4,
+    "type": "phrase",
+    "type_zh": "其他短语",
+    "num": 5,
+    "pages": [
+      "unita-4.html"
+    ]
+  },
+  "u04-phrase-006": {
+    "text": "sabato",
+    "file": "audio/vol1/u04/phrase-006.mp3",
+    "unit": 4,
+    "type": "phrase",
+    "type_zh": "其他短语",
+    "num": 6,
+    "pages": [
+      "unita-4.html"
+    ]
+  },
+  "u04-phrase-007": {
+    "text": "domenica",
+    "file": "audio/vol1/u04/phrase-007.mp3",
+    "unit": 4,
+    "type": "phrase",
+    "type_zh": "其他短语",
+    "num": 7,
+    "pages": [
+      "unita-4.html"
+    ]
+  },
+  "u04-vocab-001": {
+    "text": "il tempo libero",
+    "file": "audio/vol1/u04/vocab-001.mp3",
+    "unit": 4,
+    "type": "vocab",
+    "type_zh": "词汇",
+    "num": 1,
+    "pages": [
+      "unita-4.html"
+    ]
+  },
+  "u04-vocab-002": {
+    "text": "il cinema",
+    "file": "audio/vol1/u04/vocab-002.mp3",
+    "unit": 4,
+    "type": "vocab",
+    "type_zh": "词汇",
+    "num": 2,
+    "pages": [
+      "unita-4.html"
+    ]
+  },
+  "u04-vocab-003": {
+    "text": "il teatro",
+    "file": "audio/vol1/u04/vocab-003.mp3",
+    "unit": 4,
+    "type": "vocab",
+    "type_zh": "词汇",
+    "num": 3,
+    "pages": [
+      "unita-4.html"
+    ]
+  },
+  "u04-vocab-004": {
+    "text": "lo sport",
+    "file": "audio/vol1/u04/vocab-004.mp3",
+    "unit": 4,
+    "type": "vocab",
+    "type_zh": "词汇",
+    "num": 4,
+    "pages": [
+      "unita-4.html"
+    ]
+  },
+  "u04-vocab-005": {
+    "text": "la musica",
+    "file": "audio/vol1/u04/vocab-005.mp3",
+    "unit": 4,
+    "type": "vocab",
+    "type_zh": "词汇",
+    "num": 5,
+    "pages": [
+      "unita-4.html"
+    ]
+  },
+  "u04-vocab-006": {
+    "text": "la lettura",
+    "file": "audio/vol1/u04/vocab-006.mp3",
+    "unit": 4,
+    "type": "vocab",
+    "type_zh": "词汇",
+    "num": 6,
+    "pages": [
+      "unita-4.html"
+    ]
+  },
+  "u04-vocab-007": {
+    "text": "andare",
+    "file": "audio/vol1/u04/vocab-007.mp3",
+    "unit": 4,
+    "type": "vocab",
+    "type_zh": "词汇",
+    "num": 7,
+    "pages": [
+      "unita-4.html"
+    ]
+  },
+  "u04-vocab-008": {
+    "text": "giocare",
+    "file": "audio/vol1/u04/vocab-008.mp3",
+    "unit": 4,
+    "type": "vocab",
+    "type_zh": "词汇",
+    "num": 8,
+    "pages": [
+      "unita-4.html"
+    ]
+  },
+  "u04-vocab-009": {
+    "text": "uscire",
+    "file": "audio/vol1/u04/vocab-009.mp3",
+    "unit": 4,
+    "type": "vocab",
+    "type_zh": "词汇",
+    "num": 9,
+    "pages": [
+      "unita-4.html"
+    ]
+  },
+  "u04-vocab-010": {
+    "text": "dormire",
+    "file": "audio/vol1/u04/vocab-010.mp3",
+    "unit": 4,
+    "type": "vocab",
+    "type_zh": "词汇",
+    "num": 10,
+    "pages": [
+      "unita-4.html"
+    ]
+  },
+  "u04-vocab-011": {
+    "text": "partire",
+    "file": "audio/vol1/u04/vocab-011.mp3",
+    "unit": 4,
+    "type": "vocab",
+    "type_zh": "词汇",
+    "num": 11,
+    "pages": [
+      "unita-4.html"
+    ]
+  },
+  "u04-vocab-012": {
+    "text": "sempre",
+    "file": "audio/vol1/u04/vocab-012.mp3",
+    "unit": 4,
+    "type": "vocab",
+    "type_zh": "词汇",
+    "num": 12,
+    "pages": [
+      "unita-4.html"
+    ]
+  },
+  "u04-vocab-013": {
+    "text": "spesso",
+    "file": "audio/vol1/u04/vocab-013.mp3",
+    "unit": 4,
+    "type": "vocab",
+    "type_zh": "词汇",
+    "num": 13,
+    "pages": [
+      "unita-4.html"
+    ]
+  },
+  "u04-vocab-014": {
+    "text": "qualche volta",
+    "file": "audio/vol1/u04/vocab-014.mp3",
+    "unit": 4,
+    "type": "vocab",
+    "type_zh": "词汇",
+    "num": 14,
+    "pages": [
+      "unita-4.html"
+    ]
+  },
+  "u04-vocab-015": {
+    "text": "raramente",
+    "file": "audio/vol1/u04/vocab-015.mp3",
+    "unit": 4,
+    "type": "vocab",
+    "type_zh": "词汇",
+    "num": 15,
+    "pages": [
+      "unita-4.html"
+    ]
+  },
+  "u04-vocab-016": {
+    "text": "mai",
+    "file": "audio/vol1/u04/vocab-016.mp3",
+    "unit": 4,
+    "type": "vocab",
+    "type_zh": "词汇",
+    "num": 16,
+    "pages": [
+      "unita-4.html"
+    ]
+  },
+  "u04-vocab-017": {
+    "text": "il calcio",
+    "file": "audio/vol1/u04/vocab-017.mp3",
+    "unit": 4,
+    "type": "vocab",
+    "type_zh": "词汇",
+    "num": 17,
+    "pages": [
+      "unita-4.html"
+    ]
+  },
+  "u04-vocab-018": {
+    "text": "la palestra",
+    "file": "audio/vol1/u04/vocab-018.mp3",
+    "unit": 4,
+    "type": "vocab",
+    "type_zh": "词汇",
+    "num": 18,
+    "pages": [
+      "unita-4.html"
+    ]
+  },
+  "u04-vocab-019": {
+    "text": "la partita",
+    "file": "audio/vol1/u04/vocab-019.mp3",
+    "unit": 4,
+    "type": "vocab",
+    "type_zh": "词汇",
+    "num": 19,
+    "pages": [
+      "unita-4.html"
+    ]
+  },
+  "u04-vocab-020": {
+    "text": "l'orario",
+    "file": "audio/vol1/u04/vocab-020.mp3",
+    "unit": 4,
+    "type": "vocab",
+    "type_zh": "词汇",
+    "num": 20,
+    "pages": [
+      "unita-4.html"
+    ]
+  },
+  "u05-dialog-001": {
+    "text": "Buongiorno, vorrei prenotare una camera.",
+    "file": "audio/vol1/u05/dialog-001.mp3",
+    "unit": 5,
+    "type": "dialog",
+    "type_zh": "对话",
+    "num": 1,
+    "pages": [
+      "unita-5.html"
+    ]
+  },
+  "u05-dialog-002": {
+    "text": "Buongiorno! Per quante notti?",
+    "file": "audio/vol1/u05/dialog-002.mp3",
+    "unit": 5,
+    "type": "dialog",
+    "type_zh": "对话",
+    "num": 2,
+    "pages": [
+      "unita-5.html"
+    ]
+  },
+  "u05-dialog-003": {
+    "text": "Due notti. Quanto costa una camera singola?",
+    "file": "audio/vol1/u05/dialog-003.mp3",
+    "unit": 5,
+    "type": "dialog",
+    "type_zh": "对话",
+    "num": 3,
+    "pages": [
+      "unita-5.html"
+    ]
+  },
+  "u05-dialog-004": {
+    "text": "80 euro a notte, colazione inclusa.",
+    "file": "audio/vol1/u05/dialog-004.mp3",
+    "unit": 5,
+    "type": "dialog",
+    "type_zh": "对话",
+    "num": 4,
+    "pages": [
+      "unita-5.html"
+    ]
+  },
+  "u05-dialog-005": {
+    "text": "Va bene, la prendo.",
+    "file": "audio/vol1/u05/dialog-005.mp3",
+    "unit": 5,
+    "type": "dialog",
+    "type_zh": "对话",
+    "num": 5,
+    "pages": [
+      "unita-5.html"
+    ]
+  },
+  "u05-dialog-006": {
+    "text": "Buonasera. Ho prenotato una camera doppia.",
+    "file": "audio/vol1/u05/dialog-006.mp3",
+    "unit": 5,
+    "type": "dialog",
+    "type_zh": "对话",
+    "num": 6,
+    "pages": [
+      "unita-5.html"
+    ]
+  },
+  "u05-dialog-007": {
+    "text": "Certo, signore. Ecco la chiave, camera 305 al terzo piano.",
+    "file": "audio/vol1/u05/dialog-007.mp3",
+    "unit": 5,
+    "type": "dialog",
+    "type_zh": "对话",
+    "num": 7,
+    "pages": [
+      "unita-5.html"
+    ]
+  },
+  "u05-dialog-008": {
+    "text": "Scusi, ma c'è un problema. La camera è troppo rumorosa.",
+    "file": "audio/vol1/u05/dialog-008.mp3",
+    "unit": 5,
+    "type": "dialog",
+    "type_zh": "对话",
+    "num": 8,
+    "pages": [
+      "unita-5.html"
+    ]
+  },
+  "u05-dialog-009": {
+    "text": "Mi dispiace. Possiamo darle un'altra camera più tranquilla.",
+    "file": "audio/vol1/u05/dialog-009.mp3",
+    "unit": 5,
+    "type": "dialog",
+    "type_zh": "对话",
+    "num": 9,
+    "pages": [
+      "unita-5.html"
+    ]
+  },
+  "u05-dialog-010": {
+    "text": "Buongiorno, vorrei fare il check-out.",
+    "file": "audio/vol1/u05/dialog-010.mp3",
+    "unit": 5,
+    "type": "dialog",
+    "type_zh": "对话",
+    "num": 10,
+    "pages": [
+      "unita-5.html"
+    ]
+  },
+  "u05-dialog-011": {
+    "text": "Certamente. Ha consumato qualcosa dal minibar?",
+    "file": "audio/vol1/u05/dialog-011.mp3",
+    "unit": 5,
+    "type": "dialog",
+    "type_zh": "对话",
+    "num": 11,
+    "pages": [
+      "unita-5.html"
+    ]
+  },
+  "u05-dialog-012": {
+    "text": "No, niente. Com'è il totale?",
+    "file": "audio/vol1/u05/dialog-012.mp3",
+    "unit": 5,
+    "type": "dialog",
+    "type_zh": "对话",
+    "num": 12,
+    "pages": [
+      "unita-5.html"
+    ]
+  },
+  "u05-dialog-013": {
+    "text": "160 euro per due notti. Come desidera pagare?",
+    "file": "audio/vol1/u05/dialog-013.mp3",
+    "unit": 5,
+    "type": "dialog",
+    "type_zh": "对话",
+    "num": 13,
+    "pages": [
+      "unita-5.html"
+    ]
+  },
+  "u05-dialog-014": {
+    "text": "Con carta di credito, grazie.",
+    "file": "audio/vol1/u05/dialog-014.mp3",
+    "unit": 5,
+    "type": "dialog",
+    "type_zh": "对话",
+    "num": 14,
+    "pages": [
+      "unita-5.html"
+    ]
+  },
+  "u05-vocab-001": {
+    "text": "l'albergo",
+    "file": "audio/vol1/u05/vocab-001.mp3",
+    "unit": 5,
+    "type": "vocab",
+    "type_zh": "词汇",
+    "num": 1,
+    "pages": [
+      "unita-5.html"
+    ]
+  },
+  "u05-vocab-002": {
+    "text": "la camera",
+    "file": "audio/vol1/u05/vocab-002.mp3",
+    "unit": 5,
+    "type": "vocab",
+    "type_zh": "词汇",
+    "num": 2,
+    "pages": [
+      "unita-5.html"
+    ]
+  },
+  "u05-vocab-003": {
+    "text": "il prezzo",
+    "file": "audio/vol1/u05/vocab-003.mp3",
+    "unit": 5,
+    "type": "vocab",
+    "type_zh": "词汇",
+    "num": 3,
+    "pages": [
+      "unita-5.html"
+    ]
+  },
+  "u05-vocab-004": {
+    "text": "la chiave",
+    "file": "audio/vol1/u05/vocab-004.mp3",
+    "unit": 5,
+    "type": "vocab",
+    "type_zh": "词汇",
+    "num": 4,
+    "pages": [
+      "unita-5.html"
+    ]
+  },
+  "u05-vocab-005": {
+    "text": "la reception",
+    "file": "audio/vol1/u05/vocab-005.mp3",
+    "unit": 5,
+    "type": "vocab",
+    "type_zh": "词汇",
+    "num": 5,
+    "pages": [
+      "unita-5.html"
+    ]
+  },
+  "u05-vocab-006": {
+    "text": "il letto",
+    "file": "audio/vol1/u05/vocab-006.mp3",
+    "unit": 5,
+    "type": "vocab",
+    "type_zh": "词汇",
+    "num": 6,
+    "pages": [
+      "unita-5.html"
+    ]
+  },
+  "u05-vocab-007": {
+    "text": "il bagno",
+    "file": "audio/vol1/u05/vocab-007.mp3",
+    "unit": 5,
+    "type": "vocab",
+    "type_zh": "词汇",
+    "num": 7,
+    "pages": [
+      "unita-5.html"
+    ]
+  },
+  "u05-vocab-008": {
+    "text": "la prenotazione",
+    "file": "audio/vol1/u05/vocab-008.mp3",
+    "unit": 5,
+    "type": "vocab",
+    "type_zh": "词汇",
+    "num": 8,
+    "pages": [
+      "unita-5.html"
+    ]
+  },
+  "u05-vocab-009": {
+    "text": "la notte",
+    "file": "audio/vol1/u05/vocab-009.mp3",
+    "unit": 5,
+    "type": "vocab",
+    "type_zh": "词汇",
+    "num": 9,
+    "pages": [
+      "unita-5.html"
+    ]
+  },
+  "u05-vocab-010": {
+    "text": "potere",
+    "file": "audio/vol1/u05/vocab-010.mp3",
+    "unit": 5,
+    "type": "vocab",
+    "type_zh": "词汇",
+    "num": 10,
+    "pages": [
+      "unita-5.html"
+    ]
+  },
+  "u05-vocab-011": {
+    "text": "venire",
+    "file": "audio/vol1/u05/vocab-011.mp3",
+    "unit": 5,
+    "type": "vocab",
+    "type_zh": "词汇",
+    "num": 11,
+    "pages": [
+      "unita-5.html"
+    ]
+  },
+  "u05-vocab-012": {
+    "text": "c'è",
+    "file": "audio/vol1/u05/vocab-012.mp3",
+    "unit": 5,
+    "type": "vocab",
+    "type_zh": "词汇",
+    "num": 12,
+    "pages": [
+      "unita-5.html"
+    ]
+  },
+  "u05-vocab-013": {
+    "text": "ci sono",
+    "file": "audio/vol1/u05/vocab-013.mp3",
+    "unit": 5,
+    "type": "vocab",
+    "type_zh": "词汇",
+    "num": 13,
+    "pages": [
+      "unita-5.html"
+    ]
+  },
+  "u05-vocab-014": {
+    "text": "la colazione",
+    "file": "audio/vol1/u05/vocab-014.mp3",
+    "unit": 5,
+    "type": "vocab",
+    "type_zh": "词汇",
+    "num": 14,
+    "pages": [
+      "unita-5.html"
+    ]
+  },
+  "u05-vocab-015": {
+    "text": "la doccia",
+    "file": "audio/vol1/u05/vocab-015.mp3",
+    "unit": 5,
+    "type": "vocab",
+    "type_zh": "词汇",
+    "num": 15,
+    "pages": [
+      "unita-5.html"
+    ]
+  },
+  "u05-vocab-016": {
+    "text": "l'asciugamano",
+    "file": "audio/vol1/u05/vocab-016.mp3",
+    "unit": 5,
+    "type": "vocab",
+    "type_zh": "词汇",
+    "num": 16,
+    "pages": [
+      "unita-5.html"
+    ]
+  },
+  "u05-vocab-017": {
+    "text": "la finestra",
+    "file": "audio/vol1/u05/vocab-017.mp3",
+    "unit": 5,
+    "type": "vocab",
+    "type_zh": "词汇",
+    "num": 17,
+    "pages": [
+      "unita-5.html"
+    ]
+  },
+  "u05-vocab-018": {
+    "text": "la vista",
+    "file": "audio/vol1/u05/vocab-018.mp3",
+    "unit": 5,
+    "type": "vocab",
+    "type_zh": "词汇",
+    "num": 18,
+    "pages": [
+      "unita-5.html"
+    ]
+  },
+  "u05-vocab-019": {
+    "text": "comodo",
+    "file": "audio/vol1/u05/vocab-019.mp3",
+    "unit": 5,
+    "type": "vocab",
+    "type_zh": "词汇",
+    "num": 19,
+    "pages": [
+      "unita-5.html"
+    ]
+  },
+  "u05-vocab-020": {
+    "text": "pulito",
+    "file": "audio/vol1/u05/vocab-020.mp3",
+    "unit": 5,
+    "type": "vocab",
+    "type_zh": "词汇",
+    "num": 20,
+    "pages": [
+      "unita-5.html"
+    ]
+  },
+  "u06-dialog-001": {
+    "text": "A che ora ti svegli di solito?",
+    "file": "audio/vol1/u06/dialog-001.mp3",
+    "unit": 6,
+    "type": "dialog",
+    "type_zh": "对话",
+    "num": 1,
+    "pages": [
+      "unita-6.html"
+    ]
+  },
+  "u06-dialog-002": {
+    "text": "Mi sveglio alle sette e mi alzo subito.",
+    "file": "audio/vol1/u06/dialog-002.mp3",
+    "unit": 6,
+    "type": "dialog",
+    "type_zh": "对话",
+    "num": 2,
+    "pages": [
+      "unita-6.html"
+    ]
+  },
+  "u06-dialog-003": {
+    "text": "E poi cosa fai?",
+    "file": "audio/vol1/u06/dialog-003.mp3",
+    "unit": 6,
+    "type": "dialog",
+    "type_zh": "对话",
+    "num": 3,
+    "pages": [
+      "unita-6.html"
+    ]
+  },
+  "u06-dialog-004": {
+    "text": "Mi lavo, faccio colazione e vado al lavoro. Comincio alle nove.",
+    "file": "audio/vol1/u06/dialog-004.mp3",
+    "unit": 6,
+    "type": "dialog",
+    "type_zh": "对话",
+    "num": 4,
+    "pages": [
+      "unita-6.html"
+    ]
+  },
+  "u06-dialog-005": {
+    "text": "A che ora finisci?",
+    "file": "audio/vol1/u06/dialog-005.mp3",
+    "unit": 6,
+    "type": "dialog",
+    "type_zh": "对话",
+    "num": 5,
+    "pages": [
+      "unita-6.html"
+    ]
+  },
+  "u06-dialog-006": {
+    "text": "Finisco alle sei di sera.",
+    "file": "audio/vol1/u06/dialog-006.mp3",
+    "unit": 6,
+    "type": "dialog",
+    "type_zh": "对话",
+    "num": 6,
+    "pages": [
+      "unita-6.html"
+    ]
+  },
+  "u06-dialog-007": {
+    "text": "Buon compleanno, Anna! Tanti auguri!",
+    "file": "audio/vol1/u06/dialog-007.mp3",
+    "unit": 6,
+    "type": "dialog",
+    "type_zh": "对话",
+    "num": 7,
+    "pages": [
+      "unita-6.html"
+    ]
+  },
+  "u06-dialog-008": {
+    "text": "Grazie mille, Paolo! Sei molto gentile.",
+    "file": "audio/vol1/u06/dialog-008.mp3",
+    "unit": 6,
+    "type": "dialog",
+    "type_zh": "对话",
+    "num": 8,
+    "pages": [
+      "unita-6.html"
+    ]
+  },
+  "u06-dialog-009": {
+    "text": "Questo è per te. Spero ti piaccia.",
+    "file": "audio/vol1/u06/dialog-009.mp3",
+    "unit": 6,
+    "type": "dialog",
+    "type_zh": "对话",
+    "num": 9,
+    "pages": [
+      "unita-6.html"
+    ]
+  },
+  "u06-dialog-010": {
+    "text": "Che bello! Un libro di ricette italiane. Grazie di cuore!",
+    "file": "audio/vol1/u06/dialog-010.mp3",
+    "unit": 6,
+    "type": "dialog",
+    "type_zh": "对话",
+    "num": 10,
+    "pages": [
+      "unita-6.html"
+    ]
+  },
+  "u06-dialog-011": {
+    "text": "Ciao Marco! Cosa fai stasera?",
+    "file": "audio/vol1/u06/dialog-011.mp3",
+    "unit": 6,
+    "type": "dialog",
+    "type_zh": "对话",
+    "num": 11,
+    "pages": [
+      "unita-6.html"
+    ]
+  },
+  "u06-dialog-012": {
+    "text": "Stasera vado in palestra. Di solito faccio sport dopo il lavoro.",
+    "file": "audio/vol1/u06/dialog-012.mp3",
+    "unit": 6,
+    "type": "dialog",
+    "type_zh": "对话",
+    "num": 12,
+    "pages": [
+      "unita-6.html"
+    ]
+  },
+  "u06-dialog-013": {
+    "text": "Anch'io! Andiamo insieme domani?",
+    "file": "audio/vol1/u06/dialog-013.mp3",
+    "unit": 6,
+    "type": "dialog",
+    "type_zh": "对话",
+    "num": 13,
+    "pages": [
+      "unita-6.html"
+    ]
+  },
+  "u06-dialog-014": {
+    "text": "Buona idea! Ci vediamo domani alle sette.",
+    "file": "audio/vol1/u06/dialog-014.mp3",
+    "unit": 6,
+    "type": "dialog",
+    "type_zh": "对话",
+    "num": 14,
+    "pages": [
+      "unita-6.html"
+    ]
+  },
+  "u06-vocab-001": {
+    "text": "svegliarsi",
+    "file": "audio/vol1/u06/vocab-001.mp3",
+    "unit": 6,
+    "type": "vocab",
+    "type_zh": "词汇",
+    "num": 1,
+    "pages": [
+      "unita-6.html"
+    ]
+  },
+  "u06-vocab-002": {
+    "text": "alzarsi",
+    "file": "audio/vol1/u06/vocab-002.mp3",
+    "unit": 6,
+    "type": "vocab",
+    "type_zh": "词汇",
+    "num": 2,
+    "pages": [
+      "unita-6.html"
+    ]
+  },
+  "u06-vocab-003": {
+    "text": "lavarsi",
+    "file": "audio/vol1/u06/vocab-003.mp3",
+    "unit": 6,
+    "type": "vocab",
+    "type_zh": "词汇",
+    "num": 3,
+    "pages": [
+      "unita-6.html"
+    ]
+  },
+  "u06-vocab-004": {
+    "text": "vestirsi",
+    "file": "audio/vol1/u06/vocab-004.mp3",
+    "unit": 6,
+    "type": "vocab",
+    "type_zh": "词汇",
+    "num": 4,
+    "pages": [
+      "unita-6.html"
+    ]
+  },
+  "u06-vocab-005": {
+    "text": "la colazione",
+    "file": "audio/vol1/u06/vocab-005.mp3",
+    "unit": 6,
+    "type": "vocab",
+    "type_zh": "词汇",
+    "num": 5,
+    "pages": [
+      "unita-6.html"
+    ]
+  },
+  "u06-vocab-006": {
+    "text": "l'ufficio",
+    "file": "audio/vol1/u06/vocab-006.mp3",
+    "unit": 6,
+    "type": "vocab",
+    "type_zh": "词汇",
+    "num": 6,
+    "pages": [
+      "unita-6.html"
+    ]
+  },
+  "u06-vocab-007": {
+    "text": "la festa",
+    "file": "audio/vol1/u06/vocab-007.mp3",
+    "unit": 6,
+    "type": "vocab",
+    "type_zh": "词汇",
+    "num": 7,
+    "pages": [
+      "unita-6.html"
+    ]
+  },
+  "u06-vocab-008": {
+    "text": "gli auguri",
+    "file": "audio/vol1/u06/vocab-008.mp3",
+    "unit": 6,
+    "type": "vocab",
+    "type_zh": "词汇",
+    "num": 8,
+    "pages": [
+      "unita-6.html"
+    ]
+  },
+  "u06-vocab-009": {
+    "text": "la casa",
+    "file": "audio/vol1/u06/vocab-009.mp3",
+    "unit": 6,
+    "type": "vocab",
+    "type_zh": "词汇",
+    "num": 9,
+    "pages": [
+      "unita-6.html"
+    ]
+  },
+  "u06-vocab-010": {
+    "text": "la famiglia",
+    "file": "audio/vol1/u06/vocab-010.mp3",
+    "unit": 6,
+    "type": "vocab",
+    "type_zh": "词汇",
+    "num": 10,
+    "pages": [
+      "unita-6.html"
+    ]
+  },
+  "u06-vocab-011": {
+    "text": "il compleanno",
+    "file": "audio/vol1/u06/vocab-011.mp3",
+    "unit": 6,
+    "type": "vocab",
+    "type_zh": "词汇",
+    "num": 11,
+    "pages": [
+      "unita-6.html"
+    ]
+  },
+  "u06-vocab-012": {
+    "text": "il regalo",
+    "file": "audio/vol1/u06/vocab-012.mp3",
+    "unit": 6,
+    "type": "vocab",
+    "type_zh": "词汇",
+    "num": 12,
+    "pages": [
+      "unita-6.html"
+    ]
+  },
+  "u06-vocab-013": {
+    "text": "lavorare",
+    "file": "audio/vol1/u06/vocab-013.mp3",
+    "unit": 6,
+    "type": "vocab",
+    "type_zh": "词汇",
+    "num": 13,
+    "pages": [
+      "unita-6.html"
+    ]
+  },
+  "u06-vocab-014": {
+    "text": "studiare",
+    "file": "audio/vol1/u06/vocab-014.mp3",
+    "unit": 6,
+    "type": "vocab",
+    "type_zh": "词汇",
+    "num": 14,
+    "pages": [
+      "unita-6.html"
+    ]
+  },
+  "u06-vocab-015": {
+    "text": "la sera",
+    "file": "audio/vol1/u06/vocab-015.mp3",
+    "unit": 6,
+    "type": "vocab",
+    "type_zh": "词汇",
+    "num": 15,
+    "pages": [
+      "unita-6.html"
+    ]
+  },
+  "u06-vocab-016": {
+    "text": "la mattina",
+    "file": "audio/vol1/u06/vocab-016.mp3",
+    "unit": 6,
+    "type": "vocab",
+    "type_zh": "词汇",
+    "num": 16,
+    "pages": [
+      "unita-6.html"
+    ]
+  },
+  "u06-vocab-017": {
+    "text": "il pomeriggio",
+    "file": "audio/vol1/u06/vocab-017.mp3",
+    "unit": 6,
+    "type": "vocab",
+    "type_zh": "词汇",
+    "num": 17,
+    "pages": [
+      "unita-6.html"
+    ]
+  },
+  "u06-vocab-018": {
+    "text": "la cena",
+    "file": "audio/vol1/u06/vocab-018.mp3",
+    "unit": 6,
+    "type": "vocab",
+    "type_zh": "词汇",
+    "num": 18,
+    "pages": [
+      "unita-6.html"
+    ]
+  },
+  "u06-vocab-019": {
+    "text": "il pranzo",
+    "file": "audio/vol1/u06/vocab-019.mp3",
+    "unit": 6,
+    "type": "vocab",
+    "type_zh": "词汇",
+    "num": 19,
+    "pages": [
+      "unita-6.html"
+    ]
+  },
+  "u06-vocab-020": {
+    "text": "la notte",
+    "file": "audio/vol1/u06/vocab-020.mp3",
+    "unit": 6,
+    "type": "vocab",
+    "type_zh": "词汇",
+    "num": 20,
+    "pages": [
+      "unita-6.html"
+    ]
+  },
+  "u07-dialog-001": {
+    "text": "Scusi, dov'è il Duomo, per favore?",
+    "file": "audio/vol1/u07/dialog-001.mp3",
+    "unit": 7,
+    "type": "dialog",
+    "type_zh": "对话",
+    "num": 1,
+    "pages": [
+      "unita-7.html"
+    ]
+  },
+  "u07-dialog-002": {
+    "text": "È molto vicino. Vada sempre dritto fino alla piazza.",
+    "file": "audio/vol1/u07/dialog-002.mp3",
+    "unit": 7,
+    "type": "dialog",
+    "type_zh": "对话",
+    "num": 2,
+    "pages": [
+      "unita-7.html"
+    ]
+  },
+  "u07-dialog-003": {
+    "text": "Grazie. È lontano da qui?",
+    "file": "audio/vol1/u07/dialog-003.mp3",
+    "unit": 7,
+    "type": "dialog",
+    "type_zh": "对话",
+    "num": 3,
+    "pages": [
+      "unita-7.html"
+    ]
+  },
+  "u07-dialog-004": {
+    "text": "No, sono solo cinque minuti a piedi.",
+    "file": "audio/vol1/u07/dialog-004.mp3",
+    "unit": 7,
+    "type": "dialog",
+    "type_zh": "对话",
+    "num": 4,
+    "pages": [
+      "unita-7.html"
+    ]
+  },
+  "u07-dialog-005": {
+    "text": "Scusi, come si arriva al museo degli Uffizi?",
+    "file": "audio/vol1/u07/dialog-005.mp3",
+    "unit": 7,
+    "type": "dialog",
+    "type_zh": "对话",
+    "num": 5,
+    "pages": [
+      "unita-7.html"
+    ]
+  },
+  "u07-dialog-006": {
+    "text": "Può prendere l'autobus numero 23.",
+    "file": "audio/vol1/u07/dialog-006.mp3",
+    "unit": 7,
+    "type": "dialog",
+    "type_zh": "对话",
+    "num": 6,
+    "pages": [
+      "unita-7.html"
+    ]
+  },
+  "u07-dialog-007": {
+    "text": "Dov'è la fermata?",
+    "file": "audio/vol1/u07/dialog-007.mp3",
+    "unit": 7,
+    "type": "dialog",
+    "type_zh": "对话",
+    "num": 7,
+    "pages": [
+      "unita-7.html"
+    ]
+  },
+  "u07-dialog-008": {
+    "text": "È lì, a destra dopo il semaforo.",
+    "file": "audio/vol1/u07/dialog-008.mp3",
+    "unit": 7,
+    "type": "dialog",
+    "type_zh": "对话",
+    "num": 8,
+    "pages": [
+      "unita-7.html"
+    ]
+  },
+  "u07-dialog-009": {
+    "text": "Grazie mille!",
+    "file": "audio/vol1/u07/dialog-009.mp3",
+    "unit": 7,
+    "type": "dialog",
+    "type_zh": "对话",
+    "num": 9,
+    "pages": [
+      "unita-7.html"
+    ]
+  },
+  "u07-dialog-010": {
+    "text": "A che parte il treno per Firenze?",
+    "file": "audio/vol1/u07/dialog-010.mp3",
+    "unit": 7,
+    "type": "dialog",
+    "type_zh": "对话",
+    "num": 10,
+    "pages": [
+      "unita-7.html"
+    ]
+  },
+  "u07-dialog-011": {
+    "text": "Il prossimo treno parte alle 10:30 dal binario 5.",
+    "file": "audio/vol1/u07/dialog-011.mp3",
+    "unit": 7,
+    "type": "dialog",
+    "type_zh": "对话",
+    "num": 11,
+    "pages": [
+      "unita-7.html"
+    ]
+  },
+  "u07-dialog-012": {
+    "text": "Quanto costa il biglietto?",
+    "file": "audio/vol1/u07/dialog-012.mp3",
+    "unit": 7,
+    "type": "dialog",
+    "type_zh": "对话",
+    "num": 12,
+    "pages": [
+      "unita-7.html"
+    ]
+  },
+  "u07-dialog-013": {
+    "text": "35 euro andata e ritorno.",
+    "file": "audio/vol1/u07/dialog-013.mp3",
+    "unit": 7,
+    "type": "dialog",
+    "type_zh": "对话",
+    "num": 13,
+    "pages": [
+      "unita-7.html"
+    ]
+  },
+  "u07-dialog-014": {
+    "text": "Va bene, prendo un biglietto.",
+    "file": "audio/vol1/u07/dialog-014.mp3",
+    "unit": 7,
+    "type": "dialog",
+    "type_zh": "对话",
+    "num": 14,
+    "pages": [
+      "unita-7.html"
+    ]
+  },
+  "u07-vocab-001": {
+    "text": "la strada",
+    "file": "audio/vol1/u07/vocab-001.mp3",
+    "unit": 7,
+    "type": "vocab",
+    "type_zh": "词汇",
+    "num": 1,
+    "pages": [
+      "unita-7.html"
+    ]
+  },
+  "u07-vocab-002": {
+    "text": "la piazza",
+    "file": "audio/vol1/u07/vocab-002.mp3",
+    "unit": 7,
+    "type": "vocab",
+    "type_zh": "词汇",
+    "num": 2,
+    "pages": [
+      "unita-7.html"
+    ]
+  },
+  "u07-vocab-003": {
+    "text": "la chiesa",
+    "file": "audio/vol1/u07/vocab-003.mp3",
+    "unit": 7,
+    "type": "vocab",
+    "type_zh": "词汇",
+    "num": 3,
+    "pages": [
+      "unita-7.html"
+    ]
+  },
+  "u07-vocab-004": {
+    "text": "il museo",
+    "file": "audio/vol1/u07/vocab-004.mp3",
+    "unit": 7,
+    "type": "vocab",
+    "type_zh": "词汇",
+    "num": 4,
+    "pages": [
+      "unita-7.html"
+    ]
+  },
+  "u07-vocab-005": {
+    "text": "la stazione",
+    "file": "audio/vol1/u07/vocab-005.mp3",
+    "unit": 7,
+    "type": "vocab",
+    "type_zh": "词汇",
+    "num": 5,
+    "pages": [
+      "unita-7.html"
+    ]
+  },
+  "u07-vocab-006": {
+    "text": "l'autobus",
+    "file": "audio/vol1/u07/vocab-006.mp3",
+    "unit": 7,
+    "type": "vocab",
+    "type_zh": "词汇",
+    "num": 6,
+    "pages": [
+      "unita-7.html"
+    ]
+  },
+  "u07-vocab-007": {
+    "text": "il taxi",
+    "file": "audio/vol1/u07/vocab-007.mp3",
+    "unit": 7,
+    "type": "vocab",
+    "type_zh": "词汇",
+    "num": 7,
+    "pages": [
+      "unita-7.html"
+    ]
+  },
+  "u07-vocab-008": {
+    "text": "a sinistra",
+    "file": "audio/vol1/u07/vocab-008.mp3",
+    "unit": 7,
+    "type": "vocab",
+    "type_zh": "词汇",
+    "num": 8,
+    "pages": [
+      "unita-7.html"
+    ]
+  },
+  "u07-vocab-009": {
+    "text": "a destra",
+    "file": "audio/vol1/u07/vocab-009.mp3",
+    "unit": 7,
+    "type": "vocab",
+    "type_zh": "词汇",
+    "num": 9,
+    "pages": [
+      "unita-7.html"
+    ]
+  },
+  "u07-vocab-010": {
+    "text": "dritto",
+    "file": "audio/vol1/u07/vocab-010.mp3",
+    "unit": 7,
+    "type": "vocab",
+    "type_zh": "词汇",
+    "num": 10,
+    "pages": [
+      "unita-7.html"
+    ]
+  },
+  "u07-vocab-011": {
+    "text": "dovere",
+    "file": "audio/vol1/u07/vocab-011.mp3",
+    "unit": 7,
+    "type": "vocab",
+    "type_zh": "词汇",
+    "num": 11,
+    "pages": [
+      "unita-7.html"
+    ]
+  },
+  "u07-vocab-012": {
+    "text": "sapere",
+    "file": "audio/vol1/u07/vocab-012.mp3",
+    "unit": 7,
+    "type": "vocab",
+    "type_zh": "词汇",
+    "num": 12,
+    "pages": [
+      "unita-7.html"
+    ]
+  },
+  "u07-vocab-013": {
+    "text": "la fermata",
+    "file": "audio/vol1/u07/vocab-013.mp3",
+    "unit": 7,
+    "type": "vocab",
+    "type_zh": "词汇",
+    "num": 13,
+    "pages": [
+      "unita-7.html"
+    ]
+  },
+  "u07-vocab-014": {
+    "text": "vicino",
+    "file": "audio/vol1/u07/vocab-014.mp3",
+    "unit": 7,
+    "type": "vocab",
+    "type_zh": "词汇",
+    "num": 14,
+    "pages": [
+      "unita-7.html"
+    ]
+  },
+  "u07-vocab-015": {
+    "text": "lontano",
+    "file": "audio/vol1/u07/vocab-015.mp3",
+    "unit": 7,
+    "type": "vocab",
+    "type_zh": "词汇",
+    "num": 15,
+    "pages": [
+      "unita-7.html"
+    ]
+  },
+  "u07-vocab-016": {
+    "text": "l'incrocio",
+    "file": "audio/vol1/u07/vocab-016.mp3",
+    "unit": 7,
+    "type": "vocab",
+    "type_zh": "词汇",
+    "num": 16,
+    "pages": [
+      "unita-7.html"
+    ]
+  },
+  "u07-vocab-017": {
+    "text": "il semaforo",
+    "file": "audio/vol1/u07/vocab-017.mp3",
+    "unit": 7,
+    "type": "vocab",
+    "type_zh": "词汇",
+    "num": 17,
+    "pages": [
+      "unita-7.html"
+    ]
+  },
+  "u07-vocab-018": {
+    "text": "la cartina",
+    "file": "audio/vol1/u07/vocab-018.mp3",
+    "unit": 7,
+    "type": "vocab",
+    "type_zh": "词汇",
+    "num": 18,
+    "pages": [
+      "unita-7.html"
+    ]
+  },
+  "u07-vocab-019": {
+    "text": "la fermata dell'autobus",
+    "file": "audio/vol1/u07/vocab-019.mp3",
+    "unit": 7,
+    "type": "vocab",
+    "type_zh": "词汇",
+    "num": 19,
+    "pages": [
+      "unita-7.html"
+    ]
+  },
+  "u07-vocab-020": {
+    "text": "il biglietto",
+    "file": "audio/vol1/u07/vocab-020.mp3",
+    "unit": 7,
+    "type": "vocab",
+    "type_zh": "词汇",
+    "num": 20,
+    "pages": [
+      "unita-7.html"
+    ]
+  },
+  "u08-dialog-001": {
+    "text": "Ciao Anna! Dove sei stata in vacanza?",
+    "file": "audio/vol1/u08/dialog-001.mp3",
+    "unit": 8,
+    "type": "dialog",
+    "type_zh": "对话",
+    "num": 1,
+    "pages": [
+      "unita-8.html"
+    ]
+  },
+  "u08-dialog-002": {
+    "text": "Sono stata al mare, in Sicilia.",
+    "file": "audio/vol1/u08/dialog-002.mp3",
+    "unit": 8,
+    "type": "dialog",
+    "type_zh": "对话",
+    "num": 2,
+    "pages": [
+      "unita-8.html"
+    ]
+  },
+  "u08-dialog-003": {
+    "text": "Com'è stato? Ti sei divertita?",
+    "file": "audio/vol1/u08/dialog-003.mp3",
+    "unit": 8,
+    "type": "dialog",
+    "type_zh": "对话",
+    "num": 3,
+    "pages": [
+      "unita-8.html"
+    ]
+  },
+  "u08-dialog-004": {
+    "text": "Sì, molto. Ho nuotato e ho mangiato buonissimo pesce!",
+    "file": "audio/vol1/u08/dialog-004.mp3",
+    "unit": 8,
+    "type": "dialog",
+    "type_zh": "对话",
+    "num": 4,
+    "pages": [
+      "unita-8.html"
+    ]
+  },
+  "u08-dialog-005": {
+    "text": "Sei andato in montagna? Che tempo ha fatto?",
+    "file": "audio/vol1/u08/dialog-005.mp3",
+    "unit": 8,
+    "type": "dialog",
+    "type_zh": "对话",
+    "num": 5,
+    "pages": [
+      "unita-8.html"
+    ]
+  },
+  "u08-dialog-006": {
+    "text": "Sì, sono andato in Trentino. Ha fatto bel tempo.",
+    "file": "audio/vol1/u08/dialog-006.mp3",
+    "unit": 8,
+    "type": "dialog",
+    "type_zh": "对话",
+    "num": 6,
+    "pages": [
+      "unita-8.html"
+    ]
+  },
+  "u08-dialog-007": {
+    "text": "Avete fatto delle passeggiate?",
+    "file": "audio/vol1/u08/dialog-007.mp3",
+    "unit": 8,
+    "type": "dialog",
+    "type_zh": "对话",
+    "num": 7,
+    "pages": [
+      "unita-8.html"
+    ]
+  },
+  "u08-dialog-008": {
+    "text": "Certo! Abbiamo camminato molto e abbiamo visto dei panorami stupendi.",
+    "file": "audio/vol1/u08/dialog-008.mp3",
+    "unit": 8,
+    "type": "dialog",
+    "type_zh": "对话",
+    "num": 8,
+    "pages": [
+      "unita-8.html"
+    ]
+  },
+  "u08-dialog-009": {
+    "text": "La settimana scorsa sono andata a Roma per la prima volta.",
+    "file": "audio/vol1/u08/dialog-009.mp3",
+    "unit": 8,
+    "type": "dialog",
+    "type_zh": "对话",
+    "num": 9,
+    "pages": [
+      "unita-8.html"
+    ]
+  },
+  "u08-dialog-010": {
+    "text": "Davvero? Cosa hai visitato?",
+    "file": "audio/vol1/u08/dialog-010.mp3",
+    "unit": 8,
+    "type": "dialog",
+    "type_zh": "对话",
+    "num": 10,
+    "pages": [
+      "unita-8.html"
+    ]
+  },
+  "u08-dialog-011": {
+    "text": "Ho visitato il Colosseo e ho fatto molte foto. È stato fantastico!",
+    "file": "audio/vol1/u08/dialog-011.mp3",
+    "unit": 8,
+    "type": "dialog",
+    "type_zh": "对话",
+    "num": 11,
+    "pages": [
+      "unita-8.html"
+    ]
+  },
+  "u08-dialog-012": {
+    "text": "Che fortuna! Io non ci sono mai stato.",
+    "file": "audio/vol1/u08/dialog-012.mp3",
+    "unit": 8,
+    "type": "dialog",
+    "type_zh": "对话",
+    "num": 12,
+    "pages": [
+      "unita-8.html"
+    ]
+  },
+  "u08-vocab-001": {
+    "text": "la vacanza",
+    "file": "audio/vol1/u08/vocab-001.mp3",
+    "unit": 8,
+    "type": "vocab",
+    "type_zh": "词汇",
+    "num": 1,
+    "pages": [
+      "unita-8.html"
+    ]
+  },
+  "u08-vocab-002": {
+    "text": "il mare",
+    "file": "audio/vol1/u08/vocab-002.mp3",
+    "unit": 8,
+    "type": "vocab",
+    "type_zh": "词汇",
+    "num": 2,
+    "pages": [
+      "unita-8.html"
+    ]
+  },
+  "u08-vocab-003": {
+    "text": "la montagna",
+    "file": "audio/vol1/u08/vocab-003.mp3",
+    "unit": 8,
+    "type": "vocab",
+    "type_zh": "词汇",
+    "num": 3,
+    "pages": [
+      "unita-8.html"
+    ]
+  },
+  "u08-vocab-004": {
+    "text": "il viaggio",
+    "file": "audio/vol1/u08/vocab-004.mp3",
+    "unit": 8,
+    "type": "vocab",
+    "type_zh": "词汇",
+    "num": 4,
+    "pages": [
+      "unita-8.html"
+    ]
+  },
+  "u08-vocab-005": {
+    "text": "il tempo",
+    "file": "audio/vol1/u08/vocab-005.mp3",
+    "unit": 8,
+    "type": "vocab",
+    "type_zh": "词汇",
+    "num": 5,
+    "pages": [
+      "unita-8.html"
+    ]
+  },
+  "u08-vocab-006": {
+    "text": "il sole",
+    "file": "audio/vol1/u08/vocab-006.mp3",
+    "unit": 8,
+    "type": "vocab",
+    "type_zh": "词汇",
+    "num": 6,
+    "pages": [
+      "unita-8.html"
+    ]
+  },
+  "u08-vocab-007": {
+    "text": "la pioggia",
+    "file": "audio/vol1/u08/vocab-007.mp3",
+    "unit": 8,
+    "type": "vocab",
+    "type_zh": "词汇",
+    "num": 7,
+    "pages": [
+      "unita-8.html"
+    ]
+  },
+  "u08-vocab-008": {
+    "text": "la neve",
+    "file": "audio/vol1/u08/vocab-008.mp3",
+    "unit": 8,
+    "type": "vocab",
+    "type_zh": "词汇",
+    "num": 8,
+    "pages": [
+      "unita-8.html"
+    ]
+  },
+  "u08-vocab-009": {
+    "text": "la spiaggia",
+    "file": "audio/vol1/u08/vocab-009.mp3",
+    "unit": 8,
+    "type": "vocab",
+    "type_zh": "词汇",
+    "num": 9,
+    "pages": [
+      "unita-8.html"
+    ]
+  },
+  "u08-vocab-010": {
+    "text": "visitare",
+    "file": "audio/vol1/u08/vocab-010.mp3",
+    "unit": 8,
+    "type": "vocab",
+    "type_zh": "词汇",
+    "num": 10,
+    "pages": [
+      "unita-8.html"
+    ]
+  },
+  "u08-vocab-011": {
+    "text": "viaggiare",
+    "file": "audio/vol1/u08/vocab-011.mp3",
+    "unit": 8,
+    "type": "vocab",
+    "type_zh": "词汇",
+    "num": 11,
+    "pages": [
+      "unita-8.html"
+    ]
+  },
+  "u08-vocab-012": {
+    "text": "passare",
+    "file": "audio/vol1/u08/vocab-012.mp3",
+    "unit": 8,
+    "type": "vocab",
+    "type_zh": "词汇",
+    "num": 12,
+    "pages": [
+      "unita-8.html"
+    ]
+  },
+  "u08-vocab-013": {
+    "text": "l'estate",
+    "file": "audio/vol1/u08/vocab-013.mp3",
+    "unit": 8,
+    "type": "vocab",
+    "type_zh": "词汇",
+    "num": 13,
+    "pages": [
+      "unita-8.html"
+    ]
+  },
+  "u08-vocab-014": {
+    "text": "l'inverno",
+    "file": "audio/vol1/u08/vocab-014.mp3",
+    "unit": 8,
+    "type": "vocab",
+    "type_zh": "词汇",
+    "num": 14,
+    "pages": [
+      "unita-8.html"
+    ]
+  },
+  "u08-vocab-015": {
+    "text": "caldo",
+    "file": "audio/vol1/u08/vocab-015.mp3",
+    "unit": 8,
+    "type": "vocab",
+    "type_zh": "词汇",
+    "num": 15,
+    "pages": [
+      "unita-8.html"
+    ]
+  },
+  "u08-vocab-016": {
+    "text": "freddo",
+    "file": "audio/vol1/u08/vocab-016.mp3",
+    "unit": 8,
+    "type": "vocab",
+    "type_zh": "词汇",
+    "num": 16,
+    "pages": [
+      "unita-8.html"
+    ]
+  },
+  "u08-vocab-017": {
+    "text": "la valigia",
+    "file": "audio/vol1/u08/vocab-017.mp3",
+    "unit": 8,
+    "type": "vocab",
+    "type_zh": "词汇",
+    "num": 17,
+    "pages": [
+      "unita-8.html"
+    ]
+  },
+  "u08-vocab-018": {
+    "text": "l'aereo",
+    "file": "audio/vol1/u08/vocab-018.mp3",
+    "unit": 8,
+    "type": "vocab",
+    "type_zh": "词汇",
+    "num": 18,
+    "pages": [
+      "unita-8.html"
+    ]
+  },
+  "u08-vocab-019": {
+    "text": "il passaporto",
+    "file": "audio/vol1/u08/vocab-019.mp3",
+    "unit": 8,
+    "type": "vocab",
+    "type_zh": "词汇",
+    "num": 19,
+    "pages": [
+      "unita-8.html"
+    ]
+  },
+  "u08-vocab-020": {
+    "text": "la macchina fotografica",
+    "file": "audio/vol1/u08/vocab-020.mp3",
+    "unit": 8,
+    "type": "vocab",
+    "type_zh": "词汇",
+    "num": 20,
+    "pages": [
+      "unita-8.html"
+    ]
+  },
+  "u09-dialog-001": {
+    "text": "Buongiorno, quanto costano i pomodori?",
+    "file": "audio/vol1/u09/dialog-001.mp3",
+    "unit": 9,
+    "type": "dialog",
+    "type_zh": "对话",
+    "num": 1,
+    "pages": [
+      "unita-9.html"
+    ]
+  },
+  "u09-dialog-002": {
+    "text": "3 euro al chilo. Sono molto freschi!",
+    "file": "audio/vol1/u09/dialog-002.mp3",
+    "unit": 9,
+    "type": "dialog",
+    "type_zh": "对话",
+    "num": 2,
+    "pages": [
+      "unita-9.html"
+    ]
+  },
+  "u09-dialog-003": {
+    "text": "Ne prendo due chili. E quant'è la lattuga?",
+    "file": "audio/vol1/u09/dialog-003.mp3",
+    "unit": 9,
+    "type": "dialog",
+    "type_zh": "对话",
+    "num": 3,
+    "pages": [
+      "unita-9.html"
+    ]
+  },
+  "u09-dialog-004": {
+    "text": "Un euro e cinquanta l'una. Un'altra cosa?",
+    "file": "audio/vol1/u09/dialog-004.mp3",
+    "unit": 9,
+    "type": "dialog",
+    "type_zh": "对话",
+    "num": 4,
+    "pages": [
+      "unita-9.html"
+    ]
+  },
+  "u09-dialog-005": {
+    "text": "No, grazie. Ecco 7 euro e 50.",
+    "file": "audio/vol1/u09/dialog-005.mp3",
+    "unit": 9,
+    "type": "dialog",
+    "type_zh": "对话",
+    "num": 5,
+    "pages": [
+      "unita-9.html"
+    ]
+  },
+  "u09-dialog-006": {
+    "text": "Cosa prepari per cena?",
+    "file": "audio/vol1/u09/dialog-006.mp3",
+    "unit": 9,
+    "type": "dialog",
+    "type_zh": "对话",
+    "num": 6,
+    "pages": [
+      "unita-9.html"
+    ]
+  },
+  "u09-dialog-007": {
+    "text": "Faccio la pasta alla carbonara. È una ricetta tipica romana.",
+    "file": "audio/vol1/u09/dialog-007.mp3",
+    "unit": 9,
+    "type": "dialog",
+    "type_zh": "对话",
+    "num": 7,
+    "pages": [
+      "unita-9.html"
+    ]
+  },
+  "u09-dialog-008": {
+    "text": "Che ingredienti servono?",
+    "file": "audio/vol1/u09/dialog-008.mp3",
+    "unit": 9,
+    "type": "dialog",
+    "type_zh": "对话",
+    "num": 8,
+    "pages": [
+      "unita-9.html"
+    ]
+  },
+  "u09-dialog-009": {
+    "text": "Uova, guanciale, pecorino, pepe... e naturalmente la pasta!",
+    "file": "audio/vol1/u09/dialog-009.mp3",
+    "unit": 9,
+    "type": "dialog",
+    "type_zh": "对话",
+    "num": 9,
+    "pages": [
+      "unita-9.html"
+    ]
+  },
+  "u09-dialog-010": {
+    "text": "Che buona! Ti aiuto a cucinare.",
+    "file": "audio/vol1/u09/dialog-010.mp3",
+    "unit": 9,
+    "type": "dialog",
+    "type_zh": "对话",
+    "num": 10,
+    "pages": [
+      "unita-9.html"
+    ]
+  },
+  "u09-dialog-011": {
+    "text": "Scusi, dov'è l'olio d'oliva?",
+    "file": "audio/vol1/u09/dialog-011.mp3",
+    "unit": 9,
+    "type": "dialog",
+    "type_zh": "对话",
+    "num": 11,
+    "pages": [
+      "unita-9.html"
+    ]
+  },
+  "u09-dialog-012": {
+    "text": "È al secondo scaffale, a sinistra.",
+    "file": "audio/vol1/u09/dialog-012.mp3",
+    "unit": 9,
+    "type": "dialog",
+    "type_zh": "对话",
+    "num": 12,
+    "pages": [
+      "unita-9.html"
+    ]
+  },
+  "u09-dialog-013": {
+    "text": "Grazie. Quanto costa questo formato?",
+    "file": "audio/vol1/u09/dialog-013.mp3",
+    "unit": 9,
+    "type": "dialog",
+    "type_zh": "对话",
+    "num": 13,
+    "pages": [
+      "unita-9.html"
+    ]
+  },
+  "u09-dialog-014": {
+    "text": "5 euro e 90 litro. È di ottima qualità.",
+    "file": "audio/vol1/u09/dialog-014.mp3",
+    "unit": 9,
+    "type": "dialog",
+    "type_zh": "对话",
+    "num": 14,
+    "pages": [
+      "unita-9.html"
+    ]
+  },
+  "u09-vocab-001": {
+    "text": "il formaggio",
+    "file": "audio/vol1/u09/vocab-001.mp3",
+    "unit": 9,
+    "type": "vocab",
+    "type_zh": "词汇",
+    "num": 1,
+    "pages": [
+      "unita-9.html"
+    ]
+  },
+  "u09-vocab-002": {
+    "text": "il pane",
+    "file": "audio/vol1/u09/vocab-002.mp3",
+    "unit": 9,
+    "type": "vocab",
+    "type_zh": "词汇",
+    "num": 2,
+    "pages": [
+      "unita-9.html"
+    ]
+  },
+  "u09-vocab-003": {
+    "text": "la frutta",
+    "file": "audio/vol1/u09/vocab-003.mp3",
+    "unit": 9,
+    "type": "vocab",
+    "type_zh": "词汇",
+    "num": 3,
+    "pages": [
+      "unita-9.html"
+    ]
+  },
+  "u09-vocab-004": {
+    "text": "la verdura",
+    "file": "audio/vol1/u09/vocab-004.mp3",
+    "unit": 9,
+    "type": "vocab",
+    "type_zh": "词汇",
+    "num": 4,
+    "pages": [
+      "unita-9.html"
+    ]
+  },
+  "u09-vocab-005": {
+    "text": "il mercato",
+    "file": "audio/vol1/u09/vocab-005.mp3",
+    "unit": 9,
+    "type": "vocab",
+    "type_zh": "词汇",
+    "num": 5,
+    "pages": [
+      "unita-9.html"
+    ]
+  },
+  "u09-vocab-006": {
+    "text": "la ricetta",
+    "file": "audio/vol1/u09/vocab-006.mp3",
+    "unit": 9,
+    "type": "vocab",
+    "type_zh": "词汇",
+    "num": 6,
+    "pages": [
+      "unita-9.html"
+    ]
+  },
+  "u09-vocab-007": {
+    "text": "l'olio",
+    "file": "audio/vol1/u09/vocab-007.mp3",
+    "unit": 9,
+    "type": "vocab",
+    "type_zh": "词汇",
+    "num": 7,
+    "pages": [
+      "unita-9.html"
+    ]
+  },
+  "u09-vocab-008": {
+    "text": "il sale",
+    "file": "audio/vol1/u09/vocab-008.mp3",
+    "unit": 9,
+    "type": "vocab",
+    "type_zh": "词汇",
+    "num": 8,
+    "pages": [
+      "unita-9.html"
+    ]
+  },
+  "u09-vocab-009": {
+    "text": "lo zucchero",
+    "file": "audio/vol1/u09/vocab-009.mp3",
+    "unit": 9,
+    "type": "vocab",
+    "type_zh": "词汇",
+    "num": 9,
+    "pages": [
+      "unita-9.html"
+    ]
+  },
+  "u09-vocab-010": {
+    "text": "la farina",
+    "file": "audio/vol1/u09/vocab-010.mp3",
+    "unit": 9,
+    "type": "vocab",
+    "type_zh": "词汇",
+    "num": 10,
+    "pages": [
+      "unita-9.html"
+    ]
+  },
+  "u09-vocab-011": {
+    "text": "le uova",
+    "file": "audio/vol1/u09/vocab-011.mp3",
+    "unit": 9,
+    "type": "vocab",
+    "type_zh": "词汇",
+    "num": 11,
+    "pages": [
+      "unita-9.html"
+    ]
+  },
+  "u09-vocab-012": {
+    "text": "il latte",
+    "file": "audio/vol1/u09/vocab-012.mp3",
+    "unit": 9,
+    "type": "vocab",
+    "type_zh": "词汇",
+    "num": 12,
+    "pages": [
+      "unita-9.html"
+    ]
+  },
+  "u09-vocab-013": {
+    "text": "il prosciutto",
+    "file": "audio/vol1/u09/vocab-013.mp3",
+    "unit": 9,
+    "type": "vocab",
+    "type_zh": "词汇",
+    "num": 13,
+    "pages": [
+      "unita-9.html"
+    ]
+  },
+  "u09-vocab-014": {
+    "text": "la spesa",
+    "file": "audio/vol1/u09/vocab-014.mp3",
+    "unit": 9,
+    "type": "vocab",
+    "type_zh": "词汇",
+    "num": 14,
+    "pages": [
+      "unita-9.html"
+    ]
+  },
+  "u09-vocab-015": {
+    "text": "comprare",
+    "file": "audio/vol1/u09/vocab-015.mp3",
+    "unit": 9,
+    "type": "vocab",
+    "type_zh": "词汇",
+    "num": 15,
+    "pages": [
+      "unita-9.html"
+    ]
+  },
+  "u09-vocab-016": {
+    "text": "cucinare",
+    "file": "audio/vol1/u09/vocab-016.mp3",
+    "unit": 9,
+    "type": "vocab",
+    "type_zh": "词汇",
+    "num": 16,
+    "pages": [
+      "unita-9.html"
+    ]
+  },
+  "u09-vocab-017": {
+    "text": "tagliare",
+    "file": "audio/vol1/u09/vocab-017.mp3",
+    "unit": 9,
+    "type": "vocab",
+    "type_zh": "词汇",
+    "num": 17,
+    "pages": [
+      "unita-9.html"
+    ]
+  },
+  "u09-vocab-018": {
+    "text": "mescolare",
+    "file": "audio/vol1/u09/vocab-018.mp3",
+    "unit": 9,
+    "type": "vocab",
+    "type_zh": "词汇",
+    "num": 18,
+    "pages": [
+      "unita-9.html"
+    ]
+  },
+  "u09-vocab-019": {
+    "text": "la ciotola",
+    "file": "audio/vol1/u09/vocab-019.mp3",
+    "unit": 9,
+    "type": "vocab",
+    "type_zh": "词汇",
+    "num": 19,
+    "pages": [
+      "unita-9.html"
+    ]
+  },
+  "u09-vocab-020": {
+    "text": "la padella",
+    "file": "audio/vol1/u09/vocab-020.mp3",
+    "unit": 9,
+    "type": "vocab",
+    "type_zh": "词汇",
+    "num": 20,
+    "pages": [
+      "unita-9.html"
+    ]
+  },
+  "u10-dialog-001": {
+    "text": "Chi è questo nella foto?",
+    "file": "audio/vol1/u10/dialog-001.mp3",
+    "unit": 10,
+    "type": "dialog",
+    "type_zh": "对话",
+    "num": 1,
+    "pages": [
+      "unita-10.html"
+    ]
+  },
+  "u10-dialog-002": {
+    "text": "Questi sono i miei genitori. Lui è mio padre e lei è mia madre.",
+    "file": "audio/vol1/u10/dialog-002.mp3",
+    "unit": 10,
+    "type": "dialog",
+    "type_zh": "对话",
+    "num": 2,
+    "pages": [
+      "unita-10.html"
+    ]
+  },
+  "u10-dialog-003": {
+    "text": "Hai fratelli o sorelle?",
+    "file": "audio/vol1/u10/dialog-003.mp3",
+    "unit": 10,
+    "type": "dialog",
+    "type_zh": "对话",
+    "num": 3,
+    "pages": [
+      "unita-10.html"
+    ]
+  },
+  "u10-dialog-004": {
+    "text": "Sì, ho un fratello maggiore e una sorella minore.",
+    "file": "audio/vol1/u10/dialog-004.mp3",
+    "unit": 10,
+    "type": "dialog",
+    "type_zh": "对话",
+    "num": 4,
+    "pages": [
+      "unita-10.html"
+    ]
+  },
+  "u10-dialog-005": {
+    "text": "Che bella famiglia!",
+    "file": "audio/vol1/u10/dialog-005.mp3",
+    "unit": 10,
+    "type": "dialog",
+    "type_zh": "对话",
+    "num": 5,
+    "pages": [
+      "unita-10.html"
+    ]
+  },
+  "u10-dialog-006": {
+    "text": "Mia cugina si è sposata sabato scorso.",
+    "file": "audio/vol1/u10/dialog-006.mp3",
+    "unit": 10,
+    "type": "dialog",
+    "type_zh": "对话",
+    "num": 6,
+    "pages": [
+      "unita-10.html"
+    ]
+  },
+  "u10-dialog-007": {
+    "text": "Davvero? Congratulazioni! Com'è stato il matrimonio?",
+    "file": "audio/vol1/u10/dialog-007.mp3",
+    "unit": 10,
+    "type": "dialog",
+    "type_zh": "对话",
+    "num": 7,
+    "pages": [
+      "unita-10.html"
+    ]
+  },
+  "u10-dialog-008": {
+    "text": "Bellissimo! C'erano molti invitati e la sposa era molto bella.",
+    "file": "audio/vol1/u10/dialog-008.mp3",
+    "unit": 10,
+    "type": "dialog",
+    "type_zh": "对话",
+    "num": 8,
+    "pages": [
+      "unita-10.html"
+    ]
+  },
+  "u10-dialog-009": {
+    "text": "Che regalo le hai fatto?",
+    "file": "audio/vol1/u10/dialog-009.mp3",
+    "unit": 10,
+    "type": "dialog",
+    "type_zh": "对话",
+    "num": 9,
+    "pages": [
+      "unita-10.html"
+    ]
+  },
+  "u10-dialog-010": {
+    "text": "Ho regalato un set di bicchieri di cristallo.",
+    "file": "audio/vol1/u10/dialog-010.mp3",
+    "unit": 10,
+    "type": "dialog",
+    "type_zh": "对话",
+    "num": 10,
+    "pages": [
+      "unita-10.html"
+    ]
+  },
+  "u10-dialog-011": {
+    "text": "Questa è una foto della mia famiglia quando ero piccola.",
+    "file": "audio/vol1/u10/dialog-011.mp3",
+    "unit": 10,
+    "type": "dialog",
+    "type_zh": "对话",
+    "num": 11,
+    "pages": [
+      "unita-10.html"
+    ]
+  },
+  "u10-dialog-012": {
+    "text": "Siete in tanti! Chi sono queste persone?",
+    "file": "audio/vol1/u10/dialog-012.mp3",
+    "unit": 10,
+    "type": "dialog",
+    "type_zh": "对话",
+    "num": 12,
+    "pages": [
+      "unita-10.html"
+    ]
+  },
+  "u10-dialog-013": {
+    "text": "Lui è mio nonno, la più anziana è mia nonna. E questi sono i miei cugini.",
+    "file": "audio/vol1/u10/dialog-013.mp3",
+    "unit": 10,
+    "type": "dialog",
+    "type_zh": "对话",
+    "num": 13,
+    "pages": [
+      "unita-10.html"
+    ]
+  },
+  "u10-dialog-014": {
+    "text": "Che bello! La famiglia è molto importante.",
+    "file": "audio/vol1/u10/dialog-014.mp3",
+    "unit": 10,
+    "type": "dialog",
+    "type_zh": "对话",
+    "num": 14,
+    "pages": [
+      "unita-10.html"
+    ]
+  },
+  "u10-vocab-001": {
+    "text": "la madre",
+    "file": "audio/vol1/u10/vocab-001.mp3",
+    "unit": 10,
+    "type": "vocab",
+    "type_zh": "词汇",
+    "num": 1,
+    "pages": [
+      "unita-10.html"
+    ]
+  },
+  "u10-vocab-002": {
+    "text": "il padre",
+    "file": "audio/vol1/u10/vocab-002.mp3",
+    "unit": 10,
+    "type": "vocab",
+    "type_zh": "词汇",
+    "num": 2,
+    "pages": [
+      "unita-10.html"
+    ]
+  },
+  "u10-vocab-003": {
+    "text": "il fratello",
+    "file": "audio/vol1/u10/vocab-003.mp3",
+    "unit": 10,
+    "type": "vocab",
+    "type_zh": "词汇",
+    "num": 3,
+    "pages": [
+      "unita-10.html"
+    ]
+  },
+  "u10-vocab-004": {
+    "text": "la sorella",
+    "file": "audio/vol1/u10/vocab-004.mp3",
+    "unit": 10,
+    "type": "vocab",
+    "type_zh": "词汇",
+    "num": 4,
+    "pages": [
+      "unita-10.html"
+    ]
+  },
+  "u10-vocab-005": {
+    "text": "il nonno",
+    "file": "audio/vol1/u10/vocab-005.mp3",
+    "unit": 10,
+    "type": "vocab",
+    "type_zh": "词汇",
+    "num": 5,
+    "pages": [
+      "unita-10.html"
+    ]
+  },
+  "u10-vocab-006": {
+    "text": "la nonna",
+    "file": "audio/vol1/u10/vocab-006.mp3",
+    "unit": 10,
+    "type": "vocab",
+    "type_zh": "词汇",
+    "num": 6,
+    "pages": [
+      "unita-10.html"
+    ]
+  },
+  "u10-vocab-007": {
+    "text": "la foto",
+    "file": "audio/vol1/u10/vocab-007.mp3",
+    "unit": 10,
+    "type": "vocab",
+    "type_zh": "词汇",
+    "num": 7,
+    "pages": [
+      "unita-10.html"
+    ]
+  },
+  "u10-vocab-008": {
+    "text": "il regalo",
+    "file": "audio/vol1/u10/vocab-008.mp3",
+    "unit": 10,
+    "type": "vocab",
+    "type_zh": "词汇",
+    "num": 8,
+    "pages": [
+      "unita-10.html"
+    ]
+  },
+  "u10-vocab-009": {
+    "text": "il matrimonio",
+    "file": "audio/vol1/u10/vocab-009.mp3",
+    "unit": 10,
+    "type": "vocab",
+    "type_zh": "词汇",
+    "num": 9,
+    "pages": [
+      "unita-10.html"
+    ]
+  },
+  "u10-vocab-010": {
+    "text": "il marito",
+    "file": "audio/vol1/u10/vocab-010.mp3",
+    "unit": 10,
+    "type": "vocab",
+    "type_zh": "词汇",
+    "num": 10,
+    "pages": [
+      "unita-10.html"
+    ]
+  },
+  "u10-vocab-011": {
+    "text": "la moglie",
+    "file": "audio/vol1/u10/vocab-011.mp3",
+    "unit": 10,
+    "type": "vocab",
+    "type_zh": "词汇",
+    "num": 11,
+    "pages": [
+      "unita-10.html"
+    ]
+  },
+  "u10-vocab-012": {
+    "text": "il figlio",
+    "file": "audio/vol1/u10/vocab-012.mp3",
+    "unit": 10,
+    "type": "vocab",
+    "type_zh": "词汇",
+    "num": 12,
+    "pages": [
+      "unita-10.html"
+    ]
+  },
+  "u10-vocab-013": {
+    "text": "la figlia",
+    "file": "audio/vol1/u10/vocab-013.mp3",
+    "unit": 10,
+    "type": "vocab",
+    "type_zh": "词汇",
+    "num": 13,
+    "pages": [
+      "unita-10.html"
+    ]
+  },
+  "u10-vocab-014": {
+    "text": "il cugino",
+    "file": "audio/vol1/u10/vocab-014.mp3",
+    "unit": 10,
+    "type": "vocab",
+    "type_zh": "词汇",
+    "num": 14,
+    "pages": [
+      "unita-10.html"
+    ]
+  },
+  "u10-vocab-015": {
+    "text": "la cugina",
+    "file": "audio/vol1/u10/vocab-015.mp3",
+    "unit": 10,
+    "type": "vocab",
+    "type_zh": "词汇",
+    "num": 15,
+    "pages": [
+      "unita-10.html"
+    ]
+  },
+  "u10-vocab-016": {
+    "text": "lo zio",
+    "file": "audio/vol1/u10/vocab-016.mp3",
+    "unit": 10,
+    "type": "vocab",
+    "type_zh": "词汇",
+    "num": 16,
+    "pages": [
+      "unita-10.html"
+    ]
+  },
+  "u10-vocab-017": {
+    "text": "la zia",
+    "file": "audio/vol1/u10/vocab-017.mp3",
+    "unit": 10,
+    "type": "vocab",
+    "type_zh": "词汇",
+    "num": 17,
+    "pages": [
+      "unita-10.html"
+    ]
+  },
+  "u10-vocab-018": {
+    "text": "il nipote",
+    "file": "audio/vol1/u10/vocab-018.mp3",
+    "unit": 10,
+    "type": "vocab",
+    "type_zh": "词汇",
+    "num": 18,
+    "pages": [
+      "unita-10.html"
+    ]
+  },
+  "u10-vocab-019": {
+    "text": "la nipote",
+    "file": "audio/vol1/u10/vocab-019.mp3",
+    "unit": 10,
+    "type": "vocab",
+    "type_zh": "词汇",
+    "num": 19,
+    "pages": [
+      "unita-10.html"
+    ]
+  },
+  "u10-vocab-020": {
+    "text": "i parenti",
+    "file": "audio/vol1/u10/vocab-020.mp3",
+    "unit": 10,
+    "type": "vocab",
+    "type_zh": "词汇",
+    "num": 20,
+    "pages": [
+      "unita-10.html"
+    ]
+  }
+}

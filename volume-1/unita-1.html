@@ -1,0 +1,503 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Unità 1 Primi contatti — Nuovo Espresso Plus 1</title>
+<link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+<div class="italian-flag"><span class="green"></span><span class="white"></span><span class="red"></span></div>
+<div class="scroll-progress" id="scroll-progress"></div>
+<nav class="top-nav">
+  <a href="../index.html" class="logo">🇮🇹 Nuovo Espresso Plus</a>
+  <div class="nav-links">
+    <a href="../index.html">总导航</a>
+    <a href="index.html" class="active">第一册 A1</a>
+    <a href="facciamo-punto.html">复习</a>
+    <a href="grammatica.html">语法</a>
+    <a href="eserciziario.html">练习</a>
+  </div>
+  <button class="mobile-menu-toggle" aria-label="菜单">☰</button>
+  <div class="search-box"><input type="text" id="global-search" placeholder="Enter 全站搜索"></div>
+</nav>
+
+<div class="lesson-page">
+  <div class="lesson-header">
+    <div class="breadcrumb"><a href="../index.html">总导航</a> / <a href="index.html">第一册 · A1</a> / <span>Unità 1</span></div>
+    <h1>🇮🇹 Unità 1 — Primi contatti</h1>
+    <p style="color:var(--text-secondary);margin-top:0.5rem;">初次接触 · Nuovo Espresso Plus 1 · ALMA Edizioni</p>
+    <div class="unit-meta">
+      <span class="meta-chip">📖 原书 p.7 起</span>
+      <span class="meta-chip orange">🎧 录音音频接口已就绪</span>
+      <span class="meta-chip blue">🎬 In viaggio con Sara 1 — Portofino e le Cinque Terre（第一部分）</span>
+    </div>
+    <div class="audio-note">
+      <h3>🎧 关于发音</h3>
+      <p>本页所有意大利语词汇与句子均可点击发音。发音使用<strong>预录音频文件</strong>，<strong>不使用浏览器语音合成</strong>。</p>
+      <p style="margin-top:.5rem;">音频按规则命名：<code>audio/vol1/u01/{类型}-{编号}.mp3</code>。上传对应录音后点击即自动生效；尚未上传时点击会显示「🔇 音频待上传」提示。</p>
+    </div>
+    <div class="section" style="margin-top:1.2rem;">
+      <div class="section-header" onclick="toggleSection(this)"><h2>🎯 Obiettivi · 本课目标</h2><span class="toggle-icon">▼</span></div>
+      <div class="section-body">
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:1.5rem;">
+          <div><h4 style="color:var(--italian-green);margin-bottom:.5rem;">💬 交际功能</h4><ul><li>问候与告别</li><li>询问和告知姓名</li><li>询问和告知国籍</li><li>询问电话和邮箱</li><li>课堂交流</li></ul></div>
+          <div><h4 style="color:#e65100;margin-bottom:.5rem;">📐 语法与词汇</h4><ul><li>主语代词 io / tu / Lei</li><li>essere 与 chiamarsi 现在时（单数）</li><li>意大利语字母表</li><li>定冠词 il / la</li><li>疑问词 come / di dove / qual</li><li>正式与非正式</li><li>国籍形容词</li><li>数字 0–20</li><li>课堂用语</li><li>c 与 g 的发音</li></ul></div>
+        </div>
+        <p style="margin-top:1rem;padding:.8rem;background:#fff8e1;border-radius:8px;">
+          ☕ <strong>文化角：</strong>Salutarsi all’italiana · 意大利式问候
+        </p>
+      </div>
+    </div>
+  </div>
+<div class="lesson-page">
+    <div class="lesson-header">
+      <div class="breadcrumb">
+        <a href="../index.html">总导航</a> / <a href="index.html">Nuovo Espresso Plus 1</a> / <span>Unità 1</span>
+      </div>
+      <h1>🇮🇹 Unità 1 — Primi contatti</h1>
+      <p style="color:var(--text-secondary);margin-top:0.5rem;">
+        学习目标：问候与告别 · 自我介绍 · 询问姓名和国籍 · 数字 0-20 · 意大利字母表
+      </p>
+      <div class="progress-bar"><div class="fill" style="width:0%"></div></div>
+    </div>
+
+    <!-- ===== VOCABOLARIO ===== -->
+    <div class="section">
+      <div class="section-header" onclick="toggleSection(this)">
+        <h2>📚 Vocabolario — 核心词汇</h2>
+        <span class="toggle-icon">▼</span>
+      </div>
+      <div class="section-body">
+        <div class="vocab-grid">
+          <div class="vocab-item"><span class="italian speak" data-audio="u01-vocab-001">ciao</span><span class="chinese">你好/再见</span><button class="play-btn" data-audio="u01-vocab-001">🔊</button></div>
+          <div class="vocab-item"><span class="italian speak" data-audio="u01-vocab-002">buongiorno</span><span class="chinese">早上好/你好</span><button class="play-btn" data-audio="u01-vocab-002">🔊</button></div>
+          <div class="vocab-item"><span class="italian speak" data-audio="u01-vocab-003">buonasera</span><span class="chinese">晚上好</span><button class="play-btn" data-audio="u01-vocab-003">🔊</button></div>
+          <div class="vocab-item"><span class="italian speak" data-audio="u01-vocab-004">arrivederci</span><span class="chinese">再见(正式)</span><button class="play-btn" data-audio="u01-vocab-004">🔊</button></div>
+          <div class="vocab-item"><span class="italian speak" data-audio="u01-vocab-005">il nome</span><span class="chinese">名字</span><button class="play-btn" data-audio="u01-vocab-005">🔊</button></div>
+          <div class="vocab-item"><span class="italian speak" data-audio="u01-vocab-006">mi chiamo</span><span class="chinese">我叫...</span><button class="play-btn" data-audio="u01-vocab-006">🔊</button></div>
+          <div class="vocab-item"><span class="italian speak" data-audio="u01-vocab-007">come ti chiami?</span><span class="chinese">你叫什么名字？</span><button class="play-btn" data-audio="u01-vocab-007">🔊</button></div>
+          <div class="vocab-item"><span class="italian speak" data-audio="u01-vocab-008">di dove sei?</span><span class="chinese">你从哪里来？</span><button class="play-btn" data-audio="u01-vocab-008">🔊</button></div>
+          <div class="vocab-item"><span class="italian speak" data-audio="u01-vocab-009">italiano/a</span><span class="chinese">意大利人</span><button class="play-btn" data-audio="u01-vocab-009">🔊</button></div>
+          <div class="vocab-item"><span class="italian speak" data-audio="u01-vocab-010">il/la</span><span class="chinese">定冠词(阳/阴)</span><button class="play-btn" data-audio="u01-vocab-010">🔊</button></div>
+          <div class="vocab-item"><span class="italian speak" data-audio="u01-vocab-011">sì</span><span class="chinese">是</span><button class="play-btn" data-audio="u01-vocab-011">🔊</button></div>
+          <div class="vocab-item"><span class="italian speak" data-audio="u01-vocab-012">no</span><span class="chinese">不</span><button class="play-btn" data-audio="u01-vocab-012">🔊</button></div>
+          <div class="vocab-item"><span class="italian speak" data-audio="u01-vocab-013">grazie</span><span class="chinese">谢谢</span><button class="play-btn" data-audio="u01-vocab-013">🔊</button></div>
+          <div class="vocab-item"><span class="italian speak" data-audio="u01-vocab-014">prego</span><span class="chinese">不客气/请</span><button class="play-btn" data-audio="u01-vocab-014">🔊</button></div>
+          <div class="vocab-item"><span class="italian speak" data-audio="u01-vocab-015">scusi</span><span class="chinese">对不起(正式)</span><button class="play-btn" data-audio="u01-vocab-015">🔊</button></div>
+          <div class="vocab-item"><span class="italian speak" data-audio="u01-vocab-016">scusa</span><span class="chinese">对不起(非正式)</span><button class="play-btn" data-audio="u01-vocab-016">🔊</button></div>
+          <div class="vocab-item"><span class="italian speak" data-audio="u01-vocab-017">piacere</span><span class="chinese">很高兴认识你</span><button class="play-btn" data-audio="u01-vocab-017">🔊</button></div>
+          <div class="vocab-item"><span class="italian speak" data-audio="u01-vocab-018">molto lieto</span><span class="chinese">非常荣幸</span><button class="play-btn" data-audio="u01-vocab-018">🔊</button></div>
+          <div class="vocab-item"><span class="italian speak" data-audio="u01-vocab-019">il numero</span><span class="chinese">号码</span><button class="play-btn" data-audio="u01-vocab-019">🔊</button></div>
+          <div class="vocab-item"><span class="italian speak" data-audio="u01-vocab-020">l'indirizzo</span><span class="chinese">地址</span><button class="play-btn" data-audio="u01-vocab-020">🔊</button></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ===== NUMERI ===== -->
+    <div class="section">
+      <div class="section-header" onclick="toggleSection(this)">
+        <h2>🔢 Numeri 0-20 — 数字 0-20</h2>
+        <span class="toggle-icon">▼</span>
+      </div>
+      <div class="section-body">
+        <div class="vocab-grid">
+          <div class="vocab-item"><span class="italian speak" data-audio="u01-num-001">0 - zero</span><span class="chinese">零</span><button class="play-btn" data-audio="u01-num-001">🔊</button></div>
+          <div class="vocab-item"><span class="italian speak" data-audio="u01-num-002">1 - uno</span><span class="chinese">一</span><button class="play-btn" data-audio="u01-num-002">🔊</button></div>
+          <div class="vocab-item"><span class="italian speak" data-audio="u01-num-003">2 - due</span><span class="chinese">二</span><button class="play-btn" data-audio="u01-num-003">🔊</button></div>
+          <div class="vocab-item"><span class="italian speak" data-audio="u01-num-004">3 - tre</span><span class="chinese">三</span><button class="play-btn" data-audio="u01-num-004">🔊</button></div>
+          <div class="vocab-item"><span class="italian speak" data-audio="u01-num-005">4 - quattro</span><span class="chinese">四</span><button class="play-btn" data-audio="u01-num-005">🔊</button></div>
+          <div class="vocab-item"><span class="italian speak" data-audio="u01-num-006">5 - cinque</span><span class="chinese">五</span><button class="play-btn" data-audio="u01-num-006">🔊</button></div>
+          <div class="vocab-item"><span class="italian speak" data-audio="u01-num-007">6 - sei</span><span class="chinese">六</span><button class="play-btn" data-audio="u01-num-007">🔊</button></div>
+          <div class="vocab-item"><span class="italian speak" data-audio="u01-num-008">7 - sette</span><span class="chinese">七</span><button class="play-btn" data-audio="u01-num-008">🔊</button></div>
+          <div class="vocab-item"><span class="italian speak" data-audio="u01-num-009">8 - otto</span><span class="chinese">八</span><button class="play-btn" data-audio="u01-num-009">🔊</button></div>
+          <div class="vocab-item"><span class="italian speak" data-audio="u01-num-010">9 - nove</span><span class="chinese">九</span><button class="play-btn" data-audio="u01-num-010">🔊</button></div>
+          <div class="vocab-item"><span class="italian speak" data-audio="u01-num-011">10 - dieci</span><span class="chinese">十</span><button class="play-btn" data-audio="u01-num-011">🔊</button></div>
+          <div class="vocab-item"><span class="italian speak" data-audio="u01-num-012">11 - undici</span><span class="chinese">十一</span><button class="play-btn" data-audio="u01-num-012">🔊</button></div>
+          <div class="vocab-item"><span class="italian speak" data-audio="u01-num-013">12 - dodici</span><span class="chinese">十二</span><button class="play-btn" data-audio="u01-num-013">🔊</button></div>
+          <div class="vocab-item"><span class="italian speak" data-audio="u01-num-014">13 - tredici</span><span class="chinese">十三</span><button class="play-btn" data-audio="u01-num-014">🔊</button></div>
+          <div class="vocab-item"><span class="italian speak" data-audio="u01-num-015">14 - quattordici</span><span class="chinese">十四</span><button class="play-btn" data-audio="u01-num-015">🔊</button></div>
+          <div class="vocab-item"><span class="italian speak" data-audio="u01-num-016">15 - quindici</span><span class="chinese">十五</span><button class="play-btn" data-audio="u01-num-016">🔊</button></div>
+          <div class="vocab-item"><span class="italian speak" data-audio="u01-num-017">16 - sedici</span><span class="chinese">十六</span><button class="play-btn" data-audio="u01-num-017">🔊</button></div>
+          <div class="vocab-item"><span class="italian speak" data-audio="u01-num-018">17 - diciassette</span><span class="chinese">十七</span><button class="play-btn" data-audio="u01-num-018">🔊</button></div>
+          <div class="vocab-item"><span class="italian speak" data-audio="u01-num-019">18 - diciotto</span><span class="chinese">十八</span><button class="play-btn" data-audio="u01-num-019">🔊</button></div>
+          <div class="vocab-item"><span class="italian speak" data-audio="u01-num-020">19 - diciannove</span><span class="chinese">十九</span><button class="play-btn" data-audio="u01-num-020">🔊</button></div>
+          <div class="vocab-item"><span class="italian speak" data-audio="u01-num-021">20 - venti</span><span class="chinese">二十</span><button class="play-btn" data-audio="u01-num-021">🔊</button></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ===== DIALOGHI ===== -->
+    <div class="section">
+      <div class="section-header" onclick="toggleSection(this)">
+        <h2>💬 Dialoghi — 情景对话</h2>
+        <span class="toggle-icon">▼</span>
+      </div>
+      <div class="section-body">
+        <h4 style="margin-bottom:0.5rem;">Dialogo 1: Ciao, come ti chiami?</h4>
+        <div class="dialogue" id="dialogo1">
+          <div class="line">
+            <span class="speaker">Marco:</span>
+            <div class="text"><span class="ita speak" data-audio="u01-dialog-001">Ciao! Come ti chiami?</span><div class="translation">你好！你叫什么名字？</div></div>
+          </div>
+          <div class="line">
+            <span class="speaker">Laura:</span>
+            <div class="text"><span class="ita speak" data-audio="u01-dialog-002">Ciao! Mi chiamo Laura. E tu?</span><div class="translation">你好！我叫劳拉。你呢？</div></div>
+          </div>
+          <div class="line">
+            <span class="speaker">Marco:</span>
+            <div class="text"><span class="ita speak" data-audio="u01-dialog-003">Io sono Marco. Piacere!</span><div class="translation">我是马克。很高兴认识你！</div></div>
+          </div>
+          <div class="line">
+            <span class="speaker">Laura:</span>
+            <div class="text"><span class="ita speak" data-audio="u01-dialog-004">Piacere, Marco!</span><div class="translation">很高兴认识你，马克！</div></div>
+          </div>
+          <button class="check-btn" onclick="NEAudio.playAll(this.closest('.dialogue'))">🔊 播放全部对话</button>
+        </div>
+
+        <h4 style="margin:1.5rem 0 0.5rem;">Dialogo 2: Di dove sei?</h4>
+        <div class="dialogue" id="dialogo2">
+          <div class="line">
+            <span class="speaker">Paolo:</span>
+            <div class="text"><span class="ita speak" data-audio="u01-dialog-005">Ciao, sono Paolo. Di dove sei?</span><div class="translation">你好，我是保罗。你从哪里来？</div></div>
+          </div>
+          <div class="line">
+            <span class="speaker">Anna:</span>
+            <div class="text"><span class="ita speak" data-audio="u01-dialog-006">Sono italiana, di Roma. E tu?</span><div class="translation">我是意大利人，来自罗马。你呢？</div></div>
+          </div>
+          <div class="line">
+            <span class="speaker">Paolo:</span>
+            <div class="text"><span class="ita speak" data-audio="u01-dialog-007">Io sono americano, di New York.</span><div class="translation">我是美国人，来自纽约。</div></div>
+          </div>
+          <div class="line">
+            <span class="speaker">Anna:</span>
+            <div class="text"><span class="ita speak" data-audio="u01-dialog-008">Ah, che bello! Benvenuto in Italia!</span><div class="translation">啊，太好了！欢迎来到意大利！</div></div>
+          </div>
+          <button class="check-btn" onclick="NEAudio.playAll(this.closest('.dialogue'))">🔊 播放全部对话</button>
+        </div>
+
+        <h4 style="margin:1.5rem 0 0.5rem;">Dialogo 3: Buongiorno, signore!</h4>
+        <div class="dialogue" id="dialogo3">
+          <div class="line">
+            <span class="speaker">Signore:</span>
+            <div class="text"><span class="ita speak" data-audio="u01-dialog-009">Buongiorno! Lei come si chiama?</span><div class="translation">早上好！您贵姓？</div></div>
+          </div>
+          <div class="line">
+            <span class="speaker">Signora:</span>
+            <div class="text"><span class="ita speak" data-audio="u01-dialog-010">Buongiorno! Mi chiamo Maria Bianchi. E Lei?</span><div class="translation">早上好！我叫玛丽亚·比安奇。您呢？</div></div>
+          </div>
+          <div class="line">
+            <span class="speaker">Signore:</span>
+            <div class="text"><span class="ita speak" data-audio="u01-dialog-011">Io sono Carlo Verdi. Piacere, signora!</span><div class="translation">我是卡洛·韦尔迪。幸会，女士！</div></div>
+          </div>
+          <div class="line">
+            <span class="speaker">Signora:</span>
+            <div class="text"><span class="ita speak" data-audio="u01-dialog-012">Molto lieta, signor Verdi!</span><div class="translation">非常荣幸，韦尔迪先生！</div></div>
+          </div>
+          <button class="check-btn" onclick="NEAudio.playAll(this.closest('.dialogue'))">🔊 播放全部对话</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- ===== GRAMMATICA ===== -->
+    <div class="section">
+      <div class="section-header" onclick="toggleSection(this)">
+        <h2>📐 Grammatica — 语法详解</h2>
+        <span class="toggle-icon">▼</span>
+      </div>
+      <div class="section-body">
+        <div class="grammar-box">
+          <h4>1. 主格代词 (Pronomi soggetto)</h4>
+          <table>
+            <tr><th>意大利语</th><th>中文</th><th>音频</th></tr>
+            <tr><td class="it speak" data-audio="u01-gram-001">io</td><td class="zh">我</td><td><button class="play-btn" data-audio="u01-gram-001">🔊</button></td></tr>
+            <tr><td class="it speak" data-audio="u01-gram-002">tu</td><td class="zh">你 (非正式)</td><td><button class="play-btn" data-audio="u01-gram-002">🔊</button></td></tr>
+            <tr><td class="it speak" data-audio="u01-gram-003">Lei</td><td class="zh">您 (正式)</td><td><button class="play-btn" data-audio="u01-gram-003">🔊</button></td></tr>
+            <tr><td class="it speak" data-audio="u01-gram-004">lui</td><td class="zh">他</td><td><button class="play-btn" data-audio="u01-gram-004">🔊</button></td></tr>
+            <tr><td class="it speak" data-audio="u01-gram-005">lei</td><td class="zh">她</td><td><button class="play-btn" data-audio="u01-gram-005">🔊</button></td></tr>
+            <tr><td class="it speak" data-audio="u01-gram-006">noi</td><td class="zh">我们</td><td><button class="play-btn" data-audio="u01-gram-006">🔊</button></td></tr>
+            <tr><td class="it speak" data-audio="u01-gram-007">voi</td><td class="zh">你们</td><td><button class="play-btn" data-audio="u01-gram-007">🔊</button></td></tr>
+            <tr><td class="it speak" data-audio="u01-gram-008">loro</td><td class="zh">他们</td><td><button class="play-btn" data-audio="u01-gram-008">🔊</button></td></tr>
+          </table>
+          <p class="example">📌 意大利语中主格代词经常省略，因为动词变位已表明人称。</p>
+        </div>
+
+        <div class="grammar-box">
+          <h4>2. 动词 essere (是) 的现在时变位</h4>
+          <table>
+            <tr><th>人称</th><th>变位</th><th>中文</th><th>音频</th></tr>
+            <tr><td>io</td><td class="it speak" data-audio="u01-gram-009">sono</td><td class="zh">我是</td><td><button class="play-btn" data-audio="u01-gram-009">🔊</button></td></tr>
+            <tr><td>tu</td><td class="it speak" data-audio="u01-gram-010">sei</td><td class="zh">你是</td><td><button class="play-btn" data-audio="u01-gram-010">🔊</button></td></tr>
+            <tr><td>lui/lei/Lei</td><td class="it speak" data-audio="u01-gram-011">è</td><td class="zh">他/她/您是</td><td><button class="play-btn" data-audio="u01-gram-011">🔊</button></td></tr>
+            <tr><td>noi</td><td class="it speak" data-audio="u01-gram-012">siamo</td><td class="zh">我们是</td><td><button class="play-btn" data-audio="u01-gram-012">🔊</button></td></tr>
+            <tr><td>voi</td><td class="it speak" data-audio="u01-gram-013">siete</td><td class="zh">你们是</td><td><button class="play-btn" data-audio="u01-gram-013">🔊</button></td></tr>
+            <tr><td>loro</td><td class="it speak" data-audio="u01-gram-014">sono</td><td class="zh">他们是</td><td><button class="play-btn" data-audio="u01-gram-014">🔊</button></td></tr>
+          </table>
+          <p class="example">📌 Io sono italiano. = 我是意大利人。<br>
+          Tu sei cinese. = 你是中国人。<br>
+          Lei è francese. = 她是法国人。</p>
+        </div>
+
+        <div class="grammar-box">
+          <h4>3. 动词 avere (有) 的现在时变位</h4>
+          <table>
+            <tr><th>人称</th><th>变位</th><th>中文</th><th>音频</th></tr>
+            <tr><td>io</td><td class="it speak" data-audio="u01-gram-015">ho</td><td class="zh">我有</td><td><button class="play-btn" data-audio="u01-gram-015">🔊</button></td></tr>
+            <tr><td>tu</td><td class="it speak" data-audio="u01-gram-016">hai</td><td class="zh">你有</td><td><button class="play-btn" data-audio="u01-gram-016">🔊</button></td></tr>
+            <tr><td>lui/lei/Lei</td><td class="it speak" data-audio="u01-gram-017">ha</td><td class="zh">他/她/您有</td><td><button class="play-btn" data-audio="u01-gram-017">🔊</button></td></tr>
+            <tr><td>noi</td><td class="it speak" data-audio="u01-gram-018">abbiamo</td><td class="zh">我们有</td><td><button class="play-btn" data-audio="u01-gram-018">🔊</button></td></tr>
+            <tr><td>voi</td><td class="it speak" data-audio="u01-gram-019">avete</td><td class="zh">你们有</td><td><button class="play-btn" data-audio="u01-gram-019">🔊</button></td></tr>
+            <tr><td>loro</td><td class="it speak" data-audio="u01-gram-020">hanno</td><td class="zh">他们有</td><td><button class="play-btn" data-audio="u01-gram-020">🔊</button></td></tr>
+          </table>
+          <p class="example">📌 Quanti anni hai? = 你几岁？<br>
+          Ho vent'anni. = 我20岁。</p>
+        </div>
+
+        <div class="grammar-box">
+          <h4>4. 动词 chiamarsi (名叫) 的变位</h4>
+          <table>
+            <tr><th>人称</th><th>变位</th><th>中文</th></tr>
+            <tr><td>io</td><td>mi chiamo</td><td>我叫</td></tr>
+            <tr><td>tu</td><td>ti chiami</td><td>你叫</td></tr>
+            <tr><td>lui/lei</td><td>si chiama</td><td>他/她叫</td></tr>
+            <tr><td>noi</td><td>ci chiamiamo</td><td>我们叫</td></tr>
+            <tr><td>voi</td><td>vi chiamate</td><td>你们叫</td></tr>
+            <tr><td>loro</td><td>si chiamano</td><td>他们叫</td></tr>
+          </table>
+          <p class="example">📌 Mi chiamo Luca. = 我叫卢卡。<br>
+          Come ti chiami? = 你叫什么名字？</p>
+        </div>
+
+        <div class="grammar-box">
+          <h4>5. 疑问词 (Parole interrogative)</h4>
+          <table>
+            <tr><th>意大利语</th><th>中文</th><th>例句</th></tr>
+            <tr><td>Come</td><td>怎样 / 什么</td><td>Come ti chiami? (你叫什么名字？)</td></tr>
+            <tr><td>Di dove</td><td>从哪里</td><td>Di dove sei? (你从哪里来？)</td></tr>
+            <tr><td>Quale/Qual</td><td>哪个</td><td>Qual è il tuo numero? (你的号码是多少？)</td></tr>
+            <tr><td>Cosa/Che</td><td>什么</td><td>Che cosa fai? (你做什么？)</td></tr>
+            <tr><td>Dove</td><td>哪里</td><td>Dove abiti? (你住在哪里？)</td></tr>
+            <tr><td>Quanto</td><td>多少</td><td>Quanto costa? (多少钱？)</td></tr>
+            <tr><td>Perché</td><td>为什么</td><td>Perché studi italiano? (你为什么学意大利语？)</td></tr>
+            <tr><td>Quando</td><td>什么时候</td><td>Quando arrivi? (你什么时候到？)</td></tr>
+          </table>
+        </div>
+
+        <div class="grammar-box">
+          <h4>6. 定冠词 (Articoli determinativi)</h4>
+          <table>
+            <tr><th>阳性单数</th><th>阴性单数</th><th>中文</th></tr>
+            <tr><td>il</td><td>la</td><td>定冠词 (the)</td></tr>
+            <tr><td>l' (元音前)</td><td>l' (元音前)</td><td>l'amico, l'amica</td></tr>
+          </table>
+          <p class="example">📌 il libro (书), la casa (房子), l'amico (朋友/男), l'amica (朋友/女)</p>
+        </div>
+
+        <div class="grammar-box">
+          <h4>7. 国籍形容词 (Aggettivi di nazionalità)</h4>
+          <table>
+            <tr><th>国家</th><th>阳性</th><th>阴性</th></tr>
+            <tr><td>Italia</td><td>italiano</td><td>italiana</td></tr>
+            <tr><td>Cina</td><td>cinese</td><td>cinese</td></tr>
+            <tr><td>Francia</td><td>francese</td><td>francese</td></tr>
+            <tr><td>Germania</td><td>tedesco</td><td>tedesca</td></tr>
+            <tr><td>Spagna</td><td>spagnolo</td><td>spagnola</td></tr>
+            <tr><td>Inghilterra</td><td>inglese</td><td>inglese</td></tr>
+            <tr><td>America</td><td>americano</td><td>americana</td></tr>
+            <tr><td>Giappone</td><td>giapponese</td><td>giapponese</td></tr>
+          </table>
+          <p class="example">📌 Sono italiano. (我是意大利男的) / Sono italiana. (我是意大利女的)</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- ===== ESERCIZI INTERATTIVI ===== -->
+    <div class="section">
+      <div class="section-header" onclick="toggleSection(this)">
+        <h2>✏️ Esercizi — 交互练习</h2>
+        <span class="toggle-icon">▼</span>
+      </div>
+      <div class="section-body">
+        <p style="margin-bottom:1rem;">得分: <strong id="quiz-score">0/0</strong></p>
+
+        <div class="exercise" data-type="multiple" data-correct="Mi chiamo">
+          <h4>Esercizio 1: 选择正确的回答</h4>
+          <div class="question">— "Come ti chiami?" <br>— "_____ Laura."</div>
+          <div class="options">
+            <label><input type="radio" name="q1" value="Mi chiamo"> Mi chiamo</label>
+            <label><input type="radio" name="q1" value="Mi chiama"> Mi chiama</label>
+            <label><input type="radio" name="q1" value="Ti chiami"> Ti chiami</label>
+          </div>
+          <button class="check-btn">检查答案</button>
+          <div class="feedback"></div>
+        </div>
+
+        <div class="exercise" data-type="multiple" data-correct="Sono">
+          <h4>Esercizio 2: 选择正确的动词形式</h4>
+          <div class="question">Io _____ italiano.</div>
+          <div class="options">
+            <label><input type="radio" name="q2" value="sei"> sei</label>
+            <label><input type="radio" name="q2" value="è"> è</label>
+            <label><input type="radio" name="q2" value="Sono"> Sono</label>
+          </div>
+          <button class="check-btn">检查答案</button>
+          <div class="feedback"></div>
+        </div>
+
+        <div class="exercise" data-type="multiple" data-correct="Di dove">
+          <h4>Esercizio 3: 选择正确的疑问词</h4>
+          <div class="question">"_____ sei?" — "Sono cinese."</div>
+          <div class="options">
+            <label><input type="radio" name="q3" value="Come"> Come</label>
+            <label><input type="radio" name="q3" value="Di dove"> Di dove</label>
+            <label><input type="radio" name="q3" value="Qual"> Qual</label>
+          </div>
+          <button class="check-btn">检查答案</button>
+          <div class="feedback"></div>
+        </div>
+
+        <div class="exercise" data-type="multiple" data-correct="ha">
+          <h4>Esercizio 4: a vere 变位</h4>
+          <div class="question">Lui _____ 25 anni.</div>
+          <div class="options">
+            <label><input type="radio" name="q4" value="ho"> ho</label>
+            <label><input type="radio" name="q4" value="hai"> hai</label>
+            <label><input type="radio" name="q4" value="ha"> ha</label>
+          </div>
+          <button class="check-btn">检查答案</button>
+          <div class="feedback"></div>
+        </div>
+
+        <div class="exercise" data-type="multiple" data-correct="Buongiorno">
+          <h4>Esercizio 5: 选择正确的问候语</h4>
+          <div class="question">早上9点遇到老师，应该说：</div>
+          <div class="options">
+            <label><input type="radio" name="q5" value="Buonasera"> Buonasera</label>
+            <label><input type="radio" name="q5" value="Buongiorno"> Buongiorno</label>
+            <label><input type="radio" name="q5" value="Buonanotte"> Buonanotte</label>
+          </div>
+          <button class="check-btn">检查答案</button>
+          <div class="feedback"></div>
+        </div>
+
+        <div class="exercise" data-type="fill">
+          <h4>Esercizio 6: 填空</h4>
+          <div class="question">
+            Ciao, mi <input type="text" class="fill-input" data-answer="chiamo" placeholder="?"> Marco.
+            Sono <input type="text" class="fill-input" data-answer="italiano" placeholder="?">, di Roma.
+            E tu, di dove <input type="text" class="fill-input" data-answer="sei" placeholder="?">?
+          </div>
+          <button class="check-btn">检查答案</button>
+          <div class="feedback"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ===== FLASHCARDS ===== -->
+    <div class="section">
+      <div class="section-header" onclick="toggleSection(this)">
+        <h2>🃏 Flashcard — 单词卡片</h2>
+        <span class="toggle-icon">▼</span>
+      </div>
+      <div class="section-body">
+        <div id="flashcard-deck"></div>
+        <script>
+          const deck = new FlashCardDeck([
+            { front: 'ciao', back: '你好 / 再见', example: 'Ciao, come stai?' },
+            { front: 'buongiorno', back: '早上好', example: 'Buongiorno, signore!' },
+            { front: 'arrivederci', back: '再见（正式）', example: 'Arrivederci e grazie!' },
+            { front: 'grazie', back: '谢谢', example: 'Grazie mille!' },
+            { front: 'prego', back: '不客气', example: 'Prego, si accomodi.' },
+            { front: 'piacere', back: '很高兴认识你', example: 'Piacere, Marco!' },
+            { front: 'italiano', back: '意大利人/语', example: 'Parlo italiano.' },
+            { front: 'cinese', back: '中国人/语', example: 'Sono cinese.' },
+            { front: 'scusi', back: '对不起（正式）', example: 'Scusi, dov\'è la stazione?' },
+            { front: 'numero', back: '号码', example: 'Qual è il tuo numero?' },
+          ]);
+          document.addEventListener('DOMContentLoaded', () => deck.render('flashcard-deck'));
+        </script>
+      </div>
+    </div>
+
+    <!-- ===== L'ALFABETO ===== -->
+    <div class="section">
+      <div class="section-header" onclick="toggleSection(this)">
+        <h2>🔤 L'alfabeto italiano — 意大利语字母表</h2>
+        <span class="toggle-icon">▼</span>
+      </div>
+      <div class="section-body">
+        <p>意大利语字母表有21个字母 + 5个外来字母：</p>
+        <div class="vocab-grid" style="margin-top:1rem;">
+          <div class="vocab-item"><span class="italian speak" data-audio="u01-alfabeto-001">A - a</span><span class="chinese">/a/</span><button class="play-btn" data-audio="u01-alfabeto-001">🔊</button></div>
+          <div class="vocab-item"><span class="italian speak" data-audio="u01-alfabeto-002">B - bi</span><span class="chinese">/b/</span><button class="play-btn" data-audio="u01-alfabeto-002">🔊</button></div>
+          <div class="vocab-item"><span class="italian speak" data-audio="u01-alfabeto-003">C - ci</span><span class="chinese">/k/ 或 /tʃ/</span><button class="play-btn" data-audio="u01-alfabeto-003">🔊</button></div>
+          <div class="vocab-item"><span class="italian speak" data-audio="u01-alfabeto-004">D - di</span><span class="chinese">/d/</span><button class="play-btn" data-audio="u01-alfabeto-004">🔊</button></div>
+          <div class="vocab-item"><span class="italian speak" data-audio="u01-alfabeto-005">E - e</span><span class="chinese">/e/ 或 /ɛ/</span><button class="play-btn" data-audio="u01-alfabeto-005">🔊</button></div>
+          <div class="vocab-item"><span class="italian speak" data-audio="u01-alfabeto-006">F - effe</span><span class="chinese">/f/</span><button class="play-btn" data-audio="u01-alfabeto-006">🔊</button></div>
+          <div class="vocab-item"><span class="italian speak" data-audio="u01-alfabeto-007">G - gi</span><span class="chinese">/g/ 或 /dʒ/</span><button class="play-btn" data-audio="u01-alfabeto-007">🔊</button></div>
+          <div class="vocab-item"><span class="italian speak" data-audio="u01-alfabeto-008">H - acca</span><span class="chinese">不发音</span><button class="play-btn" data-audio="u01-alfabeto-008">🔊</button></div>
+          <div class="vocab-item"><span class="italian speak" data-audio="u01-alfabeto-009">I - i</span><span class="chinese">/i/</span><button class="play-btn" data-audio="u01-alfabeto-009">🔊</button></div>
+          <div class="vocab-item"><span class="italian speak" data-audio="u01-alfabeto-010">L - elle</span><span class="chinese">/l/</span><button class="play-btn" data-audio="u01-alfabeto-010">🔊</button></div>
+          <div class="vocab-item"><span class="italian speak" data-audio="u01-alfabeto-011">M - emme</span><span class="chinese">/m/</span><button class="play-btn" data-audio="u01-alfabeto-011">🔊</button></div>
+          <div class="vocab-item"><span class="italian speak" data-audio="u01-alfabeto-012">N - enne</span><span class="chinese">/n/</span><button class="play-btn" data-audio="u01-alfabeto-012">🔊</button></div>
+          <div class="vocab-item"><span class="italian speak" data-audio="u01-alfabeto-013">O - o</span><span class="chinese">/o/ 或 /ɔ/</span><button class="play-btn" data-audio="u01-alfabeto-013">🔊</button></div>
+          <div class="vocab-item"><span class="italian speak" data-audio="u01-alfabeto-014">P - pi</span><span class="chinese">/p/</span><button class="play-btn" data-audio="u01-alfabeto-014">🔊</button></div>
+          <div class="vocab-item"><span class="italian speak" data-audio="u01-alfabeto-015">Q - cu</span><span class="chinese">/k/</span><button class="play-btn" data-audio="u01-alfabeto-015">🔊</button></div>
+          <div class="vocab-item"><span class="italian speak" data-audio="u01-alfabeto-016">R - erre</span><span class="chinese">/r/ 颤音</span><button class="play-btn" data-audio="u01-alfabeto-016">🔊</button></div>
+          <div class="vocab-item"><span class="italian speak" data-audio="u01-alfabeto-017">S - esse</span><span class="chinese">/s/ 或 /z/</span><button class="play-btn" data-audio="u01-alfabeto-017">🔊</button></div>
+          <div class="vocab-item"><span class="italian speak" data-audio="u01-alfabeto-018">T - ti</span><span class="chinese">/t/</span><button class="play-btn" data-audio="u01-alfabeto-018">🔊</button></div>
+          <div class="vocab-item"><span class="italian speak" data-audio="u01-alfabeto-019">U - u</span><span class="chinese">/u/</span><button class="play-btn" data-audio="u01-alfabeto-019">🔊</button></div>
+          <div class="vocab-item"><span class="italian speak" data-audio="u01-alfabeto-020">V - vi</span><span class="chinese">/v/</span><button class="play-btn" data-audio="u01-alfabeto-020">🔊</button></div>
+          <div class="vocab-item"><span class="italian speak" data-audio="u01-alfabeto-021">Z - zeta</span><span class="chinese">/ts/ 或 /dz/</span><button class="play-btn" data-audio="u01-alfabeto-021">🔊</button></div>
+        </div>
+        <p style="margin-top:1rem;color:var(--text-secondary);font-size:0.9rem;">
+          📌 外来字母：J (lunga), K (cappa), W (doppia vu), X (ics), Y (ipsilon) — 主要出现在外来词中。
+        </p>
+        <button class="check-btn" style="margin-top:1rem;" data-audio="u01-alfabeto-022">🔊 播放整个字母表</button>
+      </div>
+    </div>
+
+    <!-- ===== RIPASSO ===== -->
+    <div class="section">
+      <div class="section-header" onclick="toggleSection(this)">
+        <h2>📝 Riepilogo — 本单元总结</h2>
+        <span class="toggle-icon">▼</span>
+      </div>
+      <div class="section-body">
+        <p>✅ 在本单元中，你学到了：</p>
+        <ul style="margin:1rem 0;padding-left:1.5rem;line-height:2;">
+          <li>如何打招呼：<strong>ciao, buongiorno, buonasera</strong></li>
+          <li>如何自我介绍：<strong>Mi chiamo... / Sono...</strong></li>
+          <li>如何询问姓名：<strong>Come ti chiami? / Come si chiama?</strong></li>
+          <li>如何询问国籍：<strong>Di dove sei? / Di dov'è?</strong></li>
+          <li>数字 0-20</li>
+          <li>动词 <strong>essere, avere, chiamarsi</strong> 的现在时变位</li>
+          <li>主格代词：<strong>io, tu, lui, lei, Lei, noi, voi, loro</strong></li>
+          <li>定冠词：<strong>il, la, l'</strong></li>
+          <li>意大利语字母表</li>
+        </ul>
+        <p style="text-align:center;margin-top:1.5rem;">
+          <a href="unit2.html" class="check-btn" style="text-decoration:none;display:inline-block;">继续 → Unità 2: Io e gli altri</a>
+        </p>
+      </div>
+    </div>
+  </div>
+
+  
+
+    <div class="nav-buttons">
+      <span></span>
+      <a class="home" href="index.html">📚 返回第一册</a>
+      <a href="unita-2.html">下一单元 →</a>
+    </div>
+</div>
+
+<div class="audio-status" id="audio-status">🔇 音频待上传</div>
+<footer style="background:#2d3436;color:#b2bec3;padding:2rem;text-align:center;margin-top:2rem;">
+  <p style="color:#fff;font-weight:700;">🇮🇹 Nuovo Espresso Plus 1 · Unità 1 — Primi contatti</p>
+  <p style="font-size:.85rem;">面向中国学习者的意中对照学习站 · 音频为外置录音接口</p>
+</footer>
+<script src="../assets/js/audio.js"></script>
+<script src="../assets/js/main.js"></script>
+</body>
+</html>

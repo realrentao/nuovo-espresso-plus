@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Unità 10 La famiglia — Nuovo Espresso Plus 1</title>
+<link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+<div class="italian-flag"><span class="green"></span><span class="white"></span><span class="red"></span></div>
+<div class="scroll-progress" id="scroll-progress"></div>
+<nav class="top-nav">
+  <a href="../index.html" class="logo">🇮🇹 Nuovo Espresso Plus</a>
+  <div class="nav-links">
+    <a href="../index.html">总导航</a>
+    <a href="index.html" class="active">第一册 A1</a>
+    <a href="facciamo-punto.html">复习</a>
+    <a href="grammatica.html">语法</a>
+    <a href="eserciziario.html">练习</a>
+  </div>
+  <button class="mobile-menu-toggle" aria-label="菜单">☰</button>
+  <div class="search-box"><input type="text" id="global-search" placeholder="Enter 全站搜索"></div>
+</nav>
+
+<div class="lesson-page">
+  <div class="lesson-header">
+    <div class="breadcrumb"><a href="../index.html">总导航</a> / <a href="index.html">第一册 · A1</a> / <span>Unità 10</span></div>
+    <h1>🇮🇹 Unità 10 — La famiglia</h1>
+    <p style="color:var(--text-secondary);margin-top:0.5rem;">家庭 · Nuovo Espresso Plus 1 · ALMA Edizioni</p>
+    <div class="unit-meta">
+      <span class="meta-chip">📖 原书 p.143 起</span>
+      <span class="meta-chip orange">🎧 录音音频接口已就绪</span>
+      <span class="meta-chip blue">🎬 In viaggio con Sara 10 — Il lago di Garda（第二部分）</span>
+    </div>
+    <div class="audio-note">
+      <h3>🎧 关于发音</h3>
+      <p>本页所有意大利语词汇与句子均可点击发音。发音使用<strong>预录音频文件</strong>，<strong>不使用浏览器语音合成</strong>。</p>
+      <p style="margin-top:.5rem;">音频按规则命名：<code>audio/vol1/u10/{类型}-{编号}.mp3</code>。上传对应录音后点击即自动生效；尚未上传时点击会显示「🔇 音频待上传」提示。</p>
+    </div>
+    <div class="section" style="margin-top:1.2rem;">
+      <div class="section-header" onclick="toggleSection(this)"><h2>🎯 Obiettivi · 本课目标</h2><span class="toggle-icon">▼</span></div>
+      <div class="section-body">
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:1.5rem;">
+          <div><h4 style="color:var(--italian-green);margin-bottom:.5rem;">💬 交际功能</h4><ul><li>谈论家庭</li><li>讲述特别活动中的行为</li><li>说明近期日常行为</li><li>谈论婚礼</li></ul></div>
+          <div><h4 style="color:#e65100;margin-bottom:.5rem;">📐 语法与词汇</h4><ul><li>亲属称谓前的物主形容词</li><li>相对最高级</li><li>自反动词的近过去时</li><li>亲属关系</li><li>non solo… ma anche</li><li>意大利的婚礼</li><li>gn 与 gl 的发音</li></ul></div>
+        </div>
+        <p style="margin-top:1rem;padding:.8rem;background:#fff8e1;border-radius:8px;">
+          ☕ <strong>文化角：</strong>Conosci i gesti italiani? · 你了解意大利手势吗？
+        </p>
+      </div>
+    </div>
+  </div>
+<div class="lesson-page">
+    <div class="lesson-header">
+      <div class="breadcrumb">
+        <a href="../index.html">总导航</a> / <a href="index.html">Nuovo Espresso Plus 1</a> / <span>Unità 10</span>
+      </div>
+      <h1>🇮🇹 Unità 10 — La famiglia</h1>
+      <p style="color:var(--text-secondary);margin-top:0.5rem;">
+        学习目标：家庭介绍 · 描述照片 · 所有格 · 婚礼礼物 · 形容词最高级
+      </p>
+      <div class="progress-bar"><div class="fill" style="width:0%"></div></div>
+    </div>
+
+    <!-- ===== VOCABOLARIO ===== -->
+    <div class="section">
+      <div class="section-header" onclick="toggleSection(this)">
+        <h2>📚 Vocabolario — 核心词汇</h2>
+        <span class="toggle-icon">▼</span>
+      </div>
+      <div class="section-body">
+        <div class="vocab-grid">
+          <div class="vocab-item"><span class="italian speak" data-audio="u10-vocab-001">la madre</span><span class="chinese">母亲</span><button class="play-btn" data-audio="u10-vocab-001">🔊</button></div>
+          <div class="vocab-item"><span class="italian speak" data-audio="u10-vocab-002">il padre</span><span class="chinese">父亲</span><button class="play-btn" data-audio="u10-vocab-002">🔊</button></div>
+          <div class="vocab-item"><span class="italian speak" data-audio="u10-vocab-003">il fratello</span><span class="chinese">兄弟</span><button class="play-btn" data-audio="u10-vocab-003">🔊</button></div>
+          <div class="vocab-item"><span class="italian speak" data-audio="u10-vocab-004">la sorella</span><span class="chinese">姐妹</span><button class="play-btn" data-audio="u10-vocab-004">🔊</button></div>
+          <div class="vocab-item"><span class="italian speak" data-audio="u10-vocab-005">il nonno</span><span class="chinese">爷爷/外公</span><button class="play-btn" data-audio="u10-vocab-005">🔊</button></div>
+          <div class="vocab-item"><span class="italian speak" data-audio="u10-vocab-006">la nonna</span><span class="chinese">奶奶/外婆</span><button class="play-btn" data-audio="u10-vocab-006">🔊</button></div>
+          <div class="vocab-item"><span class="italian speak" data-audio="u10-vocab-007">la foto</span><span class="chinese">照片</span><button class="play-btn" data-audio="u10-vocab-007">🔊</button></div>
+          <div class="vocab-item"><span class="italian speak" data-audio="u10-vocab-008">il regalo</span><span class="chinese">礼物</span><button class="play-btn" data-audio="u10-vocab-008">🔊</button></div>
+          <div class="vocab-item"><span class="italian speak" data-audio="u10-vocab-009">il matrimonio</span><span class="chinese">婚礼/婚姻</span><button class="play-btn" data-audio="u10-vocab-009">🔊</button></div>
+          <div class="vocab-item"><span class="italian speak" data-audio="u10-vocab-010">il marito</span><span class="chinese">丈夫</span><button class="play-btn" data-audio="u10-vocab-010">🔊</button></div>
+          <div class="vocab-item"><span class="italian speak" data-audio="u10-vocab-011">la moglie</span><span class="chinese">妻子</span><button class="play-btn" data-audio="u10-vocab-011">🔊</button></div>
+          <div class="vocab-item"><span class="italian speak" data-audio="u10-vocab-012">il figlio</span><span class="chinese">儿子</span><button class="play-btn" data-audio="u10-vocab-012">🔊</button></div>
+          <div class="vocab-item"><span class="italian speak" data-audio="u10-vocab-013">la figlia</span><span class="chinese">女儿</span><button class="play-btn" data-audio="u10-vocab-013">🔊</button></div>
+          <div class="vocab-item"><span class="italian speak" data-audio="u10-vocab-014">il cugino</span><span class="chinese">表兄弟</span><button class="play-btn" data-audio="u10-vocab-014">🔊</button></div>
+          <div class="vocab-item"><span class="italian speak" data-audio="u10-vocab-015">la cugina</span><span class="chinese">表姐妹</span><button class="play-btn" data-audio="u10-vocab-015">🔊</button></div>
+          <div class="vocab-item"><span class="italian speak" data-audio="u10-vocab-016">lo zio</span><span class="chinese">叔叔/舅舅</span><button class="play-btn" data-audio="u10-vocab-016">🔊</button></div>
+          <div class="vocab-item"><span class="italian speak" data-audio="u10-vocab-017">la zia</span><span class="chinese">阿姨/姑妈</span><button class="play-btn" data-audio="u10-vocab-017">🔊</button></div>
+          <div class="vocab-item"><span class="italian speak" data-audio="u10-vocab-018">il nipote</span><span class="chinese">孙子/侄子</span><button class="play-btn" data-audio="u10-vocab-018">🔊</button></div>
+          <div class="vocab-item"><span class="italian speak" data-audio="u10-vocab-019">la nipote</span><span class="chinese">孙女/侄女</span><button class="play-btn" data-audio="u10-vocab-019">🔊</button></div>
+          <div class="vocab-item"><span class="italian speak" data-audio="u10-vocab-020">i parenti</span><span class="chinese">亲戚</span><button class="play-btn" data-audio="u10-vocab-020">🔊</button></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ===== DIALOGHI ===== -->
+    <div class="section">
+      <div class="section-header" onclick="toggleSection(this)">
+        <h2>💬 Dialoghi — 情景对话</h2>
+        <span class="toggle-icon">▼</span>
+      </div>
+      <div class="section-body">
+        <h4 style="margin-bottom:0.5rem;">Dialogo 1: La mia famiglia</h4>
+        <div class="dialogue" id="dialogo1">
+          <div class="line">
+            <span class="speaker">Marco:</span>
+            <div class="text"><span class="ita speak" data-audio="u10-dialog-001">Chi è questo nella foto?</span><div class="translation">照片里的这个人是谁？</div></div>
+          </div>
+          <div class="line">
+            <span class="speaker">Laura:</span>
+            <div class="text"><span class="ita speak" data-audio="u10-dialog-002">Questi sono i miei genitori. Lui è mio padre e lei è mia madre.</span><div class="translation">这是我的父母。他是我父亲，她是我母亲。</div></div>
+          </div>
+          <div class="line">
+            <span class="speaker">Marco:</span>
+            <div class="text"><span class="ita speak" data-audio="u10-dialog-003">Hai fratelli o sorelle?</span><div class="translation">你有兄弟姐妹吗？</div></div>
+          </div>
+          <div class="line">
+            <span class="speaker">Laura:</span>
+            <div class="text"><span class="ita speak" data-audio="u10-dialog-004">Sì, ho un fratello maggiore e una sorella minore.</span><div class="translation">是的，我有一个哥哥和一个妹妹。</div></div>
+          </div>
+          <div class="line">
+            <span class="speaker">Marco:</span>
+            <div class="text"><span class="ita speak" data-audio="u10-dialog-005">Che bella famiglia!</span><div class="translation">多幸福的家庭啊！</div></div>
+          </div>
+          <button class="check-btn" onclick="NEAudio.playAll(this.closest('.dialogue'))">🔊 播放全部对话</button>
+        </div>
+
+        <h4 style="margin:1.5rem 0 0.5rem;">Dialogo 2: Il matrimonio</h4>
+        <div class="dialogue" id="dialogo2">
+          <div class="line">
+            <span class="speaker">Anna:</span>
+            <div class="text"><span class="ita speak" data-audio="u10-dialog-006">Mia cugina si è sposata sabato scorso.</span><div class="translation">我表妹上周六结婚了。</div></div>
+          </div>
+          <div class="line">
+            <span class="speaker">Paolo:</span>
+            <div class="text"><span class="ita speak" data-audio="u10-dialog-007">Davvero? Congratulazioni! Com'è stato il matrimonio?</span><div class="translation">真的吗？恭喜！婚礼怎么样？</div></div>
+          </div>
+          <div class="line">
+            <span class="speaker">Anna:</span>
+            <div class="text"><span class="ita speak" data-audio="u10-dialog-008">Bellissimo! C'erano molti invitati e la sposa era molto bella.</span><div class="translation">非常美！来了很多宾客，新娘非常漂亮。</div></div>
+          </div>
+          <div class="line">
+            <span class="speaker">Paolo:</span>
+            <div class="text"><span class="ita speak" data-audio="u10-dialog-009">Che regalo le hai fatto?</span><div class="translation">你送了她们什么礼物？</div></div>
+          </div>
+          <div class="line">
+            <span class="speaker">Anna:</span>
+            <div class="text"><span class="ita speak" data-audio="u10-dialog-010">Ho regalato un set di bicchieri di cristallo.</span><div class="translation">我送了一套水晶酒杯。</div></div>
+          </div>
+          <button class="check-btn" onclick="NEAudio.playAll(this.closest('.dialogue'))">🔊 播放全部对话</button>
+        </div>
+
+        <h4 style="margin:1.5rem 0 0.5rem;">Dialogo 3: La foto di famiglia</h4>
+        <div class="dialogue" id="dialogo3">
+          <div class="line">
+            <span class="speaker">Giulia:</span>
+            <div class="text"><span class="ita speak" data-audio="u10-dialog-011">Questa è una foto della mia famiglia quando ero piccola.</span><div class="translation">这是我小时候的一张全家福。</div></div>
+          </div>
+          <div class="line">
+            <span class="speaker">Marco:</span>
+            <div class="text"><span class="ita speak" data-audio="u10-dialog-012">Siete in tanti! Chi sono queste persone?</span><div class="translation">你们人真多！这些人是谁？</div></div>
+          </div>
+          <div class="line">
+            <span class="speaker">Giulia:</span>
+            <div class="text"><span class="ita speak" data-audio="u10-dialog-013">Lui è mio nonno, la più anziana è mia nonna. E questi sono i miei cugini.</span><div class="translation">他是我爷爷，最年长的是我奶奶。这些是我的表兄弟姐妹。</div></div>
+          </div>
+          <div class="line">
+            <span class="speaker">Marco:</span>
+            <div class="text"><span class="ita speak" data-audio="u10-dialog-014">Che bello! La famiglia è molto importante.</span><div class="translation">真好！家庭非常重要。</div></div>
+          </div>
+          <button class="check-btn" onclick="NEAudio.playAll(this.closest('.dialogue'))">🔊 播放全部对话</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- ===== GRAMMATICA ===== -->
+    <div class="section">
+      <div class="section-header" onclick="toggleSection(this)">
+        <h2>📐 Grammatica — 语法详解</h2>
+        <span class="toggle-icon">▼</span>
+      </div>
+      <div class="section-body">
+        <div class="grammar-box">
+          <h4>1. 所有格形容词 (Aggettivi possessivi)</h4>
+          <p>所有格形容词表示"我的、你的、他的..."，位于名词之前，且一般需与冠词连用。</p>
+          <table>
+            <tr><th>人称</th><th>阳单</th><th>阴单</th><th>阳复</th><th>阴复</th><th>中文</th></tr>
+            <tr><td>io</td><td>il mio</td><td>la mia</td><td>i miei</td><td>le mie</td><td>我的</td></tr>
+            <tr><td>tu</td><td>il tuo</td><td>la tua</td><td>i tuoi</td><td>le tue</td><td>你的</td></tr>
+            <tr><td>lui/lei/Lei</td><td>il suo</td><td>la sua</td><td>i suoi</td><td>le sue</td><td>他/她/您的</td></tr>
+            <tr><td>noi</td><td>il nostro</td><td>la nostra</td><td>i nostri</td><td>le nostre</td><td>我们的</td></tr>
+            <tr><td>voi</td><td>il vostro</td><td>la vostra</td><td>i vostri</td><td>le vostre</td><td>你们的</td></tr>
+            <tr><td>loro</td><td>il loro</td><td>la loro</td><td>i loro</td><td>le loro</td><td>他们的</td></tr>
+          </table>
+          <p><strong>例外：</strong>当是单数家庭成员时（非loro），不用冠词：</p>
+          <p class="example">📌 mio padre (我父亲), tua sorella (你姐姐), suo fratello (他哥哥)<br>
+          BUT: la mia mamma (我的妈妈 — "mamma" 是昵称，需冠词), i miei genitori (我的父母 — 复数，需冠词)</p>
+        </div>
+
+        <div class="grammar-box">
+          <h4>2. 所有格形容词用法总结</h4>
+          <table>
+            <tr><th>情况</th><th>例子</th></tr>
+            <tr><td>单数家庭成员 (排除 loro)</td><td>mio padre, mia madre, tuo fratello, sua sorella</td></tr>
+            <tr><td>复数家庭成员</td><td>i miei genitori, le tue sorelle</td></tr>
+            <tr><td>loro 始终要用冠词</td><td>il loro figlio, la loro casa</td></tr>
+            <tr><td>昵称 (mamma, papà)</td><td>la mia mamma, il mio papà</td></tr>
+            <tr><td>其他所有格 (书, 车等)</td><td>il mio libro, la tua macchina</td></tr>
+          </table>
+          <p class="example">📌 Questa è la mia casa. (这是我的房子。)<br>
+          I tuoi occhi sono belli. (你的眼睛很漂亮。)</p>
+        </div>
+
+        <div class="grammar-box">
+          <h4>3. 关系形容词最高级 (Superlativo relativo)</h4>
+          <table>
+            <tr><th>结构</th><th>例子</th><th>中文</th></tr>
+            <tr><td>il/la/più + 形容词</td><td>La più bella</td><td>最漂亮的</td></tr>
+            <tr><td>il/la/meno + 形容词</td><td>Il meno caro</td><td>最不贵的</td></tr>
+          </table>
+          <p class="example">📌 Marco è il <strong>più alto</strong> della classe. (马克是班里最高的。)<br>
+          Questa è la <strong>più buona</strong> pizza di Napoli! (这是那不勒斯最好吃的比萨！)<br>
+          Mia nonna è la <strong>più anziana</strong> della famiglia. (我奶奶是家里最年长的。)<br>
+          Qual è il <strong>miglior</strong> ristorante? (最好的餐厅是哪家？)</p>
+        </div>
+
+        <div class="grammar-box">
+          <h4>4. 反身动词的 Passato Prossimo</h4>
+          <table>
+            <tr><th>人称</th><th>svegliarsi (醒来)</th><th>中文</th></tr>
+            <tr><td>io</td><td>mi sono svegliato/a</td><td>我醒了</td></tr>
+            <tr><td>tu</td><td>ti sei svegliato/a</td><td>你醒了</td></tr>
+            <tr><td>lui/lei/Lei</td><td>si è svegliato/a</td><td>他/她/您醒了</td></tr>
+            <tr><td>noi</td><td>ci siamo svegliati/e</td><td>我们醒了</td></tr>
+            <tr><td>voi</td><td>vi siete svegliati/e</td><td>你们醒了</td></tr>
+            <tr><td>loro</td><td>si sono svegliati/e</td><td>他们醒了</td></tr>
+          </table>
+          <p class="example">📌 Ieri mi sono alzato tardi. (我昨天晚起了。)<br>
+          A che ora ti sei svegliata? (你几点醒来的？)<br>
+          I ragazzi si sono vestiti in fretta. (男孩们匆忙穿好衣服。)</p>
+        </div>
+
+        <div class="grammar-box">
+          <h4>5. 描述人物外貌和性格</h4>
+          <table>
+            <tr><th>意大利语</th><th>中文</th></tr>
+            <tr><td>alto/a</td><td>高的</td></tr>
+            <tr><td>basso/a</td><td>矮的</td></tr>
+            <tr><td>magro/a</td><td>瘦的</td></tr>
+            <tr><td>grasso/a</td><td>胖的</td></tr>
+            <tr><td>giovane</td><td>年轻的</td></tr>
+            <tr><td>anziano/a</td><td>年长的</td></tr>
+            <tr><td>simpatico/a</td><td>友好的/有趣的</td></tr>
+            <tr><td>intelligente</td><td>聪明的</td></tr>
+            <tr><td>gentile</td><td>和蔼的/有礼貌的</td></tr>
+            <tr><td>allegro/a</td><td>快乐的</td></tr>
+          </table>
+          <p class="example">📌 Mio fratello è alto e magro. (我哥哥又高又瘦。)<br>
+          Mia nonna è molto gentile. (我奶奶非常和蔼。)</p>
+        </div>
+
+        <div class="grammar-box">
+          <h4>6. 比较级 (Comparativo)</h4>
+          <table>
+            <tr><th>结构</th><th>例子</th><th>中文</th></tr>
+            <tr><td>più... di...</td><td>Marco è più alto di Luca.</td><td>马克比卢卡高。</td></tr>
+            <tr><td>meno... di...</td><td>Io sono meno alto di te.</td><td>我没有你高。</td></tr>
+            <tr><td>così... come...</td><td>Lei è così intelligente come lui.</td><td>她和他一样聪明。</td></tr>
+          </table>
+          <p class="example">📌 Mio padre è più alto di mia madre. (我父亲比我母亲高。)<br>
+          La mia camera è più grande della tua. (我的房间比你的大。)</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- ===== ESERCIZI ===== -->
+    <div class="section">
+      <div class="section-header" onclick="toggleSection(this)">
+        <h2>✏️ Esercizi — 交互练习</h2>
+        <span class="toggle-icon">▼</span>
+      </div>
+      <div class="section-body">
+        <p style="margin-bottom:1rem;">得分: <strong id="quiz-score">0/0</strong></p>
+
+        <div class="exercise" data-type="multiple" data-correct="mio">
+          <h4>Esercizio 1: 所有格(单数家庭成员)</h4>
+          <div class="question">"Lui è _____ padre." (我的)</div>
+          <div class="options">
+            <label><input type="radio" name="q1" value="mio"> mio</label>
+            <label><input type="radio" name="q1" value="il mio"> il mio</label>
+            <label><input type="radio" name="q1" value="mia"> mia</label>
+          </div>
+          <button class="check-btn">检查答案</button>
+          <div class="feedback"></div>
+        </div>
+
+        <div class="exercise" data-type="multiple" data-correct="tua">
+          <h4>Esercizio 2: 所有格(阴性单数)</h4>
+          <div class="question">"Anna è _____ sorella." (你的)</div>
+          <div class="options">
+            <label><input type="radio" name="q2" value="tuo"> tuo</label>
+            <label><input type="radio" name="q2" value="tua"> tua</label>
+            <label><input type="radio" name="q2" value="la tua"> la tua</label>
+          </div>
+          <button class="check-btn">检查答案</button>
+          <div class="feedback"></div>
+        </div>
+
+        <div class="exercise" data-type="multiple" data-correct="il più alto">
+          <h4>Esercizio 3: 关系最高级</h4>
+          <div class="question">Marco è _____ della classe. (最高的)</div>
+          <div class="options">
+            <label><input type="radio" name="q3" value="il più alto"> il più alto</label>
+            <label><input type="radio" name="q3" value="più alto"> più alto</label>
+            <label><input type="radio" name="q3" value="altissimo"> altissimo</label>
+          </div>
+          <button class="check-btn">检查答案</button>
+          <div class="feedback"></div>
+        </div>
+
+        <div class="exercise" data-type="multiple" data-correct="mi sono alzato">
+          <h4>Esercizio 4: 反身动词 passato prossimo</h4>
+          <div class="question">Ieri _____ tardi.</div>
+          <div class="options">
+            <label><input type="radio" name="q4" value="mi alzo"> mi alzo</label>
+            <label><input type="radio" name="q4" value="mi sono alzato"> mi sono alzato</label>
+            <label><input type="radio" name="q4" value="ho alzato"> ho alzato</label>
+          </div>
+          <button class="check-btn">检查答案</button>
+          <div class="feedback"></div>
+        </div>
+
+        <div class="exercise" data-type="multiple" data-correct="il matrimonio">
+          <h4>Esercizio 5: 家庭词汇</h4>
+          <div class="question">Due persone che si sposano celebrano _____.</div>
+          <div class="options">
+            <label><input type="radio" name="q5" value="la festa"> la festa</label>
+            <label><input type="radio" name="q5" value="il matrimonio"> il matrimonio</label>
+            <label><input type="radio" name="q5" value="la cena"> la cena</label>
+          </div>
+          <button class="check-btn">检查答案</button>
+          <div class="feedback"></div>
+        </div>
+
+        <div class="exercise" data-type="fill">
+          <h4>Esercizio 6: 填空 — 介绍家庭</h4>
+          <div class="question">
+            <input type="text" class="fill-input" data-answer="Questa" placeholder="?"> è la mia famiglia.
+            Lui è <input type="text" class="fill-input" data-answer="mio" placeholder="?"> padre e lei è <input type="text" class="fill-input" data-answer="mia" placeholder="?"> madre.
+            Io <input type="text" class="fill-input" data-answer="ho" placeholder="?"> due sorelle.
+            La <input type="text" class="fill-input" data-answer="più" placeholder="?"> grande si chiama Maria.
+          </div>
+          <button class="check-btn">检查答案</button>
+          <div class="feedback"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ===== FLASHCARDS ===== -->
+    <div class="section">
+      <div class="section-header" onclick="toggleSection(this)">
+        <h2>🃏 Flashcard — 单词卡片</h2>
+        <span class="toggle-icon">▼</span>
+      </div>
+      <div class="section-body">
+        <div id="flashcard-deck"></div>
+        <script>
+          const deck = new FlashCardDeck([
+            { front: 'la madre', back: '母亲', example: 'Mia madre è molto gentile.' },
+            { front: 'il padre', back: '父亲', example: 'Mio padre lavora in banca.' },
+            { front: 'il fratello', back: '兄弟', example: 'Ho un fratello maggiore.' },
+            { front: 'la sorella', back: '姐妹', example: 'Mia sorella studia medicina.' },
+            { front: 'il nonno', back: '爷爷 / 外公', example: 'Mio nonno ha 80 anni.' },
+            { front: 'la nonna', back: '奶奶 / 外婆', example: 'La nonna cucina bene.' },
+            { front: 'il regalo', back: '礼物', example: 'Ho un regalo per te.' },
+            { front: 'mio', back: '我的', example: 'Mio padre è alto.' },
+            { front: 'il più', back: '最（最高级）', example: 'Il più bello.' },
+            { front: 'il matrimonio', back: '婚礼', example: 'Il matrimonio è stato bello.' },
+          ]);
+          document.addEventListener('DOMContentLoaded', () => deck.render('flashcard-deck'));
+        </script>
+      </div>
+    </div>
+
+    <!-- ===== RIEPILOGO ===== -->
+    <div class="section">
+      <div class="section-header" onclick="toggleSection(this)">
+        <h2>📝 Riepilogo — 本单元总结</h2>
+        <span class="toggle-icon">▼</span>
+      </div>
+      <div class="section-body">
+        <p>✅ 在本单元中，你学到了：</p>
+        <ul style="margin:1rem 0;padding-left:1.5rem;line-height:2;">
+          <li>家庭成员词汇：<strong>madre, padre, fratello, sorella, nonno/a</strong></li>
+          <li>所有格形容词：<strong>mio, tuo, suo, nostro, vostro, loro</strong></li>
+          <li>单数家庭成员不用冠词的规则</li>
+          <li>关系形容词最高级：<strong>il/la più...</strong></li>
+          <li>反身动词的 passato prossimo</li>
+          <li>人物外貌和性格描述</li>
+          <li>比较级：<strong>più/meno... di</strong></li>
+        </ul>
+        <p style="text-align:center;margin-top:1.5rem;font-size:1.2rem;">
+          🎉 恭喜你完成了 Nuovo Espresso 1 全部 10 个单元！
+        </p>
+        <p style="text-align:center;margin-top:1rem;">
+          <a href="../index.html" class="check-btn" style="text-decoration:none;display:inline-block;">← 返回首页</a>
+        </p>
+      </div>
+    </div>
+  </div>
+
+  
+
+    <div class="nav-buttons">
+      <a class="prev" href="unita-9.html">← 上一单元</a>
+      <a class="home" href="index.html">📚 返回第一册</a>
+      <span></span>
+    </div>
+</div>
+
+<div class="audio-status" id="audio-status">🔇 音频待上传</div>
+<footer style="background:#2d3436;color:#b2bec3;padding:2rem;text-align:center;margin-top:2rem;">
+  <p style="color:#fff;font-weight:700;">🇮🇹 Nuovo Espresso Plus 1 · Unità 10 — La famiglia</p>
+  <p style="font-size:.85rem;">面向中国学习者的意中对照学习站 · 音频为外置录音接口</p>
+</footer>
+<script src="../assets/js/audio.js"></script>
+<script src="../assets/js/main.js"></script>
+</body>
+</html>
