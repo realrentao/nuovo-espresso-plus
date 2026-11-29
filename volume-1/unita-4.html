@@ -1,443 +1,542 @@
 <!DOCTYPE html>
 <html lang="zh-CN">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Unità 4 Tempo libero — Nuovo Espresso Plus 1</title>
-<link rel="stylesheet" href="../assets/css/style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Unità 4 · Tempo libero · NUOVO Espresso Plus 1</title>
+  <link rel="stylesheet" href="../assets/css/ne-styles.css">
+  <!-- audio via JSON -->
+  <script src="../assets/js/ne-audio-player.js"></script>
+    <style>
+    body { background: var(--ne-bg); }
+    .unit-hero { background: radial-gradient(ellipse 70% 50% at 50% 0%, rgba(212,230,241,0.5) 0%, transparent 60%), radial-gradient(ellipse 50% 40% at 30% 100%, rgba(254,249,231,0.7) 0%, transparent 50%), linear-gradient(180deg, #FEF9E7 0%, #FFF 50%, #FDFCFB 100%); padding: 110px 24px 40px; text-align: center; position: relative; overflow: hidden; }
+    .unit-hero::before { content: ""; position: absolute; top: 0; left: 0; right: 0; height: 5px; background: linear-gradient(90deg, var(--ne-gold), var(--ne-orange), var(--ne-red)); }
+    .unit-hero h1 { font-family: var(--font-serif); font-size: clamp(32px, 5vw, 48px); font-weight: 800; margin: 8px 0; color: var(--ne-blue); background: linear-gradient(135deg, var(--ne-blue), var(--ne-blue-bright)); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; }
+    .page-section { max-width: 960px; margin: 0 auto; padding: 5px 24px; }
+    .page-section h2 { font-family: var(--font-serif); font-size: 24px; font-weight: 800; color: var(--ne-blue); margin: 5px 0 14px; display: flex; align-items: center; gap: 10px; border-bottom: 3px solid var(--border-light); padding-bottom: 8px; position: relative; }
+    .page-section h2::after { content: ""; position: absolute; bottom: -3px; left: 0; width: 120px; height: 3px; background: linear-gradient(90deg, var(--ne-gold), var(--ne-orange), var(--ne-red)); border-radius: 0 0 3px 3px; }
+    .page-section h3 { font-size: 17px; font-weight: 700; color: var(--ne-orange); margin: 18px 0 8px; }
+    .dialog-table { width: 100%; border-collapse: collapse; margin: 12px 0 5px; font-size: 14px; border-radius: 10px; overflow: hidden; box-shadow: 0 2px 8px rgba(0,0,0,0.04); }
+    .dialog-table td { padding: 8px 12px; border-bottom: 1px solid var(--border-light); vertical-align: top; }
+    .dialog-table tr:last-child td { border-bottom: none; }
+    .dialog-table tr:nth-child(even) td { background: rgba(254,249,231,0.4); }
+    .dialog-table tr:hover td { background: rgba(254,249,231,0.8); }
+    .dialog-table .it { font-weight: 600; cursor: pointer; border-bottom: 1px dashed #ddd; color: var(--ne-dark); transition: all 0.2s; }
+    .dialog-table .it:hover { background: #fff3cd; color: var(--ne-red); }
+    .dialog-table .zh { color: var(--ne-muted); font-size: 13px; font-style: italic; }
+    .vocab-table { width: 100%; border-collapse: collapse; margin: 12px 0 5px; font-size: 14px; border-radius: 10px; overflow: hidden; box-shadow: 0 2px 8px rgba(0,0,0,0.04); }
+    .vocab-table th { background: linear-gradient(135deg, var(--ne-light-blue), #D6EAF8); color: var(--ne-blue); padding: 9px 14px; font-weight: 700; font-size: 12px; text-align: left; text-transform: uppercase; letter-spacing: 0.5px; }
+    .vocab-table td { padding: 8px 14px; border-bottom: 1px solid var(--border-light); }
+    .vocab-table tr:last-child td { border-bottom: none; }
+    .vocab-table tr:nth-child(even) td { background: rgba(212,230,241,0.15); }
+    .vocab-table .it { cursor: pointer; border-bottom: 1px dashed #ddd; font-weight: 600; transition: all 0.2s; }
+    .vocab-table .it:hover { background: #fff3cd; color: var(--ne-red); }
+    .grammar-box { background: linear-gradient(135deg, #FFF 0%, #FAF8F5 100%); border: 1px solid var(--border-light); border-radius: 14px; padding: 18px; margin: 16px 0 5px; box-shadow: 0 3px 15px rgba(0,0,0,0.05); position: relative; overflow: hidden; }
+    .grammar-box::before { content: ""; position: absolute; top: 0; left: 0; width: 4px; height: 100%; background: linear-gradient(180deg, var(--ne-gold), var(--ne-orange), var(--ne-red)); border-radius: 14px 0 0 14px; }
+    .grammar-box table { width: 100%; border-collapse: collapse; font-size: 14px; margin: 8px 0; }
+    .grammar-box th { background: linear-gradient(135deg, rgba(254,249,231,0.8), rgba(253,235,208,0.4)); padding: 8px 12px; font-weight: 700; font-size: 12px; text-align: left; border-bottom: 2px solid var(--ne-gold-dark); color: var(--ne-blue); }
+    .grammar-box td { padding: 8px 12px; border-bottom: 1px solid var(--border-light); }
+    .grammar-box tr:last-child td { border-bottom: none; }
+    .grammar-box tr:nth-child(even) td { background: rgba(254,249,231,0.3); }
+    .grammar-box .verb { color: var(--ne-red); font-weight: 700; }
+    .cultura-box { background: linear-gradient(135deg, var(--ne-cream) 0%, #FFF 100%); border: 1px solid var(--ne-gold-dark); border-radius: 14px; padding: 18px 20px; margin: 16px 0 5px; box-shadow: 0 3px 15px rgba(212,172,13,0.08); position: relative; overflow: hidden; }
+    .cultura-box::before { content: ""; position: absolute; top: 0; left: 0; width: 100%; height: 4px; background: linear-gradient(90deg, var(--ne-gold), var(--ne-orange)); border-radius: 14px 14px 0 0; }
+    .cultura-box .it { font-style: italic; cursor: pointer; line-height: 1.8; }
+    .cultura-box .it:hover { background: rgba(241,196,15,0.1); }
+    .cultura-box .zh { color: var(--ne-muted); font-size: 14px; line-height: 1.8; }
+    .nav-buttons { display: flex; justify-content: center; gap: 10px; flex-wrap: wrap; padding: 24px 24px 8px; }
+    .nav-buttons a { display: inline-flex; align-items: center; gap: 6px; padding: 10px 22px; background: linear-gradient(135deg, var(--ne-red), var(--ne-red-dark)); color: #fff; border-radius: 100px; text-decoration: none; font-weight: 600; font-size: 14px; transition: all 0.25s; box-shadow: 0 3px 12px rgba(192,57,43,0.25); }
+    .nav-buttons a:hover { transform: translateY(-2px); box-shadow: 0 6px 20px rgba(192,57,43,0.35); }
+    .nav-buttons .home-btn { background: linear-gradient(135deg, var(--ne-blue), var(--ne-blue-dark)); box-shadow: 0 3px 12px rgba(26,82,118,0.25); }
+    .nav-buttons .home-btn:hover { box-shadow: 0 6px 20px rgba(26,82,118,0.35); }
+    .alphabet-table { width: 100%; border-collapse: collapse; margin: 12px 0 5px; font-size: 14px; border-radius: 10px; overflow: hidden; box-shadow: 0 2px 8px rgba(0,0,0,0.04); }
+    .alphabet-table th { background: linear-gradient(135deg, var(--ne-cream), #FDEBD0); padding: 8px 12px; font-weight: 700; font-size: 12px; text-align: left; border-bottom: 2px solid var(--ne-gold-dark); }
+    .alphabet-table td { padding: 8px 12px; border-bottom: 1px solid var(--border-light); cursor: pointer; transition: all 0.2s; }
+    .alphabet-table tr:last-child td { border-bottom: none; }
+    .alphabet-table td:hover { background: rgba(241,196,15,0.15); color: var(--ne-red); }
+    .alphabet-table .foreign { color: var(--ne-muted); font-size: 12px; font-style: italic; }
+    @media (max-width: 768px) { .page-section { padding: 5px 16px; } }
+  </style>
 </head>
 <body>
-<div class="italian-flag"><span class="green"></span><span class="white"></span><span class="red"></span></div>
-<div class="scroll-progress" id="scroll-progress"></div>
-<nav class="top-nav">
-  <a href="../index.html" class="logo">🇮🇹 Nuovo Espresso Plus</a>
-  <div class="nav-links">
-    <a href="../index.html">总导航</a>
-    <a href="index.html" class="active">第一册 A1</a>
-    <a href="facciamo-punto.html">复习</a>
-    <a href="grammatica.html">语法</a>
-    <a href="eserciziario.html">练习</a>
+<div class="scroll-progress" id="scrollProgress"></div>
+<nav class="top-nav" id="topNav">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-logo">
+      <div class="ne-icon"></div>
+      NUOVO Espresso Plus 1 <span style="font-weight:400;color:var(--ne-muted);font-size:14px;">Italiano A1</span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html">Torna al corso</a></li>
+    </ul>
   </div>
-  <button class="mobile-menu-toggle" aria-label="菜单">☰</button>
-  <div class="search-box"><input type="text" id="global-search" placeholder="Enter 全站搜索"></div>
 </nav>
 
-<div class="lesson-page">
-  <div class="lesson-header">
-    <div class="breadcrumb"><a href="../index.html">总导航</a> / <a href="index.html">第一册 · A1</a> / <span>Unità 4</span></div>
-    <h1>🇮🇹 Unità 4 — Tempo libero</h1>
-    <p style="color:var(--text-secondary);margin-top:0.5rem;">空闲时间 · Nuovo Espresso Plus 1 · ALMA Edizioni</p>
-    <div class="unit-meta">
-      <span class="meta-chip">📖 原书 p.53 起</span>
-      <span class="meta-chip orange">🎧 录音音频接口已就绪</span>
-      <span class="meta-chip blue">🎬 In viaggio con Sara 4 — I Trulli di Alberobello e la Puglia（第二部分）</span>
-    </div>
-    <div class="audio-note">
-      <h3>🎧 关于发音</h3>
-      <p>本页所有意大利语词汇与句子均可点击发音。发音使用<strong>预录音频文件</strong>，<strong>不使用浏览器语音合成</strong>。</p>
-      <p style="margin-top:.5rem;">音频按规则命名：<code>audio/vol1/u04/{类型}-{编号}.mp3</code>。上传对应录音后点击即自动生效；尚未上传时点击会显示「🔇 音频待上传」提示。</p>
-    </div>
-    <div class="section" style="margin-top:1.2rem;">
-      <div class="section-header" onclick="toggleSection(this)"><h2>🎯 Obiettivi · 本课目标</h2><span class="toggle-icon">▼</span></div>
-      <div class="section-body">
-        <div style="display:grid;grid-template-columns:1fr 1fr;gap:1.5rem;">
-          <div><h4 style="color:var(--italian-green);margin-bottom:.5rem;">💬 交际功能</h4><ul><li>谈论业余时间</li><li>谈论做事频率</li><li>谈论喜好与偏好</li><li>表达同意与不同意</li><li>询问和告知时间</li></ul></div>
-          <div><h4 style="color:#e65100;margin-bottom:.5rem;">📐 语法与词汇</h4><ul><li>-ire 规则动词</li><li>andare / giocare / leggere / uscire</li><li>频率副词</li><li>介词 in / a / con</li><li>mi piace / mi piacciono</li><li>anche / neanche</li><li>piacere 的单数代词</li><li>疑问词 perché</li><li>业余活动</li><li>星期与钟点</li><li>f / l / m / n / s / v 的双写</li></ul></div>
-        </div>
-        <p style="margin-top:1rem;padding:.8rem;background:#fff8e1;border-radius:8px;">
-          ☕ <strong>文化角：</strong>Città italiane · 意大利城市
-        </p>
-      </div>
-    </div>
+<section class="unit-hero">
+  <div class="level-badge"><span class="flag-it"></span> Unità 4 · A1 · p.53</div>
+  <h1>&#x1F3AF; Tempo libero</h1>
+  <p class="subtitle" style="color:var(--ne-muted);font-style:italic;">空闲时间</p>
+  <p class="tagline" style="max-width:600px;margin:12px auto 0;font-size:14px;color:var(--ne-muted);">业余活动 · 频率副词 · 喜好 · -ire 动词 · 时间</p>
+</section>
+
+<!-- Dialoghi -->
+<section class="page-section" id="dialoghi">
+  <h2>&#x1F4AC; Dialoghi · 核心对话</h2>
+
+  <!-- Dialogo 1: Di solito faccio sport -->
+  <h3>1. Di solito faccio sport · p.48, es.2</h3>
+  <p style="font-size:13px;color:var(--ne-muted);margin-bottom:8px;">我通常做运动</p>
+  <table class="dialog-table">
+    <tr><td><span class="it" data-audio="u04-dialog-410">A: Che cosa fai nel tempo libero?</span></td><td class="zh">A: 你在空闲时间做什么？</td></tr>
+    <tr><td><span class="it" data-audio="u04-phrase-565">B: Io? Di solito faccio sport.</span></td><td class="zh">B: 我吗？我通常做运动。</td></tr>
+    <tr><td><span class="it" data-audio="u04-phrase-905">A: Ah... E che sport fai?</span></td><td class="zh">A: 啊...你做什么运动？</td></tr>
+    <tr><td><span class="it" data-audio="u04-dialog-477">B: Di solito gioco a calcio, ma gioco anche a tennis, vado in bicicletta... E tu?</span></td><td class="zh">B: 我通常踢足球，但我也打网球、骑自行车...你呢？</td></tr>
+    <tr><td><span class="it" data-audio="u04-dialog-223">A: Io invece dormo, leggo o guardo la TV. Sto quasi sempre a casa. Non sono brava come te.</span></td><td class="zh">A: 我呢，睡觉、阅读或者看电视。我几乎总在家。我不像你那么厉害。</td></tr>
+    <tr><td><span class="it" data-audio="u04-dialog-807">B: Anch'io sto quasi sempre a casa...</span></td><td class="zh">B: 我也几乎总在家...</td></tr>
+    <tr><td><span class="it" data-audio="u04-dialog-227">A: Ma come? Non giochi a calcio, a tennis...?</span></td><td class="zh">A: 怎么会？你不踢足球、不打网球...？</td></tr>
+    <tr><td><span class="it" data-audio="u04-dialog-077">B: Sì, certo. Ma a casa, con il computer!</span></td><td class="zh">B: 是的，当然。但在家，用电脑！</td></tr>
+  </table>
+
+  <!-- Dialogo 2: Che cosa fai il fine settimana? -->
+  <h3>2. Che cosa fai il fine settimana? · p.50, es.5</h3>
+  <p style="font-size:13px;color:var(--ne-muted);margin-bottom:8px;">你周末做什么？</p>
+  <table class="dialog-table">
+    <tr><td><span class="it" data-audio="u04-dialog-115">A: Martina, tu che cosa fai il fine settimana?</span></td><td class="zh">A: 玛蒂娜，你周末做什么？</td></tr>
+    <tr><td><span class="it" data-audio="u04-dialog-105">B: Mah, il sabato sera esco sempre con il mio ragazzo.</span></td><td class="zh">B: 嗯，周六晚上我总是和男朋友出去。</td></tr>
+    <tr><td><span class="it" data-audio="u04-phrase-699">A: E la domenica?</span></td><td class="zh">A: 那周日呢？</td></tr>
+    <tr><td><span class="it" data-audio="u04-dialog-429">B: La domenica... di solito vado a trovare i miei genitori o leggo.</span></td><td class="zh">B: 周日...我通常去看望父母或者阅读。</td></tr>
+  </table>
+
+  <!-- Dialogo 3: Mi piace / Mi piacciono -->
+  <h3>3. Mi piace / Mi piacciono · p.52, es.6</h3>
+  <p style="font-size:13px;color:var(--ne-muted);margin-bottom:8px;">我喜欢</p>
+  <table class="dialog-table">
+    <tr><td><span class="it" data-audio="u04-phrase-041">A: Ti piace la cucina italiana?</span></td><td class="zh">A: 你喜欢意大利菜吗？</td></tr>
+    <tr><td><span class="it" data-audio="u04-phrase-866">B: Sì, moltissimo!</span></td><td class="zh">B: 是的，非常喜欢！</td></tr>
+    <tr><td><span class="it" data-audio="u04-phrase-349">A: Che cosa ti piace?</span></td><td class="zh">A: 你喜欢什么？</td></tr>
+    <tr><td><span class="it" data-audio="u04-dialog-275">B: Mi piacciono gli spaghetti, la pizza...</span></td><td class="zh">B: 我喜欢意面、披萨...</td></tr>
+    <tr><td><span class="it" data-audio="u04-phrase-445">A: Le piace cucinare?</span></td><td class="zh">A: 您喜欢烹饪吗？</td></tr>
+    <tr><td><span class="it" data-audio="u04-phrase-813">B: Sì, molto.</span></td><td class="zh">B: 是的，很喜欢。</td></tr>
+  </table>
+
+  <!-- Dialogo 4: Che ora è? -->
+  <h3>4. Che ora è? · p.54, es.9</h3>
+  <p style="font-size:13px;color:var(--ne-muted);margin-bottom:8px;">几点了？</p>
+  <table class="dialog-table">
+    <tr><td><span class="it" data-audio="u04-phrase-473">A: Scusi, che ora è?</span></td><td class="zh">A: 请问，几点了？</td></tr>
+    <tr><td><span class="it" data-audio="u04-phrase-500">B: Sono le due.</span></td><td class="zh">B: 两点。</td></tr>
+    <tr><td><span class="it" data-audio="u04-vocab-266">A: Grazie.</span></td><td class="zh">A: 谢谢。</td></tr>
+  </table>
+  <table class="dialog-table">
+    <tr><td><span class="it" data-audio="u04-phrase-093">A: Scusa, che ore sono?</span></td><td class="zh">A: 请问，几点了？</td></tr>
+    <tr><td><span class="it" data-audio="u04-phrase-859">B: È l'una.</span></td><td class="zh">B: 一点。</td></tr>
+  </table>
+</section>
+
+<!-- Vocabolario -->
+<section class="page-section" id="vocabolario">
+  <h2 class="vocab-heading">&#x1F4D6; Vocabolario · 词汇表</h2>
+
+  <h3>业余活动 (Attività del tempo libero)</h3>
+  <table class="vocab-table">
+    <tr><th>意大利语</th><th>词性</th><th>中文</th></tr>
+    <tr><td class="it" data-audio="u04-phrase-577">fare sport</td><td>v.</td><td>做运动</td></tr>
+    <tr><td class="it" data-audio="u04-phrase-257">giocare a calcio</td><td>v.</td><td>踢足球</td></tr>
+    <tr><td class="it" data-audio="u04-phrase-016">giocare a tennis</td><td>v.</td><td>打网球</td></tr>
+    <tr><td class="it" data-audio="u04-phrase-204">giocare a carte</td><td>v.</td><td>打牌</td></tr>
+    <tr><td class="it" data-audio="u04-phrase-445">giocare con il computer</td><td>v.</td><td>玩电脑游戏</td></tr>
+    <tr><td class="it" data-audio="u04-phrase-875">andare in bicicletta</td><td>v.</td><td>骑自行车</td></tr>
+    <tr><td class="it" data-audio="u04-phrase-328">andare al cinema</td><td>v.</td><td>去电影院</td></tr>
+    <tr><td class="it" data-audio="u04-phrase-573">andare in discoteca</td><td>v.</td><td>去迪斯科舞厅</td></tr>
+    <tr><td class="it" data-audio="u04-phrase-988">andare a trovare</td><td>v.</td><td>去拜访</td></tr>
+    <tr><td class="it" data-audio="u04-vocab-804">leggere</td><td>v.</td><td>阅读</td></tr>
+    <tr><td class="it" data-audio="u04-phrase-195">guardare la TV</td><td>v.</td><td>看电视</td></tr>
+    <tr><td class="it" data-audio="u04-vocab-894">cucinare</td><td>v.</td><td>烹饪</td></tr>
+    <tr><td class="it" data-audio="u04-vocab-980">dormire</td><td>v.</td><td>睡觉</td></tr>
+    <tr><td class="it" data-audio="u04-vocab-322">ballare</td><td>v.</td><td>跳舞</td></tr>
+    <tr><td class="it" data-audio="u04-vocab-164">correre</td><td>v.</td><td>跑步</td></tr>
+    <tr><td class="it" data-audio="u04-phrase-964">fare ginnastica</td><td>v.</td><td>做体操</td></tr>
+    <tr><td class="it" data-audio="u04-phrase-842">fare una passeggiata</td><td>v.</td><td>散步</td></tr>
+    <tr><td class="it" data-audio="u04-phrase-165">fare fotografie</td><td>v.</td><td>拍照</td></tr>
+    <tr><td class="it" data-audio="u04-phrase-467">fare un giro</td><td>v.</td><td>兜风/转一圈</td></tr>
+    <tr><td class="it" data-audio="u04-vocab-152">chattare</td><td>v.</td><td>上网聊天</td></tr>
+    <tr><td class="it" data-audio="u04-vocab-718">suonare (uno strumento)</td><td>v.</td><td>演奏（乐器）</td></tr>
+    <tr><td class="it" data-audio="u04-phrase-704">lavorare in giardino</td><td>v.</td><td>在花园干活</td></tr>
+    <tr><td class="it" data-audio="u04-vocab-248">sciare</td><td>v.</td><td>滑雪</td></tr>
+    <tr><td class="it" data-audio="u04-vocab-278">nuotare</td><td>v.</td><td>游泳</td></tr>
+    <tr><td class="it" data-audio="u04-vocab-625">dipingere</td><td>v.</td><td>绘画</td></tr>
+    <tr><td class="it" data-audio="u04-phrase-433">ascoltare musica</td><td>v.</td><td>听音乐</td></tr>
+  </table>
+
+  <h3>频率副词 (Avverbi di frequenza)</h3>
+  <table class="vocab-table">
+    <tr><th>意大利语</th><th>中文</th><th>频率</th></tr>
+    <tr><td class="it" data-audio="u04-vocab-851">sempre</td><td>总是</td><td>100%</td></tr>
+    <tr><td class="it" data-audio="u04-phrase-337">di solito</td><td>通常</td><td>~80%</td></tr>
+    <tr><td class="it" data-audio="u04-vocab-812">normalmente</td><td>通常/一般</td><td>~80%</td></tr>
+    <tr><td class="it" data-audio="u04-vocab-112">spesso</td><td>经常</td><td>~60%</td></tr>
+    <tr><td class="it" data-audio="u04-phrase-578">qualche volta</td><td>有时</td><td>~30%</td></tr>
+    <tr><td class="it" data-audio="u04-phrase-237">a volte</td><td>有时</td><td>~30%</td></tr>
+    <tr><td class="it" data-audio="u04-vocab-936">raramente</td><td>很少</td><td>~10%</td></tr>
+    <tr><td class="it" data-audio="u04-phrase-441">non... mai</td><td>从不</td><td>0%</td></tr>
+  </table>
+  <div style="background:#fff3cd;border:1px solid #ffc107;border-radius:8px;padding:12px 16px;margin:12px 0;font-size:13px;">
+    <strong>&#x26A0;&#xFE0F; 注意</strong>: <strong>mai</strong> 必须与 <strong>non</strong> 配合使用：<span class="it" data-audio="u04-phrase-900">Non vado mai a sciare.</span>（我从不去滑雪。）
   </div>
-<div class="lesson-page">
-    <div class="lesson-header">
-      <div class="breadcrumb">
-        <a href="../index.html">总导航</a> / <a href="index.html">Nuovo Espresso Plus 1</a> / <span>Unità 4</span>
-      </div>
-      <h1>🇮🇹 Unità 4 — Tempo libero</h1>
-      <p style="color:var(--text-secondary);margin-top:0.5rem;">
-        学习目标：兴趣爱好 · 频率副词 · 星期表达 · 时间表达 · 休闲活动
-      </p>
-      <div class="progress-bar"><div class="fill" style="width:0%"></div></div>
-    </div>
 
-    <!-- ===== VOCABOLARIO ===== -->
-    <div class="section">
-      <div class="section-header" onclick="toggleSection(this)">
-        <h2>📚 Vocabolario — 核心词汇</h2>
-        <span class="toggle-icon">▼</span>
-      </div>
-      <div class="section-body">
-        <div class="vocab-grid">
-          <div class="vocab-item"><span class="italian speak" data-audio="u04-vocab-001">il tempo libero</span><span class="chinese">空闲时间</span><button class="play-btn" data-audio="u04-vocab-001">🔊</button></div>
-          <div class="vocab-item"><span class="italian speak" data-audio="u04-vocab-002">il cinema</span><span class="chinese">电影院</span><button class="play-btn" data-audio="u04-vocab-002">🔊</button></div>
-          <div class="vocab-item"><span class="italian speak" data-audio="u04-vocab-003">il teatro</span><span class="chinese">剧院</span><button class="play-btn" data-audio="u04-vocab-003">🔊</button></div>
-          <div class="vocab-item"><span class="italian speak" data-audio="u04-vocab-004">lo sport</span><span class="chinese">运动</span><button class="play-btn" data-audio="u04-vocab-004">🔊</button></div>
-          <div class="vocab-item"><span class="italian speak" data-audio="u04-vocab-005">la musica</span><span class="chinese">音乐</span><button class="play-btn" data-audio="u04-vocab-005">🔊</button></div>
-          <div class="vocab-item"><span class="italian speak" data-audio="u04-vocab-006">la lettura</span><span class="chinese">阅读</span><button class="play-btn" data-audio="u04-vocab-006">🔊</button></div>
-          <div class="vocab-item"><span class="italian speak" data-audio="u04-vocab-007">andare</span><span class="chinese">去</span><button class="play-btn" data-audio="u04-vocab-007">🔊</button></div>
-          <div class="vocab-item"><span class="italian speak" data-audio="u04-vocab-008">giocare</span><span class="chinese">玩/比赛</span><button class="play-btn" data-audio="u04-vocab-008">🔊</button></div>
-          <div class="vocab-item"><span class="italian speak" data-audio="u04-vocab-009">uscire</span><span class="chinese">出去</span><button class="play-btn" data-audio="u04-vocab-009">🔊</button></div>
-          <div class="vocab-item"><span class="italian speak" data-audio="u04-vocab-010">dormire</span><span class="chinese">睡觉</span><button class="play-btn" data-audio="u04-vocab-010">🔊</button></div>
-          <div class="vocab-item"><span class="italian speak" data-audio="u04-vocab-011">partire</span><span class="chinese">出发</span><button class="play-btn" data-audio="u04-vocab-011">🔊</button></div>
-          <div class="vocab-item"><span class="italian speak" data-audio="u04-vocab-012">sempre</span><span class="chinese">总是</span><button class="play-btn" data-audio="u04-vocab-012">🔊</button></div>
-          <div class="vocab-item"><span class="italian speak" data-audio="u04-vocab-013">spesso</span><span class="chinese">经常</span><button class="play-btn" data-audio="u04-vocab-013">🔊</button></div>
-          <div class="vocab-item"><span class="italian speak" data-audio="u04-vocab-014">qualche volta</span><span class="chinese">有时</span><button class="play-btn" data-audio="u04-vocab-014">🔊</button></div>
-          <div class="vocab-item"><span class="italian speak" data-audio="u04-vocab-015">raramente</span><span class="chinese">很少</span><button class="play-btn" data-audio="u04-vocab-015">🔊</button></div>
-          <div class="vocab-item"><span class="italian speak" data-audio="u04-vocab-016">mai</span><span class="chinese">从不</span><button class="play-btn" data-audio="u04-vocab-016">🔊</button></div>
-          <div class="vocab-item"><span class="italian speak" data-audio="u04-vocab-017">il calcio</span><span class="chinese">足球</span><button class="play-btn" data-audio="u04-vocab-017">🔊</button></div>
-          <div class="vocab-item"><span class="italian speak" data-audio="u04-vocab-018">la palestra</span><span class="chinese">健身房</span><button class="play-btn" data-audio="u04-vocab-018">🔊</button></div>
-          <div class="vocab-item"><span class="italian speak" data-audio="u04-vocab-019">la partita</span><span class="chinese">比赛</span><button class="play-btn" data-audio="u04-vocab-019">🔊</button></div>
-          <div class="vocab-item"><span class="italian speak" data-audio="u04-vocab-020">l'orario</span><span class="chinese">时间表</span><button class="play-btn" data-audio="u04-vocab-020">🔊</button></div>
-        </div>
-      </div>
-    </div>
+  <h3>星期 (Giorni della settimana)</h3>
+  <table class="vocab-table">
+    <tr><th>意大利语</th><th>中文</th><th>说明</th></tr>
+    <tr><td class="it" data-audio="u04-vocab-257">lunedì</td><td>星期一</td><td>阳性</td></tr>
+    <tr><td class="it" data-audio="u04-vocab-913">martedì</td><td>星期二</td><td>阳性</td></tr>
+    <tr><td class="it" data-audio="u04-vocab-117">mercoledì</td><td>星期三</td><td>阳性</td></tr>
+    <tr><td class="it" data-audio="u04-vocab-251">giovedì</td><td>星期四</td><td>阳性</td></tr>
+    <tr><td class="it" data-audio="u04-vocab-218">venerdì</td><td>星期五</td><td>阳性</td></tr>
+    <tr><td class="it" data-audio="u04-vocab-683">sabato</td><td>星期六</td><td>阳性</td></tr>
+    <tr><td class="it" data-audio="u04-vocab-254">domenica</td><td>星期日</td><td><strong>阴性</strong>（唯一阴性的星期名称）</td></tr>
+  </table>
+  <div style="background:#fff3cd;border:1px solid #ffc107;border-radius:8px;padding:12px 16px;margin:12px 0;font-size:13px;">
+    <strong>&#x26A0;&#xFE0F; 用法</strong>:<br>
+    &bull; 表达"在星期几"：<strong>il</strong> lunedì（每周一）, <strong>la</strong> domenica（每周日）<br>
+    &bull; 表达"每个周一"：<strong>tutti i</strong> lunedì, <strong>ogni</strong> lunedì<br>
+    &bull; 表达具体某个周一：lunedì <strong>scorso</strong>（上周一）, lunedì <strong>prossimo</strong>（下周一）<br>
+    &bull; 注意：domenica 是阴性，所以：<strong>la</strong> domenica（每周日）
+  </div>
 
-    <!-- ===== I GIORNI DELLA SETTIMANA ===== -->
-    <div class="section">
-      <div class="section-header" onclick="toggleSection(this)">
-        <h2>📅 I giorni della settimana — 一周七天</h2>
-        <span class="toggle-icon">▼</span>
-      </div>
-      <div class="section-body">
-        <div class="vocab-grid">
-          <div class="vocab-item"><span class="italian speak" data-audio="u04-phrase-001">lunedì</span><span class="chinese">星期一</span><button class="play-btn" data-audio="u04-phrase-001">🔊</button></div>
-          <div class="vocab-item"><span class="italian speak" data-audio="u04-phrase-002">martedì</span><span class="chinese">星期二</span><button class="play-btn" data-audio="u04-phrase-002">🔊</button></div>
-          <div class="vocab-item"><span class="italian speak" data-audio="u04-phrase-003">mercoledì</span><span class="chinese">星期三</span><button class="play-btn" data-audio="u04-phrase-003">🔊</button></div>
-          <div class="vocab-item"><span class="italian speak" data-audio="u04-phrase-004">giovedì</span><span class="chinese">星期四</span><button class="play-btn" data-audio="u04-phrase-004">🔊</button></div>
-          <div class="vocab-item"><span class="italian speak" data-audio="u04-phrase-005">venerdì</span><span class="chinese">星期五</span><button class="play-btn" data-audio="u04-phrase-005">🔊</button></div>
-          <div class="vocab-item"><span class="italian speak" data-audio="u04-phrase-006">sabato</span><span class="chinese">星期六</span><button class="play-btn" data-audio="u04-phrase-006">🔊</button></div>
-          <div class="vocab-item"><span class="italian speak" data-audio="u04-phrase-007">domenica</span><span class="chinese">星期天</span><button class="play-btn" data-audio="u04-phrase-007">🔊</button></div>
-        </div>
-        <p style="margin-top:1rem;color:var(--text-secondary);font-size:0.9rem;">
-          📌 注意：意大利语中星期名称除了 sabato 和 domenica 外都是重音在最后一个音节。<br>
-          "在星期几"用 <strong>il</strong>：Il lunedì vado in palestra. (我每周一去健身房。)
-        </p>
-      </div>
-    </div>
+  <h3>时间表达 (Che ora è? / Che ore sono?)</h3>
+  <table class="vocab-table">
+    <tr><th>意大利语</th><th>中文</th></tr>
+    <tr><td class="it" data-audio="u04-phrase-641">Che ora è?</td><td>几点了？（单数形式）</td></tr>
+    <tr><td class="it" data-audio="u04-phrase-224">Che ore sono?</td><td>几点了？（复数形式，更常用）</td></tr>
+    <tr><td class="it" data-audio="u04-phrase-859">È l'una.</td><td>一点整。</td></tr>
+    <tr><td class="it" data-audio="u04-phrase-500">Sono le due.</td><td>两点整。</td></tr>
+    <tr><td class="it" data-audio="u04-phrase-747">Sono le tre.</td><td>三点整。</td></tr>
+    <tr><td class="it" data-audio="u04-phrase-042">Sono le quattro.</td><td>四点整。</td></tr>
+    <tr><td class="it" data-audio="u04-phrase-836">Sono le due e cinque.</td><td>两点过五分。</td></tr>
+    <tr><td class="it" data-audio="u04-dialog-482">Sono le due e un quarto.</td><td>两点一刻。</td></tr>
+    <tr><td class="it" data-audio="u04-phrase-100">Sono le due e mezza.</td><td>两点半。</td></tr>
+    <tr><td class="it" data-audio="u04-dialog-366">Sono le tre meno un quarto.</td><td>差一刻三点。</td></tr>
+    <tr><td class="it" data-audio="u04-phrase-261">Sono le tre meno dieci.</td><td>差十分三点。</td></tr>
+    <tr><td class="it" data-audio="u04-phrase-876">È mezzogiorno.</td><td>中午十二点。</td></tr>
+    <tr><td class="it" data-audio="u04-phrase-345">È mezzanotte.</td><td>午夜零点。</td></tr>
+    <tr><td class="it" data-audio="u04-phrase-029">A che ora?</td><td>在几点？</td></tr>
+    <tr><td class="it" data-audio="u04-vocab-884">All'una.</td><td>在一点。</td></tr>
+    <tr><td class="it" data-audio="u04-phrase-949">Alle due.</td><td>在两点。</td></tr>
+    <tr><td class="it" data-audio="u04-phrase-197">Alle tre.</td><td>在三点。</td></tr>
+    <tr><td class="it" data-audio="u04-phrase-047">Alle quattro.</td><td>在四点。</td></tr>
+  </table>
 
-    <!-- ===== DIALOGHI ===== -->
-    <div class="section">
-      <div class="section-header" onclick="toggleSection(this)">
-        <h2>💬 Dialoghi — 情景对话</h2>
-        <span class="toggle-icon">▼</span>
-      </div>
-      <div class="section-body">
-        <h4 style="margin-bottom:0.5rem;">Dialogo 1: Cosa fai nel tempo libero?</h4>
-        <div class="dialogue" id="dialogo1">
-          <div class="line">
-            <span class="speaker">Luca:</span>
-            <div class="text"><span class="ita speak" data-audio="u04-dialog-001">Cosa fai di solito nel tempo libero?</span><div class="translation">你空闲时间通常做什么？</div></div>
-          </div>
-          <div class="line">
-            <span class="speaker">Anna:</span>
-            <div class="text"><span class="ita speak" data-audio="u04-dialog-002">Spesso vado al cinema. E tu?</span><div class="translation">我经常去看电影。你呢？</div></div>
-          </div>
-          <div class="line">
-            <span class="speaker">Luca:</span>
-            <div class="text"><span class="ita speak" data-audio="u04-dialog-003">Io gioco a calcio il sabato. Mi piace molto!</span><div class="translation">我星期六踢足球。我非常喜欢！</div></div>
-          </div>
-          <div class="line">
-            <span class="speaker">Anna:</span>
-            <div class="text"><span class="ita speak" data-audio="u04-dialog-004">Che bello! Anch'io voglio giocare.</span><div class="translation">太棒了！我也想踢。</div></div>
-          </div>
-          <button class="check-btn" onclick="NEAudio.playAll(this.closest('.dialogue'))">🔊 播放全部对话</button>
-        </div>
+  <h3>表达喜好 (Esprimere gusti)</h3>
+  <table class="vocab-table">
+    <tr><th>意大利语</th><th>中文</th></tr>
+    <tr><td class="it" data-audio="u04-phrase-273">Ti piace...?</td><td>你喜欢...吗？（单数名词）</td></tr>
+    <tr><td class="it" data-audio="u04-phrase-759">Ti piacciono...?</td><td>你喜欢...吗？（复数名词）</td></tr>
+    <tr><td class="it" data-audio="u04-phrase-858">Le piace...?</td><td>您喜欢...吗？（单数名词）</td></tr>
+    <tr><td class="it" data-audio="u04-phrase-345">Le piacciono...?</td><td>您喜欢...吗？（复数名词）</td></tr>
+    <tr><td class="it" data-audio="u04-phrase-707">Mi piace...</td><td>我喜欢...（单数）</td></tr>
+    <tr><td class="it" data-audio="u04-phrase-182">Mi piacciono...</td><td>我喜欢...（复数）</td></tr>
+    <tr><td class="it" data-audio="u04-phrase-879">Sì, moltissimo.</td><td>是的，非常喜欢。</td></tr>
+    <tr><td class="it" data-audio="u04-phrase-813">Sì, molto.</td><td>是的，很喜欢。</td></tr>
+    <tr><td class="it" data-audio="u04-phrase-464">No, non molto.</td><td>不，不太喜欢。</td></tr>
+    <tr><td class="it" data-audio="u04-phrase-836">No, per niente.</td><td>不，一点也不喜欢。</td></tr>
+    <tr><td class="it" data-audio="u04-phrase-848">Anche a me.</td><td>我也是。</td></tr>
+    <tr><td class="it" data-audio="u04-phrase-117">A me invece no.</td><td>我呢，则不。</td></tr>
+    <tr><td class="it" data-audio="u04-phrase-805">A me invece sì.</td><td>我呢，则是的。</td></tr>
+    <tr><td class="it" data-audio="u04-phrase-972">Neanche a me.</td><td>我也不。（常用）</td></tr>
+    <tr><td class="it" data-audio="u04-phrase-032">Nemmeno a me.</td><td>我也不。（常用）</td></tr>
+  </table>
+</section>
 
-        <h4 style="margin:1.5rem 0 0.5rem;">Dialogo 2: Che ore sono?</h4>
-        <div class="dialogue" id="dialogo2">
-          <div class="line">
-            <span class="speaker">Marco:</span>
-            <div class="text"><span class="ita speak" data-audio="u04-dialog-005">Scusa, che ore sono?</span><div class="translation">打扰一下，几点了？</div></div>
-          </div>
-          <div class="line">
-            <span class="speaker">Laura:</span>
-            <div class="text"><span class="ita speak" data-audio="u04-dialog-006">Sono le tre e mezza.</span><div class="translation">三点半。</div></div>
-          </div>
-          <div class="line">
-            <span class="speaker">Marco:</span>
-            <div class="text"><span class="ita speak" data-audio="u04-dialog-007">A che ora comincia il film?</span><div class="translation">电影几点开始？</div></div>
-          </div>
-          <div class="line">
-            <span class="speaker">Laura:</span>
-            <div class="text"><span class="ita speak" data-audio="u04-dialog-008">Comincia alle quattro. Abbiamo tempo!</span><div class="translation">四点开始。我们还有时间！</div></div>
-          </div>
-          <button class="check-btn" onclick="NEAudio.playAll(this.closest('.dialogue'))">🔊 播放全部对话</button>
-        </div>
+<!-- Grammatica -->
+<section class="page-section" id="grammatica">
+  <h2>&#x1F4DA; Grammatica · 语法点</h2>
 
-        <h4 style="margin:1.5rem 0 0.5rem;">Dialogo 3: Ti piace la musica?</h4>
-        <div class="dialogue" id="dialogo3">
-          <div class="line">
-            <span class="speaker">Paolo:</span>
-            <div class="text"><span class="ita speak" data-audio="u04-dialog-009">Ti piace la musica classica?</span><div class="translation">你喜欢古典音乐吗？</div></div>
-          </div>
-          <div class="line">
-            <span class="speaker">Giulia:</span>
-            <div class="text"><span class="ita speak" data-audio="u04-dialog-010">Sì, mi piace molto. Vado spesso al teatro.</span><div class="translation">是的，我非常喜欢。我经常去剧院。</div></div>
-          </div>
-          <div class="line">
-            <span class="speaker">Paolo:</span>
-            <div class="text"><span class="ita speak" data-audio="u04-dialog-011">Anche a me piace. Domani sera c'è un concerto. Vuoi venire?</span><div class="translation">我也喜欢。明晚有一场音乐会。你想来吗？</div></div>
-          </div>
-          <div class="line">
-            <span class="speaker">Giulia:</span>
-            <div class="text"><span class="ita speak" data-audio="u04-dialog-012">Certo! Volentieri!</span><div class="translation">当然！很乐意！</div></div>
-          </div>
-          <button class="check-btn" onclick="NEAudio.playAll(this.closest('.dialogue'))">🔊 播放全部对话</button>
-        </div>
-      </div>
-    </div>
+  <!-- 1. -ire verbs -->
+  <h3>1. 规则 -ire 动词（现在时）· p.53</h3>
 
-    <!-- ===== GRAMMATICA ===== -->
-    <div class="section">
-      <div class="section-header" onclick="toggleSection(this)">
-        <h2>📐 Grammatica — 语法详解</h2>
-        <span class="toggle-icon">▼</span>
-      </div>
-      <div class="section-body">
-        <div class="grammar-box">
-          <h4>1. -IRE 动词变位 (partire, dormire)</h4>
-          <table>
-            <tr><th>人称</th><th>partire</th><th>dormire</th><th>中文</th></tr>
-            <tr><td>io</td><td>parto</td><td>dormo</td><td>我</td></tr>
-            <tr><td>tu</td><td>parti</td><td>dormi</td><td>你</td></tr>
-            <tr><td>lui/lei/Lei</td><td>parte</td><td>dorme</td><td>他/她/您</td></tr>
-            <tr><td>noi</td><td>partiamo</td><td>dormiamo</td><td>我们</td></tr>
-            <tr><td>voi</td><td>partite</td><td>dormite</td><td>你们</td></tr>
-            <tr><td>loro</td><td>partono</td><td>dormono</td><td>他们</td></tr>
-          </table>
-          <p class="example">📌 规则：去掉 -IRE，加 -o, -i, -e, -iamo, -ite, -ono<br>
-          Parto domani. (我明天出发。) / Dormi bene? (你睡得好吗？)</p>
-        </div>
+  <p style="font-weight:600;font-size:14px;margin:8px 0 4px;">类型1：直接变位（dormire型）</p>
+  <div class="grammar-box">
+    <table>
+      <tr><th>人称</th><th>dormire（睡觉）</th><th>partire（出发）</th><th>aprire（打开）</th></tr>
+      <tr><td>(io)</td><td class="verb" data-audio="u04-vocab-813">dormo</td><td class="verb" data-audio="u04-vocab-884">parto</td><td class="verb" data-audio="u04-vocab-009">apro</td></tr>
+      <tr><td>(tu)</td><td class="verb" data-audio="u04-vocab-807">dormi</td><td class="verb" data-audio="u04-vocab-878">parti</td><td class="verb" data-audio="u04-vocab-003">apri</td></tr>
+      <tr><td>(lui/lei/Lei)</td><td class="verb" data-audio="u04-vocab-803">dorme</td><td class="verb" data-audio="u04-vocab-874">parte</td><td class="verb" data-audio="u04-vocab-998">apre</td></tr>
+      <tr><td>(noi)</td><td class="verb" data-audio="u04-vocab-386">dormiamo</td><td class="verb" data-audio="u04-vocab-664">partiamo</td><td class="verb" data-audio="u04-vocab-446">apriamo</td></tr>
+      <tr><td>(voi)</td><td class="verb" data-audio="u04-vocab-043">dormite</td><td class="verb" data-audio="u04-vocab-342">partite</td><td class="verb" data-audio="u04-vocab-625">aprite</td></tr>
+      <tr><td>(loro)</td><td class="verb" data-audio="u04-vocab-638">dormono</td><td class="verb" data-audio="u04-vocab-937">partono</td><td class="verb" data-audio="u04-vocab-221">aprono</td></tr>
+    </table>
+  </div>
 
-        <div class="grammar-box">
-          <h4>2. 动词 andare (去) 的变位</h4>
-          <table>
-            <tr><th>人称</th><th>变位</th><th>中文</th></tr>
-            <tr><td>io</td><td>vado</td><td>我去</td></tr>
-            <tr><td>tu</td><td>vai</td><td>你去</td></tr>
-            <tr><td>lui/lei/Lei</td><td>va</td><td>他/她/您去</td></tr>
-            <tr><td>noi</td><td>andiamo</td><td>我们去</td></tr>
-            <tr><td>voi</td><td>andate</td><td>你们去</td></tr>
-            <tr><td>loro</td><td>vanno</td><td>他们去</td></tr>
-          </table>
-          <p class="example">📌 Vado al cinema. (我去电影院。)<br>
-          Dove vai? (你去哪里？)<br>
-          Andiamo in vacanza! (我们去度假吧！)</p>
-        </div>
-
-        <div class="grammar-box">
-          <h4>3. 动词 giocare (玩/比赛) 的变位</h4>
-          <table>
-            <tr><th>人称</th><th>变位</th><th>中文</th></tr>
-            <tr><td>io</td><td>gioco</td><td>我玩</td></tr>
-            <tr><td>tu</td><td>giochi</td><td>你玩</td></tr>
-            <tr><td>lui/lei/Lei</td><td>gioca</td><td>他/她/您玩</td></tr>
-            <tr><td>noi</td><td>giochiamo</td><td>我们玩</td></tr>
-            <tr><td>voi</td><td>giocate</td><td>你们玩</td></tr>
-            <tr><td>loro</td><td>giocano</td><td>他们玩</td></tr>
-          </table>
-          <p class="example">📌 注意：giocare 保持发音需要改 c → ch (tu giochi)<br>
-          Gioco a tennis. (我打网球。) / Giochi a calcio? (你踢足球吗？)</p>
-        </div>
-
-        <div class="grammar-box">
-          <h4>4. 动词 uscire (出去) 的变位</h4>
-          <table>
-            <tr><th>人称</th><th>变位</th><th>中文</th></tr>
-            <tr><td>io</td><td>esco</td><td>我出去</td></tr>
-            <tr><td>tu</td><td>esci</td><td>你出去</td></tr>
-            <tr><td>lui/lei/Lei</td><td>esce</td><td>他/她/您出去</td></tr>
-            <tr><td>noi</td><td>usciamo</td><td>我们出去</td></tr>
-            <tr><td>voi</td><td>uscite</td><td>你们出去</td></tr>
-            <tr><td>loro</td><td>escono</td><td>他们出去</td></tr>
-          </table>
-          <p class="example">📌 Esci stasera? (你今晚出去吗？)<br>
-          Esco con gli amici. (我和朋友们出去。)</p>
-        </div>
-
-        <div class="grammar-box">
-          <h4>5. 频率副词 (Avverbi di frequenza)</h4>
-          <table>
-            <tr><th>意大利语</th><th>中文</th><th>位置</th></tr>
-            <tr><td>sempre</td><td>总是</td><td>动词之后</td></tr>
-            <tr><td>di solito</td><td>通常</td><td>句首或动词之后</td></tr>
-            <tr><td>spesso</td><td>经常</td><td>动词之后</td></tr>
-            <tr><td>qualche volta</td><td>有时</td><td>句首或句末</td></tr>
-            <tr><td>raramente</td><td>很少</td><td>动词之后</td></tr>
-            <tr><td>mai</td><td>从不</td><td>动词之后 (non...mai)</td></tr>
-          </table>
-          <p class="example">📌 Vado sempre al cinema. (我总是去看电影。)<br>
-          Non vado mai in palestra. (我从不去健身房。)</p>
-        </div>
-
-        <div class="grammar-box">
-          <h4>6. 时间表达 (Che ore sono?)</h4>
-          <table>
-            <tr><th>意大利语</th><th>中文</th></tr>
-            <tr><td>Che ore sono?</td><td>几点了？</td></tr>
-            <tr><td>È l'una.</td><td>一点。</td></tr>
-            <tr><td>Sono le due.</td><td>两点。</td></tr>
-            <tr><td>Sono le tre e mezzo/a.</td><td>三点半。</td></tr>
-            <tr><td>Sono le quattro e un quarto.</td><td>四点一刻。</td></tr>
-            <tr><td>Sono le cinque meno un quarto.</td><td>四点三刻/差一刻五点。</td></tr>
-            <tr><td>A che ora...?</td><td>在几点...？</td></tr>
-            <tr><td>Alle tre.</td><td>在三点。</td></tr>
-          </table>
-          <p class="example">📌 A che ora comincia il film? (电影几点开始？)<br>
-          Comincia alle otto di sera. (晚上八点开始。)</p>
-        </div>
-      </div>
-    </div>
-
-    <!-- ===== ESERCIZI ===== -->
-    <div class="section">
-      <div class="section-header" onclick="toggleSection(this)">
-        <h2>✏️ Esercizi — 交互练习</h2>
-        <span class="toggle-icon">▼</span>
-      </div>
-      <div class="section-body">
-        <p style="margin-bottom:1rem;">得分: <strong id="quiz-score">0/0</strong></p>
-
-        <div class="exercise" data-type="multiple" data-correct="vado">
-          <h4>Esercizio 1: andare 的变位</h4>
-          <div class="question">Io _____ al cinema stasera.</div>
-          <div class="options">
-            <label><input type="radio" name="q1" value="vai"> vai</label>
-            <label><input type="radio" name="q1" value="vado"> vado</label>
-            <label><input type="radio" name="q1" value="va"> va</label>
-          </div>
-          <button class="check-btn">检查答案</button>
-          <div class="feedback"></div>
-        </div>
-
-        <div class="exercise" data-type="multiple" data-correct="giochi">
-          <h4>Esercizio 2: giocare 的变位</h4>
-          <div class="question">Tu _____ a tennis?</div>
-          <div class="options">
-            <label><input type="radio" name="q2" value="giochi"> giochi</label>
-            <label><input type="radio" name="q2" value="gioce"> gioce</label>
-            <label><input type="radio" name="q2" value="gioca"> gioca</label>
-          </div>
-          <button class="check-btn">检查答案</button>
-          <div class="feedback"></div>
-        </div>
-
-        <div class="exercise" data-type="multiple" data-correct="esco">
-          <h4>Esercizio 3: uscire 的变位</h4>
-          <div class="question">Questa sera _____ con gli amici.</div>
-          <div class="options">
-            <label><input type="radio" name="q3" value="esco"> esco</label>
-            <label><input type="radio" name="q3" value="esci"> esci</label>
-            <label><input type="radio" name="q3" value="esce"> esce</label>
-          </div>
-          <button class="check-btn">检查答案</button>
-          <div class="feedback"></div>
-        </div>
-
-        <div class="exercise" data-type="multiple" data-correct="Spesso">
-          <h4>Esercizio 4: 频率副词</h4>
-          <div class="question">"Vai al cinema?" — "Sì, _____ vado al cinema." (经常)</div>
-          <div class="options">
-            <label><input type="radio" name="q4" value="Mai"> Mai</label>
-            <label><input type="radio" name="q4" value="Spesso"> Spesso</label>
-            <label><input type="radio" name="q4" value="Sempre"> Sempre</label>
-          </div>
-          <button class="check-btn">检查答案</button>
-          <div class="feedback"></div>
-        </div>
-
-        <div class="exercise" data-type="multiple" data-correct="le dieci">
-          <h4>Esercizio 5: 时间表达</h4>
-          <div class="question">"Che ore sono?" — "Sono _____." (10:00)</div>
-          <div class="options">
-            <label><input type="radio" name="q5" value="le dieci"> le dieci</label>
-            <label><input type="radio" name="q5" value="la dieci"> la dieci</label>
-            <label><input type="radio" name="q5" value="i dieci"> i dieci</label>
-          </div>
-          <button class="check-btn">检查答案</button>
-          <div class="feedback"></div>
-        </div>
-
-        <div class="exercise" data-type="fill">
-          <h4>Esercizio 6: 填空 — 空闲时间</h4>
-          <div class="question">
-            Io <input type="text" class="fill-input" data-answer="gioco" placeholder="?"> a calcio.
-            Mia sorella <input type="text" class="fill-input" data-answer="suona" placeholder="?"> il pianoforte.
-            Noi <input type="text" class="fill-input" data-answer="andiamo" placeholder="?"> al cinema il sabato.
-            Voi <input type="text" class="fill-input" data-answer="uscite" placeholder="?"> spesso?
-          </div>
-          <button class="check-btn">检查答案</button>
-          <div class="feedback"></div>
-        </div>
-      </div>
-    </div>
-
-    <!-- ===== FLASHCARDS ===== -->
-    <div class="section">
-      <div class="section-header" onclick="toggleSection(this)">
-        <h2>🃏 Flashcard — 单词卡片</h2>
-        <span class="toggle-icon">▼</span>
-      </div>
-      <div class="section-body">
-        <div id="flashcard-deck"></div>
-        <script>
-          const deck = new FlashCardDeck([
-            { front: 'andare', back: '去', example: 'Vado al cinema.' },
-            { front: 'giocare', back: '玩 / 比赛', example: 'Gioco a calcio.' },
-            { front: 'uscire', back: '出去', example: 'Esco con gli amici.' },
-            { front: 'dormire', back: '睡觉', example: 'Dormo otto ore.' },
-            { front: 'sempre', back: '总是', example: 'Leggo sempre la sera.' },
-            { front: 'spesso', back: '经常', example: 'Vado spesso in palestra.' },
-            { front: 'mai', back: '从不', example: 'Non fumo mai.' },
-            { front: 'il cinema', back: '电影院', example: 'Andiamo al cinema?' },
-            { front: 'lo sport', back: '运动', example: 'Che sport fai?' },
-            { front: 'lunedì', back: '星期一', example: 'Lunedì lavoro.' },
-          ]);
-          document.addEventListener('DOMContentLoaded', () => deck.render('flashcard-deck'));
-        </script>
-      </div>
-    </div>
-
-    <!-- ===== RIEPILOGO ===== -->
-    <div class="section">
-      <div class="section-header" onclick="toggleSection(this)">
-        <h2>📝 Riepilogo — 本单元总结</h2>
-        <span class="toggle-icon">▼</span>
-      </div>
-      <div class="section-body">
-        <p>✅ 在本单元中，你学到了：</p>
-        <ul style="margin:1rem 0;padding-left:1.5rem;line-height:2;">
-          <li>休闲活动词汇：<strong>cinema, teatro, sport, musica</strong></li>
-          <li>-IRE 动词变位：<strong>partire, dormire</strong></li>
-          <li>不规则动词：<strong>andare, giocare, uscire</strong></li>
-          <li>频率副词：<strong>sempre, spesso, qualche volta, mai</strong></li>
-          <li>一周七天的表达</li>
-          <li>时间表达：<strong>Che ore sono? Sono le...</strong></li>
-        </ul>
-        <p style="text-align:center;margin-top:1.5rem;">
-          <a href="unit5.html" class="check-btn" style="text-decoration:none;display:inline-block;">继续 → Unità 5: In albergo</a>
-        </p>
-      </div>
+  <p style="font-weight:600;font-size:14px;margin:16px 0 4px;">类型2：-isco 型变位（preferire型）</p>
+  <div class="grammar-box">
+    <table>
+      <tr><th>人称</th><th>preferire（更喜欢）</th><th>finire（完成）</th><th>capire（理解）</th><th>pulire（清洁）</th></tr>
+      <tr><td>(io)</td><td class="verb" data-audio="u04-vocab-190">preferisco</td><td class="verb" data-audio="u04-vocab-373">finisco</td><td class="verb" data-audio="u04-vocab-574">capisco</td><td class="verb" data-audio="u04-vocab-918">pulisco</td></tr>
+      <tr><td>(tu)</td><td class="verb" data-audio="u04-vocab-184">preferisci</td><td class="verb" data-audio="u04-vocab-367">finisci</td><td class="verb" data-audio="u04-vocab-568">capisci</td><td class="verb" data-audio="u04-vocab-912">pulisci</td></tr>
+      <tr><td>(lui/lei/Lei)</td><td class="verb" data-audio="u04-vocab-180">preferisce</td><td class="verb" data-audio="u04-vocab-363">finisce</td><td class="verb" data-audio="u04-vocab-564">capisce</td><td class="verb" data-audio="u04-vocab-908">pulisce</td></tr>
+      <tr><td>(noi)</td><td class="verb" data-audio="u04-vocab-185">preferiamo</td><td class="verb" data-audio="u04-vocab-368">finiamo</td><td class="verb" data-audio="u04-vocab-569">capiamo</td><td class="verb" data-audio="u04-vocab-913">puliamo</td></tr>
+      <tr><td>(voi)</td><td class="verb" data-audio="u04-vocab-391">preferite</td><td class="verb" data-audio="u04-vocab-268">finite</td><td class="verb" data-audio="u04-vocab-919">capite</td><td class="verb" data-audio="u04-vocab-060">pulite</td></tr>
+      <tr><td>(loro)</td><td class="verb" data-audio="u04-vocab-336">preferiscono</td><td class="verb" data-audio="u04-vocab-375">finiscono</td><td class="verb" data-audio="u04-vocab-729">capiscono</td><td class="verb" data-audio="u04-vocab-644">puliscono</td></tr>
+    </table>
+    <div style="background:#fff3cd;border:1px solid #ffc107;border-radius:6px;padding:10px 14px;margin-top:12px;font-size:13px;">
+      <strong>&#x26A0;&#xFE0F; 规则</strong>: 在 io, tu, lui/lei/Lei, loro 的词尾前插入 <strong>-isc-</strong>；noi 和 voi 不加。<br>
+      并非所有 -ire 动词都是 -isco 型。像 dormire, partire, aprire, sentire, seguire 等属于第一种变位类型。
     </div>
   </div>
 
-  
+  <!-- 2. andare -->
+  <h3>2. 不规则动词 — andare（去）· p.53</h3>
+  <div class="grammar-box">
+    <table>
+      <tr><th>人称</th><th>变位</th><th>发音</th></tr>
+      <tr><td>io</td><td class="verb" data-audio="u04-vocab-382">vado</td><td>/ˈva.do/</td></tr>
+      <tr><td>tu</td><td class="verb" data-audio="u04-vocab-627">vai</td><td>/ˈvai/</td></tr>
+      <tr><td>lui/lei/Lei</td><td class="verb" data-audio="u04-vocab-759">va</td><td>/ˈva/</td></tr>
+      <tr><td>noi</td><td class="verb" data-audio="u04-vocab-592">andiamo</td><td>/anˈdja.mo/</td></tr>
+      <tr><td>voi</td><td class="verb" data-audio="u04-vocab-547">andate</td><td>/anˈda.te/</td></tr>
+      <tr><td>loro</td><td class="verb" data-audio="u04-vocab-523">vanno</td><td>/ˈvan.no/</td></tr>
+    </table>
+    <p style="font-weight:600;margin:12px 0 6px;">例句：</p>
+    <table>
+      <tr><td><span class="it" data-audio="u04-phrase-587">Vado al cinema stasera.</span></td><td>我今晚去看电影。</td></tr>
+      <tr><td><span class="it" data-audio="u04-phrase-737">Vai in vacanza?</span></td><td>你去度假吗？</td></tr>
+      <tr><td><span class="it" data-audio="u04-phrase-013">Lui va a Roma.</span></td><td>他去罗马。</td></tr>
+      <tr><td><span class="it" data-audio="u04-phrase-942">Andiamo in Italia quest'estate.</span></td><td>我们今年夏天去意大利。</td></tr>
+      <tr><td><span class="it" data-audio="u04-phrase-340">Dove andate?</span></td><td>你们去哪里？</td></tr>
+      <tr><td><span class="it" data-audio="u04-phrase-941">Loro vanno in montagna.</span></td><td>他们去山里。</td></tr>
+    </table>
+  </div>
 
-    <div class="nav-buttons">
-      <a class="prev" href="unita-3.html">← 上一单元</a>
-      <a class="home" href="index.html">📚 返回第一册</a>
-      <a href="unita-5.html">下一单元 →</a>
+  <!-- 3. giocare -->
+  <h3>3. 不规则动词 — giocare（玩/打）</h3>
+  <div class="grammar-box">
+    <table>
+      <tr><th>人称</th><th>变位</th><th>说明</th></tr>
+      <tr><td>io</td><td class="verb" data-audio="u04-vocab-029">gioco</td><td>规则</td></tr>
+      <tr><td>tu</td><td class="verb" data-audio="u04-vocab-757">giochi</td><td>c→ch 保持/k/音</td></tr>
+      <tr><td>lui/lei/Lei</td><td class="verb" data-audio="u04-vocab-015">gioca</td><td>规则</td></tr>
+      <tr><td>noi</td><td class="verb" data-audio="u04-vocab-345">giochiamo</td><td>c→ch 保持/k/音</td></tr>
+      <tr><td>voi</td><td class="verb" data-audio="u04-vocab-169">giocate</td><td>规则</td></tr>
+      <tr><td>loro</td><td class="verb" data-audio="u04-vocab-992">giocano</td><td>规则</td></tr>
+    </table>
+    <div style="background:#fff3cd;border:1px solid #ffc107;border-radius:6px;padding:10px 14px;margin-top:12px;font-size:13px;">
+      <strong>&#x26A0;&#xFE0F; 注意</strong>: giocare 要求使用介词 <strong>a</strong> + 运动/游戏：giocare <strong>a</strong> calcio, giocare <strong>a</strong> tennis, giocare <strong>a</strong> carte
     </div>
+    <p style="font-weight:600;margin:12px 0 6px;">例句：</p>
+    <table>
+      <tr><td><span class="it" data-audio="u04-phrase-146">Gioco a tennis.</span></td><td>我打网球。</td></tr>
+      <tr><td><span class="it" data-audio="u04-phrase-394">Giochi a calcio?</span></td><td>你踢足球吗？</td></tr>
+      <tr><td><span class="it" data-audio="u04-phrase-287">Giochiamo a carte.</span></td><td>我们打牌。</td></tr>
+      <tr><td><span class="it" data-audio="u04-phrase-101">I bambini giocano in giardino.</span></td><td>孩子们在花园玩。</td></tr>
+    </table>
+  </div>
+
+  <!-- 4. leggere -->
+  <h3>4. 不规则动词 — leggere（阅读）</h3>
+  <div class="grammar-box">
+    <table>
+      <tr><th>人称</th><th>变位</th></tr>
+      <tr><td>io</td><td class="verb" data-audio="u04-vocab-401">leggo</td></tr>
+      <tr><td>tu</td><td class="verb" data-audio="u04-vocab-395">leggi</td></tr>
+      <tr><td>lui/lei/Lei</td><td class="verb" data-audio="u04-vocab-391">legge</td></tr>
+      <tr><td>noi</td><td class="verb" data-audio="u04-vocab-208">leggiamo</td></tr>
+      <tr><td>voi</td><td class="verb" data-audio="u04-vocab-866">leggete</td></tr>
+      <tr><td>loro</td><td class="verb" data-audio="u04-vocab-310">leggono</td></tr>
+    </table>
+    <p style="font-weight:600;margin:12px 0 6px;">例句：</p>
+    <table>
+      <tr><td><span class="it" data-audio="u04-phrase-797">Leggo un libro.</span></td><td>我读一本书。</td></tr>
+      <tr><td><span class="it" data-audio="u04-phrase-975">Leggi il giornale?</span></td><td>你看报纸吗？</td></tr>
+      <tr><td><span class="it" data-audio="u04-phrase-279">Lui legge molto.</span></td><td>他阅读很多。</td></tr>
+      <tr><td><span class="it" data-audio="u04-phrase-180">Leggiamo insieme.</span></td><td>我们一起读。</td></tr>
+    </table>
+  </div>
+
+  <!-- 5. uscire -->
+  <h3>5. 不规则动词 — uscire（出去）</h3>
+  <div class="grammar-box">
+    <table>
+      <tr><th>人称</th><th>变位</th></tr>
+      <tr><td>io</td><td class="verb" data-audio="u04-vocab-712">esco</td></tr>
+      <tr><td>tu</td><td class="verb" data-audio="u04-vocab-706">esci</td></tr>
+      <tr><td>lui/lei/Lei</td><td class="verb" data-audio="u04-vocab-702">esce</td></tr>
+      <tr><td>noi</td><td class="verb" data-audio="u04-vocab-652">usciamo</td></tr>
+      <tr><td>voi</td><td class="verb" data-audio="u04-vocab-825">uscite</td></tr>
+      <tr><td>loro</td><td class="verb" data-audio="u04-vocab-480">escono</td></tr>
+    </table>
+    <p style="font-weight:600;margin:12px 0 6px;">例句：</p>
+    <table>
+      <tr><td><span class="it" data-audio="u04-phrase-316">Esco con gli amici.</span></td><td>我和朋友们出去。</td></tr>
+      <tr><td><span class="it" data-audio="u04-phrase-989">Esci stasera?</span></td><td>你今晚出去吗？</td></tr>
+      <tr><td><span class="it" data-audio="u04-phrase-200">Lui esce sempre il sabato.</span></td><td>他每周六都出去。</td></tr>
+      <tr><td><span class="it" data-audio="u04-phrase-641">Usciamo insieme?</span></td><td>我们一起出去吗？</td></tr>
+    </table>
+  </div>
+
+  <!-- 6. Prepositions -->
+  <h3>6. 介词 in, a, con · p.53</h3>
+  <div class="grammar-box">
+    <table>
+      <tr><th>介词</th><th>用法</th><th>示例</th></tr>
+      <tr><td class="verb">a</td><td>运动/游戏</td><td>giocare <strong>a</strong> calcio/tennis/carte</td></tr>
+      <tr><td class="verb">in</td><td>交通工具/地点类型</td><td>andare <strong>in</strong> bicicletta, <strong>in</strong> macchina</td></tr>
+      <tr><td class="verb">con</td><td>和...一起</td><td>uscire <strong>con</strong> gli amici, parlare <strong>con</strong> lui</td></tr>
+    </table>
+    <div style="background:#fff3cd;border:1px solid #ffc107;border-radius:6px;padding:10px 14px;margin-top:12px;font-size:13px;">
+      <strong>&#x26A0;&#xFE0F; 注意区分</strong>:<br>
+      • <strong>andare a</strong> + 地点：andare <strong>a</strong> Roma / <strong>a</strong> casa / <strong>a</strong> scuola<br>
+      • <strong>andare in</strong> + 交通工具：andare <strong>in</strong> treno / <strong>in</strong> aereo / <strong>in</strong> bicicletta / <strong>in</strong> macchina
+    </div>
+  </div>
+
+  <!-- 7. Mi piace / Mi piacciono -->
+  <h3>7. Mi piace / Mi piacciono（我喜欢）· p.53</h3>
+  <div class="grammar-box">
+    <table>
+      <tr><th>结构</th><th>用法</th><th>示例</th></tr>
+      <tr><td><strong>Mi piace</strong> + 单数名词/动词</td><td>喜欢单数事物或做某事</td><td class="it" data-audio="u04-phrase-020">Mi piace la pizza. / <span data-audio="u04-phrase-685">Mi piace cucinare.</span></td></tr>
+      <tr><td><strong>Mi piacciono</strong> + 复数名词</td><td>喜欢复数事物</td><td class="it" data-audio="u04-phrase-221">Mi piacciono gli spaghetti.</td></tr>
+    </table>
+
+    <p style="font-weight:600;margin:16px 0 6px;">人称代词间接宾语（mi/ti/le/ci/vi/gli/loro）:</p>
+    <table>
+      <tr><th>代词</th><th>含义</th><th>示例</th></tr>
+      <tr><td class="verb">mi</td><td>我</td><td><span class="it" data-audio="u04-phrase-021">Mi piace il rock.</span></td></tr>
+      <tr><td class="verb">ti</td><td>你</td><td><span class="it" data-audio="u04-phrase-419">Ti piace la musica?</span></td></tr>
+      <tr><td class="verb">gli</td><td>他</td><td><span class="it" data-audio="u04-phrase-727">Gli piace leggere.</span></td></tr>
+      <tr><td class="verb">le</td><td>她/您</td><td><span class="it" data-audio="u04-phrase-445">Le piace cucinare?</span></td></tr>
+      <tr><td class="verb">ci</td><td>我们</td><td><span class="it" data-audio="u04-phrase-491">Ci piace viaggiare.</span></td></tr>
+      <tr><td class="verb">vi</td><td>你们</td><td><span class="it" data-audio="u04-phrase-088">Vi piace l'Italia?</span></td></tr>
+      <tr><td class="verb">gli</td><td>他们</td><td><span class="it" data-audio="u04-phrase-758">Gli piace il calcio.</span></td></tr>
+    </table>
+
+    <p style="font-weight:600;margin:12px 0 6px;">例句：</p>
+    <table>
+      <tr><td><span class="it" data-audio="u04-phrase-611">Mi piace la cucina italiana.</span></td><td>我喜欢意大利菜。</td></tr>
+      <tr><td><span class="it" data-audio="u04-phrase-638">Ti piacciono gli spaghetti?</span></td><td>你喜欢意面吗？</td></tr>
+      <tr><td><span class="it" data-audio="u04-phrase-801">Le piace il vino rosso.</span></td><td>她喜欢红酒。/ 您喜欢红酒。</td></tr>
+      <tr><td><span class="it" data-audio="u04-phrase-121">Ci piace ballare.</span></td><td>我们喜欢跳舞。</td></tr>
+      <tr><td><span class="it" data-audio="u04-phrase-272">Vi piace la musica rock?</span></td><td>你们喜欢摇滚乐吗？</td></tr>
+    </table>
+  </div>
+
+  <!-- 8. Accordo e disaccordo -->
+  <h3>8. 表达同意和不同意 (Accordo e disaccordo)</h3>
+  <div class="grammar-box">
+    <table>
+      <tr><th>表达</th><th>中文</th><th>使用场景</th></tr>
+      <tr><td class="verb">Anche a me.</td><td>我也是。</td><td>同意前面的肯定句</td></tr>
+      <tr><td class="verb">A me invece no.</td><td>我呢，则不。</td><td>不同意前面的肯定句</td></tr>
+      <tr><td class="verb">A me invece sì.</td><td>我呢，则是的。</td><td>不同意前面的否定句</td></tr>
+      <tr><td class="verb">Neanche a me.</td><td>我也不。</td><td>同意前面的否定句</td></tr>
+    </table>
+    <p style="font-weight:600;margin:12px 0 6px;">例句：</p>
+    <table>
+      <tr><td><span class="it" data-audio="u04-phrase-021">A: Mi piace il rock.</span></td><td class="zh">A: 我喜欢摇滚乐。</td></tr>
+      <tr><td><span class="it" data-audio="u04-phrase-848">B: Anche a me.</span></td><td class="zh">B: 我也是。</td></tr>
+      <tr><td><span class="it" data-audio="u04-phrase-590">A: Non mi piace il calcio.</span></td><td class="zh">A: 我不喜欢足球。</td></tr>
+      <tr><td><span class="it" data-audio="u04-phrase-972">B: Neanche a me.</span></td><td class="zh">B: 我也不喜欢。</td></tr>
+    </table>
+  </div>
+
+  <!-- 9. Time expressions -->
+  <h3>9. 时间表达 — 完整表格</h3>
+  <div class="grammar-box">
+    <table>
+      <tr><th>表达</th><th>中文</th></tr>
+      <tr><td class="it" data-audio="u04-phrase-684">Sono le 8 in punto.</td><td>8点整。</td></tr>
+      <tr><td class="it" data-audio="u04-phrase-792">Sono le 8 e 5 (otto e cinque).</td><td>8点过5分。</td></tr>
+      <tr><td class="it" data-audio="u04-dialog-967">Sono le 8 e un quarto.</td><td>8点一刻。</td></tr>
+      <tr><td class="it" data-audio="u04-phrase-696">Sono le 8 e mezza.</td><td>8点半。</td></tr>
+      <tr><td class="it" data-audio="u04-dialog-167">Sono le 9 meno un quarto.</td><td>差一刻9点。</td></tr>
+      <tr><td class="it" data-audio="u04-phrase-426">Sono le 9 meno 10.</td><td>差10分9点。</td></tr>
+      <tr><td class="it" data-audio="u04-phrase-770">A che ora...?</td><td>在几点...？</td></tr>
+      <tr><td class="it" data-audio="u04-phrase-018">Alle 8.</td><td>在8点。</td></tr>
+      <tr><td class="it" data-audio="u04-phrase-503">Verso le 8.</td><td>大约8点。</td></tr>
+      <tr><td class="it" data-audio="u04-phrase-987">Dalle 8 alle 10.</td><td>从8点到10点。</td></tr>
+    </table>
+  </div>
+</section>
+
+<!-- Caffè Culturale -->
+<section class="page-section" id="cultura">
+  <h2>&#x2615; Caffè Culturale 4 · p.58</h2>
+
+  <h3>&#x1F3DB;&#xFE0F; Il tempo libero in Italia（意大利人的空闲时间）</h3>
+
+  <div class="cultura-box">
+    <p style="font-weight:600;margin-bottom:8px;">Testo originale (意大利原文):</p>
+    <p class="it" data-audio="u04-dialog-549">Gli italiani amano passare il tempo libero con gli amici e la famiglia. Molto spesso si riuniscono per mangiare insieme o per fare una passeggiata.</p>
+    <p class="it" data-audio="u04-dialog-368">Lo sport più amato in Italia è il calcio. Molti italiani seguono le partite in televisione o allo stadio. Altri sport popolari sono il ciclismo, il tennis e la pallavolo.</p>
+    <p class="it" data-audio="u04-dialog-464">Nel tempo libero, molti italiani guardano la TV, leggono, vanno al cinema o ascoltano musica.</p>
+  </div>
+
+  <div class="cultura-box">
+    <p style="font-weight:600;margin-bottom:8px;">中文翻译:</p>
+    <p>意大利人喜欢与朋友和家人一起度过空闲时间。他们经常聚在一起吃饭或散步。</p>
+    <p>意大利最受欢迎的运动是足球。许多意大利人在电视上看比赛或去体育场。其他受欢迎的运动有自行车、网球和排球。</p>
+    <p>在空闲时间，许多意大利人看电视、阅读、去电影院或听音乐。</p>
+  </div>
+
+  <div style="background:#e8f8f5;border:1px solid #1abc9c;border-radius:8px;padding:12px 16px;margin:16px 0;font-size:13px;">
+    <strong>&#x1F4AC; 文化对比问题:</strong><br>
+    • E nel tuo Paese, come si passa il tempo libero? — 在你的国家，人们如何度过空闲时间？<br>
+    • Qual è lo sport più popolare? — 最受欢迎的运动是什么？
+  </div>
+</section>
+
+<!-- Videocorso -->
+<section class="page-section" id="videocorso">
+  <h2>&#x1F39B;&#xFE0F; Videocorso 4 — Il quiz psicologico（心理测验）· p.56-57</h2>
+
+  <p style="font-weight:600;font-size:14px;margin-bottom:8px;">Prima di guardare il video (es.1, p.56):</p>
+  <ul style="font-size:14px;color:var(--ne-muted);margin:0 0 16px 20px;">
+    <li>观察视频截图。Cosa stanno facendo Laura e Valentina?（Laura和Valentina在做什么？）</li>
+  </ul>
+
+  <p style="font-weight:600;font-size:14px;margin-bottom:8px;">Mentre guardi (es.2-3, p.56):</p>
+  <ul style="font-size:14px;color:var(--ne-muted);margin:0 0 12px 20px;">
+    <li><strong>es.2</strong>: 观看视频并完成心理测验</li>
+    <li><strong>es.3</strong>: 再听一次并判断正误</li>
+  </ul>
+
+  <p style="font-weight:600;font-size:14px;margin:16px 0 8px;">Dopo aver guardato (es.4-5, p.57):</p>
+  <ul style="font-size:14px;color:var(--ne-muted);margin:0 0 16px 20px;">
+    <li>讨论测验结果</li>
+    <li>谈论自己的空闲时间</li>
+  </ul>
+
+  <div style="background:#e8f8f5;border:1px solid #1abc9c;border-radius:8px;padding:12px 16px;margin:16px 0;font-size:13px;">
+    <strong>&#x1F3AD; Esercizi — Lezione 4（练习册部分）p.157-166:</strong><br>
+    &bull; -ire动词变位<br>
+    &bull; 频率副词练习<br>
+    &bull; 时间表达练习<br>
+    &bull; mi piace/mi piacciono练习<br>
+    &bull; 阅读练习<br>
+    &bull; 发音练习（gu/g, qu/c等）
+  </div>
+</section>
+
+<div class="nav-buttons">
+  <a href="unita-3.html">&larr; Precedente</a>
+  <a href="index.html" class="home-btn">Torna al corso</a>
+  <a href="unita-5.html">Successiva &rarr;</a>
 </div>
 
-<div class="audio-status" id="audio-status">🔇 音频待上传</div>
-<footer style="background:#2d3436;color:#b2bec3;padding:2rem;text-align:center;margin-top:2rem;">
-  <p style="color:#fff;font-weight:700;">🇮🇹 Nuovo Espresso Plus 1 · Unità 4 — Tempo libero</p>
-  <p style="font-size:.85rem;">面向中国学习者的意中对照学习站 · 音频为外置录音接口</p>
+<footer class="site-footer">
+  <div class="footer-logo">NUOVO Espresso Plus 1</div>
+  <p>Corso di lingua italiana per stranieri · Livello A1</p>
+  <p style="margin-top:8px;opacity:0.6;">Luciana Ziglio • Giovanna Rizzo · ALMA Edizioni</p>
 </footer>
-<script src="../assets/js/audio.js"></script>
-<script src="../assets/js/main.js"></script>
+
+<script>
+  window.addEventListener('scroll', () => {
+    const st = document.documentElement.scrollTop;
+    const sh = document.documentElement.scrollHeight - window.innerHeight;
+    document.getElementById('scrollProgress').style.width = (st/sh*100) + '%';
+    document.getElementById('topNav').classList.toggle('scrolled', st > 50);
+  });
+</script>
+<div class="audio-status" id="audio-status">🔇 音频待上传</div>
 </body>
 </html>

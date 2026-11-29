@@ -1,413 +1,502 @@
 <!DOCTYPE html>
 <html lang="zh-CN">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Unità 6 Tanti auguri! — Nuovo Espresso Plus 1</title>
-<link rel="stylesheet" href="../assets/css/style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Unità 6 · Tanti auguri! · NUOVO Espresso Plus 1</title>
+  <link rel="stylesheet" href="../assets/css/ne-styles.css">
+  <!-- audio via JSON -->
+  <script src="../assets/js/ne-audio-player.js"></script>
+    <style>
+    body { background: var(--ne-bg); }
+    .unit-hero { background: radial-gradient(ellipse 70% 50% at 50% 0%, rgba(212,230,241,0.5) 0%, transparent 60%), radial-gradient(ellipse 50% 40% at 30% 100%, rgba(254,249,231,0.7) 0%, transparent 50%), linear-gradient(180deg, #FEF9E7 0%, #FFF 50%, #FDFCFB 100%); padding: 110px 24px 40px; text-align: center; position: relative; overflow: hidden; }
+    .unit-hero::before { content: ""; position: absolute; top: 0; left: 0; right: 0; height: 5px; background: linear-gradient(90deg, var(--ne-gold), var(--ne-orange), var(--ne-red)); }
+    .unit-hero h1 { font-family: var(--font-serif); font-size: clamp(32px, 5vw, 48px); font-weight: 800; margin: 8px 0; color: var(--ne-blue); background: linear-gradient(135deg, var(--ne-blue), var(--ne-blue-bright)); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; }
+    .page-section { max-width: 960px; margin: 0 auto; padding: 5px 24px; }
+    .page-section h2 { font-family: var(--font-serif); font-size: 24px; font-weight: 800; color: var(--ne-blue); margin: 5px 0 14px; display: flex; align-items: center; gap: 10px; border-bottom: 3px solid var(--border-light); padding-bottom: 8px; position: relative; }
+    .page-section h2::after { content: ""; position: absolute; bottom: -3px; left: 0; width: 120px; height: 3px; background: linear-gradient(90deg, var(--ne-gold), var(--ne-orange), var(--ne-red)); border-radius: 0 0 3px 3px; }
+    .page-section h3 { font-size: 17px; font-weight: 700; color: var(--ne-orange); margin: 18px 0 8px; }
+    .dialog-table { width: 100%; border-collapse: collapse; margin: 12px 0 5px; font-size: 14px; border-radius: 10px; overflow: hidden; box-shadow: 0 2px 8px rgba(0,0,0,0.04); }
+    .dialog-table td { padding: 8px 12px; border-bottom: 1px solid var(--border-light); vertical-align: top; }
+    .dialog-table tr:last-child td { border-bottom: none; }
+    .dialog-table tr:nth-child(even) td { background: rgba(254,249,231,0.4); }
+    .dialog-table tr:hover td { background: rgba(254,249,231,0.8); }
+    .dialog-table .it { font-weight: 600; cursor: pointer; border-bottom: 1px dashed #ddd; color: var(--ne-dark); transition: all 0.2s; }
+    .dialog-table .it:hover { background: #fff3cd; color: var(--ne-red); }
+    .dialog-table .zh { color: var(--ne-muted); font-size: 13px; font-style: italic; }
+    .vocab-table { width: 100%; border-collapse: collapse; margin: 12px 0 5px; font-size: 14px; border-radius: 10px; overflow: hidden; box-shadow: 0 2px 8px rgba(0,0,0,0.04); }
+    .vocab-table th { background: linear-gradient(135deg, var(--ne-light-blue), #D6EAF8); color: var(--ne-blue); padding: 9px 14px; font-weight: 700; font-size: 12px; text-align: left; text-transform: uppercase; letter-spacing: 0.5px; }
+    .vocab-table td { padding: 8px 14px; border-bottom: 1px solid var(--border-light); }
+    .vocab-table tr:last-child td { border-bottom: none; }
+    .vocab-table tr:nth-child(even) td { background: rgba(212,230,241,0.15); }
+    .vocab-table .it { cursor: pointer; border-bottom: 1px dashed #ddd; font-weight: 600; transition: all 0.2s; }
+    .vocab-table .it:hover { background: #fff3cd; color: var(--ne-red); }
+    .grammar-box { background: linear-gradient(135deg, #FFF 0%, #FAF8F5 100%); border: 1px solid var(--border-light); border-radius: 14px; padding: 18px; margin: 16px 0 5px; box-shadow: 0 3px 15px rgba(0,0,0,0.05); position: relative; overflow: hidden; }
+    .grammar-box::before { content: ""; position: absolute; top: 0; left: 0; width: 4px; height: 100%; background: linear-gradient(180deg, var(--ne-gold), var(--ne-orange), var(--ne-red)); border-radius: 14px 0 0 14px; }
+    .grammar-box table { width: 100%; border-collapse: collapse; font-size: 14px; margin: 8px 0; }
+    .grammar-box th { background: linear-gradient(135deg, rgba(254,249,231,0.8), rgba(253,235,208,0.4)); padding: 8px 12px; font-weight: 700; font-size: 12px; text-align: left; border-bottom: 2px solid var(--ne-gold-dark); color: var(--ne-blue); }
+    .grammar-box td { padding: 8px 12px; border-bottom: 1px solid var(--border-light); }
+    .grammar-box tr:last-child td { border-bottom: none; }
+    .grammar-box tr:nth-child(even) td { background: rgba(254,249,231,0.3); }
+    .grammar-box .verb { color: var(--ne-red); font-weight: 700; }
+    .cultura-box { background: linear-gradient(135deg, var(--ne-cream) 0%, #FFF 100%); border: 1px solid var(--ne-gold-dark); border-radius: 14px; padding: 18px 20px; margin: 16px 0 5px; box-shadow: 0 3px 15px rgba(212,172,13,0.08); position: relative; overflow: hidden; }
+    .cultura-box::before { content: ""; position: absolute; top: 0; left: 0; width: 100%; height: 4px; background: linear-gradient(90deg, var(--ne-gold), var(--ne-orange)); border-radius: 14px 14px 0 0; }
+    .cultura-box .it { font-style: italic; cursor: pointer; line-height: 1.8; }
+    .cultura-box .it:hover { background: rgba(241,196,15,0.1); }
+    .cultura-box .zh { color: var(--ne-muted); font-size: 14px; line-height: 1.8; }
+    .nav-buttons { display: flex; justify-content: center; gap: 10px; flex-wrap: wrap; padding: 24px 24px 8px; }
+    .nav-buttons a { display: inline-flex; align-items: center; gap: 6px; padding: 10px 22px; background: linear-gradient(135deg, var(--ne-red), var(--ne-red-dark)); color: #fff; border-radius: 100px; text-decoration: none; font-weight: 600; font-size: 14px; transition: all 0.25s; box-shadow: 0 3px 12px rgba(192,57,43,0.25); }
+    .nav-buttons a:hover { transform: translateY(-2px); box-shadow: 0 6px 20px rgba(192,57,43,0.35); }
+    .nav-buttons .home-btn { background: linear-gradient(135deg, var(--ne-blue), var(--ne-blue-dark)); box-shadow: 0 3px 12px rgba(26,82,118,0.25); }
+    .nav-buttons .home-btn:hover { box-shadow: 0 6px 20px rgba(26,82,118,0.35); }
+    .alphabet-table { width: 100%; border-collapse: collapse; margin: 12px 0 5px; font-size: 14px; border-radius: 10px; overflow: hidden; box-shadow: 0 2px 8px rgba(0,0,0,0.04); }
+    .alphabet-table th { background: linear-gradient(135deg, var(--ne-cream), #FDEBD0); padding: 8px 12px; font-weight: 700; font-size: 12px; text-align: left; border-bottom: 2px solid var(--ne-gold-dark); }
+    .alphabet-table td { padding: 8px 12px; border-bottom: 1px solid var(--border-light); cursor: pointer; transition: all 0.2s; }
+    .alphabet-table tr:last-child td { border-bottom: none; }
+    .alphabet-table td:hover { background: rgba(241,196,15,0.15); color: var(--ne-red); }
+    .alphabet-table .foreign { color: var(--ne-muted); font-size: 12px; font-style: italic; }
+    @media (max-width: 768px) { .page-section { padding: 5px 16px; } }
+  </style>
 </head>
 <body>
-<div class="italian-flag"><span class="green"></span><span class="white"></span><span class="red"></span></div>
-<div class="scroll-progress" id="scroll-progress"></div>
-<nav class="top-nav">
-  <a href="../index.html" class="logo">🇮🇹 Nuovo Espresso Plus</a>
-  <div class="nav-links">
-    <a href="../index.html">总导航</a>
-    <a href="index.html" class="active">第一册 A1</a>
-    <a href="facciamo-punto.html">复习</a>
-    <a href="grammatica.html">语法</a>
-    <a href="eserciziario.html">练习</a>
+<div class="scroll-progress" id="scrollProgress"></div>
+<nav class="top-nav" id="topNav">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-logo">
+      <div class="ne-icon"></div>
+      NUOVO Espresso Plus 1 <span style="font-weight:400;color:var(--ne-muted);font-size:14px;">Italiano A1</span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html">Torna al corso</a></li>
+    </ul>
   </div>
-  <button class="mobile-menu-toggle" aria-label="菜单">☰</button>
-  <div class="search-box"><input type="text" id="global-search" placeholder="Enter 全站搜索"></div>
 </nav>
 
-<div class="lesson-page">
-  <div class="lesson-header">
-    <div class="breadcrumb"><a href="../index.html">总导航</a> / <a href="index.html">第一册 · A1</a> / <span>Unità 6</span></div>
-    <h1>🇮🇹 Unità 6 — Tanti auguri!</h1>
-    <p style="color:var(--text-secondary);margin-top:0.5rem;">衷心祝福！ · Nuovo Espresso Plus 1 · ALMA Edizioni</p>
-    <div class="unit-meta">
-      <span class="meta-chip">📖 原书 p.85 起</span>
-      <span class="meta-chip orange">🎧 录音音频接口已就绪</span>
-      <span class="meta-chip blue">🎬 In viaggio con Sara 6 — Portofino e le Cinque Terre（第二部分）</span>
-    </div>
-    <div class="audio-note">
-      <h3>🎧 关于发音</h3>
-      <p>本页所有意大利语词汇与句子均可点击发音。发音使用<strong>预录音频文件</strong>，<strong>不使用浏览器语音合成</strong>。</p>
-      <p style="margin-top:.5rem;">音频按规则命名：<code>audio/vol1/u06/{类型}-{编号}.mp3</code>。上传对应录音后点击即自动生效；尚未上传时点击会显示「🔇 音频待上传」提示。</p>
-    </div>
-    <div class="section" style="margin-top:1.2rem;">
-      <div class="section-header" onclick="toggleSection(this)"><h2>🎯 Obiettivi · 本课目标</h2><span class="toggle-icon">▼</span></div>
-      <div class="section-body">
-        <div style="display:grid;grid-template-columns:1fr 1fr;gap:1.5rem;">
-          <div><h4 style="color:var(--italian-green);margin-bottom:.5rem;">💬 交际功能</h4><ul><li>祝酒、祝贺及回应</li><li>谈论工作时间、典型一天与习惯</li><li>指出动作频率</li><li>确定活动日期与时间</li><li>表达所属关系</li></ul></div>
-          <div><h4 style="color:#e65100;margin-bottom:.5rem;">📐 语法与词汇</h4><ul><li>时间与频率副词</li><li>带星期、时段、月份、钟点的时间表达</li><li>自反动词</li><li>物主形容词</li><li>意大利节日</li><li>日常动作与习惯</li><li>fare 的习惯用语</li><li>gh / gu / ch / qu 的发音</li></ul></div>
-        </div>
-        <p style="margin-top:1rem;padding:.8rem;background:#fff8e1;border-radius:8px;">
-          ☕ <strong>文化角：</strong>Cosa regalano gli italiani · 意大利人送什么礼
-        </p>
-      </div>
-    </div>
+<section class="unit-hero">
+  <div class="level-badge"><span class="flag-it"></span> Unità 6 · A1 · p.85</div>
+  <h1>&#x1F3DB;&#xFE0F; Tanti auguri!</h1>
+  <p class="subtitle" style="color:var(--ne-muted);font-style:italic;">衷心祝福！</p>
+  <p class="tagline" style="max-width:600px;margin:12px auto 0;font-size:14px;color:var(--ne-muted);">祝贺 · 习惯 · 自反动词 · 物主形容词 · 节日</p>
+</section>
+
+<!-- Dialoghi -->
+<section class="page-section" id="dialoghi">
+  <h2>&#x1F4AC; Dialoghi · 核心对话</h2>
+
+  <h3>1. Che città è? · p.74, es.1</h3>
+  <p style="font-size:13px;color:var(--ne-muted);margin-bottom:8px;">描述城市特征的对话。</p>
+  <table class="dialog-table">
+    <tr><td><span class="it" data-audio="u06-phrase-532">A: Com'è la città?</span></td><td class="zh">A: 这座城市怎么样？</td></tr>
+    <tr><td><span class="it" data-audio="u06-dialog-793">B: È una città molto antica, con molti monumenti.</span></td><td class="zh">B: 是一座非常古老的城市，有很多纪念碑。</td></tr>
+    <tr><td><span class="it" data-audio="u06-phrase-249">A: Ci sono molti turisti?</span></td><td class="zh">A: 有很多游客吗？</td></tr>
+    <tr><td><span class="it" data-audio="u06-dialog-868">B: Sì, molti. È una città molto famosa.</span></td><td class="zh">B: 是的，很多。这是一座非常著名的城市。</td></tr>
+  </table>
+
+  <h3>2. Un fine settimana a Padova · p.76, es.2</h3>
+  <p style="font-size:13px;color:var(--ne-muted);margin-bottom:8px;">在帕多瓦度周末的对话。</p>
+  <table class="dialog-table">
+    <tr><td><span class="it" data-audio="u06-phrase-602">A: Dove vai questo fine settimana?</span></td><td class="zh">A: 这个周末你去哪里？</td></tr>
+    <tr><td><span class="it" data-audio="u06-phrase-615">B: Vado a Padova.</span></td><td class="zh">B: 我去帕多瓦。</td></tr>
+    <tr><td><span class="it" data-audio="u06-phrase-030">A: Ah, conosci Padova?</span></td><td class="zh">A: 啊，你了解帕多瓦吗？</td></tr>
+    <tr><td><span class="it" data-audio="u06-dialog-444">B: Sì, è una città molto bella. È vicina a Venezia.</span></td><td class="zh">B: 是的，是一座非常美丽的城市。离威尼斯很近。</td></tr>
+    <tr><td><span class="it" data-audio="u06-dialog-120">A: Quanto tempo ci vuole per andare da Milano a Padova?</span></td><td class="zh">A: 从米兰到帕多瓦需要多长时间？</td></tr>
+    <tr><td><span class="it" data-audio="u06-phrase-396">B: Circa due ore in treno.</span></td><td class="zh">B: 乘火车大约两小时。</td></tr>
+    <tr><td><span class="it" data-audio="u06-dialog-440">A: Cosa c'è da vedere a Padova?</span></td><td class="zh">A: 帕多瓦有什么可看的？</td></tr>
+    <tr><td><span class="it" data-audio="u06-dialog-323">B: La Cappella degli Scrovegni, il Palazzo della Ragione, il Caffè Pedrocchi...</span></td><td class="zh">B: 斯克罗威尼礼拜堂、理性宫、佩德罗基咖啡馆...</td></tr>
+    <tr><td><span class="it" data-audio="u06-dialog-588">A: E i negozi? Sono aperti la domenica?</span></td><td class="zh">A: 商店呢？周日开门吗？</td></tr>
+    <tr><td><span class="it" data-audio="u06-phrase-651">B: Mah, di solito sì.</span></td><td class="zh">B: 嗯，通常开门的。</td></tr>
+  </table>
+
+  <h3>3. Scusi, dov'è la stazione? · p.79, es.8</h3>
+  <p style="font-size:13px;color:var(--ne-muted);margin-bottom:8px;">问路的对话。</p>
+  <p style="font-weight:600;font-size:14px;margin:12px 0 4px;">对话1</p>
+  <table class="dialog-table">
+    <tr><td><span class="it" data-audio="u06-dialog-713">A: Scusi, per la stazione, per favore?</span></td><td class="zh">A: 请问，去火车站怎么走？</td></tr>
+    <tr><td><span class="it" data-audio="u06-phrase-829">B: Vada sempre dritto.</span></td><td class="zh">B: 请一直往前走。</td></tr>
+    <tr><td><span class="it" data-audio="u06-vocab-266">A: Grazie.</span></td><td class="zh">A: 谢谢。</td></tr>
+  </table>
+
+  <p style="font-weight:600;font-size:14px;margin:12px 0 4px;">对话2</p>
+  <table class="dialog-table">
+    <tr><td><span class="it" data-audio="u06-phrase-084">A: Scusi, dov'è la stazione?</span></td><td class="zh">A: 请问，车站在哪里？</td></tr>
+    <tr><td><span class="it" data-audio="u06-phrase-827">B: È laggiù.</span></td><td class="zh">B: 在那边。</td></tr>
+    <tr><td><span class="it" data-audio="u06-phrase-994">A: Grazie mille.</span></td><td class="zh">A: 非常感谢。</td></tr>
+  </table>
+
+  <p style="font-weight:600;font-size:14px;margin:12px 0 4px;">对话3</p>
+  <table class="dialog-table">
+    <tr><td><span class="it" data-audio="u06-dialog-326">A: Mi scusi, c'è un supermercato qui vicino?</span></td><td class="zh">A: 请问，附近有超市吗？</td></tr>
+    <tr><td><span class="it" data-audio="u06-phrase-656">B: Sì, in via Garibaldi.</span></td><td class="zh">B: 有的，在加里波第街。</td></tr>
+    <tr><td><span class="it" data-audio="u06-phrase-908">A: È lontano?</span></td><td class="zh">A: 远吗？</td></tr>
+    <tr><td><span class="it" data-audio="u06-phrase-835">B: No, è abbastanza vicino.</span></td><td class="zh">B: 不，相当近。</td></tr>
+    <tr><td><span class="it" data-audio="u06-vocab-266">A: Grazie.</span></td><td class="zh">A: 谢谢。</td></tr>
+    <tr><td><span class="it" data-audio="u06-phrase-930">B: Di niente.</span></td><td class="zh">B: 不客气。</td></tr>
+  </table>
+
+  <h3>4. Sa dov'è il Palazzo della Ragione? · p.82, es.13</h3>
+  <p style="font-size:13px;color:var(--ne-muted);margin-bottom:8px;">询问具体地点的详细路线对话。</p>
+  <table class="dialog-table">
+    <tr><td><span class="it" data-audio="u06-dialog-428">A: Sa dov'è il Palazzo della Ragione?</span></td><td class="zh">A: 您知道理性宫在哪里吗？</td></tr>
+    <tr><td><span class="it" data-audio="u06-dialog-487">B: No, mi dispiace, non lo so. Non sono di qui.</span></td><td class="zh">B: 不，很抱歉，我不知道。我不是本地人。</td></tr>
+    <tr><td><span class="it" data-audio="u06-phrase-775">A: Allora, scusi tanto.</span></td><td class="zh">A: 那，非常抱歉。</td></tr>
+  </table>
+  <p style="font-size:13px;color:var(--ne-muted);margin:8px 0;">(... 问另一个人 ...)</p>
+  <table class="dialog-table">
+    <tr><td><span class="it" data-audio="u06-dialog-428">A: Sa dov'è il Palazzo della Ragione?</span></td><td class="zh">A: 您知道理性宫在哪里吗？</td></tr>
+    <tr><td><span class="it" data-audio="u06-dialog-126">C: Sì, certo. Lei esce dall'albergo, va dritto fino al terzo incrocio, poi gira a destra, va dritto fino a un semaforo, poi gira a sinistra e subito dopo c'è la Cassa di Risparmio.</span></td><td class="zh">C: 好的。您出酒店，直走到第三个十字路口，然后右转，直走红绿灯处，然后左转，紧挨着就是储蓄银行。</td></tr>
+    <tr><td><span class="it" data-audio="u06-phrase-586">A: La ringrazio molto.</span></td><td class="zh">A: 非常感谢您。</td></tr>
+    <tr><td><span class="it" data-audio="u06-phrase-698">C: Prego, si figuri.</span></td><td class="zh">C: 请别客气。</td></tr>
+  </table>
+
+  <h3>5. A che ora? · p.84, es.17</h3>
+  <p style="font-size:13px;color:var(--ne-muted);margin-bottom:8px;">询问营业时间的对话。</p>
+  <table class="dialog-table">
+    <tr><td><span class="it" data-audio="u06-dialog-154">A: Scusi, a che ora apre la banca?</span></td><td class="zh">A: 请问，银行几点开门？</td></tr>
+    <tr><td><span class="it" data-audio="u06-phrase-168">B: La banca apre alle 8.30.</span></td><td class="zh">B: 银行8:30开门。</td></tr>
+    <tr><td><span class="it" data-audio="u06-phrase-733">A: E chiude a che ora?</span></td><td class="zh">A: 几点关门？</td></tr>
+    <tr><td><span class="it" data-audio="u06-dialog-594">B: Chiude alle 13.30 e poi riapre dalle 15 alle 16.</span></td><td class="zh">B: 13:30关门，然后15点到16点再开门。</td></tr>
+    <tr><td><span class="it" data-audio="u06-phrase-745">A: È aperta anche il sabato?</span></td><td class="zh">A: 周六也开门吗？</td></tr>
+    <tr><td><span class="it" data-audio="u06-dialog-977">B: No, la banca è chiusa il sabato e la domenica.</span></td><td class="zh">B: 不，银行周六和周日关门。</td></tr>
+    <tr><td><span class="it" data-audio="u06-vocab-266">A: Grazie.</span></td><td class="zh">A: 谢谢。</td></tr>
+  </table>
+</section>
+
+<!-- Vocabolario -->
+<section class="page-section" id="vocabolario">
+  <h2 class="vocab-heading">&#x1F4D6; Vocabolario · 词汇表</h2>
+
+  <h3>城市描述 (Descrivere una città)</h3>
+  <table class="vocab-table">
+    <tr><th>意大利语</th><th>词性</th><th>中文</th></tr>
+    <tr><td class="it" data-audio="u06-phrase-316">la città</td><td>s.f.</td><td>城市</td></tr>
+    <tr><td class="it" data-audio="u06-phrase-964">il paese</td><td>s.m.</td><td>城镇/国家</td></tr>
+    <tr><td class="it" data-audio="u06-phrase-277">il monumento</td><td>s.m.</td><td>纪念碑/景点</td></tr>
+    <tr><td class="it" data-audio="u06-phrase-088">il museo</td><td>s.m.</td><td>博物馆</td></tr>
+    <tr><td class="it" data-audio="u06-phrase-586">la chiesa</td><td>s.f.</td><td>教堂</td></tr>
+    <tr><td class="it" data-audio="u06-phrase-094">il teatro</td><td>s.m.</td><td>剧院</td></tr>
+    <tr><td class="it" data-audio="u06-phrase-198">il cinema</td><td>s.m.</td><td>电影院</td></tr>
+    <tr><td class="it" data-audio="u06-phrase-398">la piazza</td><td>s.f.</td><td>广场</td></tr>
+    <tr><td class="it" data-audio="u06-phrase-693">la via</td><td>s.f.</td><td>街道</td></tr>
+    <tr><td class="it" data-audio="u06-phrase-946">la strada</td><td>s.f.</td><td>街道</td></tr>
+    <tr><td class="it" data-audio="u06-phrase-145">il ponte</td><td>s.m.</td><td>桥</td></tr>
+    <tr><td class="it" data-audio="u06-phrase-983">il parco</td><td>s.m.</td><td>公园</td></tr>
+    <tr><td class="it" data-audio="u06-phrase-677">il giardino</td><td>s.m.</td><td>花园</td></tr>
+    <tr><td class="it" data-audio="u06-phrase-811">il palazzo</td><td>s.m.</td><td>宫殿/大楼</td></tr>
+    <tr><td class="it" data-audio="u06-phrase-797">la statua</td><td>s.f.</td><td>雕像</td></tr>
+    <tr><td class="it" data-audio="u06-vocab-659">l'arte</td><td>s.f.</td><td>艺术</td></tr>
+    <tr><td class="it" data-audio="u06-phrase-585">il turista</td><td>s.m.</td><td>游客</td></tr>
+    <tr><td class="it" data-audio="u06-phrase-637">il negozio</td><td>s.m.</td><td>商店</td></tr>
+  </table>
+
+  <h3>城市形容词 (Aggettivi per la città)</h3>
+  <table class="vocab-table">
+    <tr><th>意大利语</th><th>中文</th></tr>
+    <tr><td class="it" data-audio="u06-vocab-858">antico</td><td>古老的（阳）</td></tr>
+    <tr><td class="it" data-audio="u06-vocab-844">antica</td><td>古老的（阴）</td></tr>
+    <tr><td class="it" data-audio="u06-vocab-379">moderno</td><td>现代的（阳）</td></tr>
+    <tr><td class="it" data-audio="u06-vocab-365">moderna</td><td>现代的（阴）</td></tr>
+    <tr><td class="it" data-audio="u06-vocab-911">bello</td><td>美丽的（阳）</td></tr>
+    <tr><td class="it" data-audio="u06-vocab-897">bella</td><td>美丽的（阴）</td></tr>
+    <tr><td class="it" data-audio="u06-vocab-634">famoso</td><td>著名的（阳）</td></tr>
+    <tr><td class="it" data-audio="u06-vocab-620">famosa</td><td>著名的（阴）</td></tr>
+    <tr><td class="it" data-audio="u06-vocab-980">tranquillo</td><td>安静的（阳）</td></tr>
+    <tr><td class="it" data-audio="u06-vocab-966">tranquilla</td><td>安静的（阴）</td></tr>
+    <tr><td class="it" data-audio="u06-vocab-728">grande</td><td>大的</td></tr>
+    <tr><td class="it" data-audio="u06-vocab-710">piccolo</td><td>小的（阳）</td></tr>
+    <tr><td class="it" data-audio="u06-vocab-696">piccola</td><td>小的（阴）</td></tr>
+    <tr><td class="it" data-audio="u06-vocab-699">interessante</td><td>有趣的</td></tr>
+    <tr><td class="it" data-audio="u06-vocab-816">turistico</td><td>旅游的（阳）</td></tr>
+    <tr><td class="it" data-audio="u06-vocab-802">turistica</td><td>旅游的（阴）</td></tr>
+    <tr><td class="it" data-audio="u06-vocab-004">vicino</td><td>近的（阳）</td></tr>
+    <tr><td class="it" data-audio="u06-vocab-989">vicina</td><td>近的（阴）</td></tr>
+    <tr><td class="it" data-audio="u06-vocab-719">lontano</td><td>远的（阳）</td></tr>
+    <tr><td class="it" data-audio="u06-vocab-705">lontana</td><td>远的（阴）</td></tr>
+  </table>
+
+  <h3>问路 (Chiedere indicazioni)</h3>
+  <table class="vocab-table">
+    <tr><th>意大利语</th><th>中文</th></tr>
+    <tr><td class="it" data-audio="u06-phrase-436">Scusi, per la stazione?</td><td>请问，去火车站怎么走？</td></tr>
+    <tr><td class="it" data-audio="u06-phrase-012">Scusi, dov'è...?</td><td>请问...在哪里？</td></tr>
+    <tr><td class="it" data-audio="u06-phrase-364">Sa dov'è...?</td><td>您知道...在哪里吗？</td></tr>
+    <tr><td class="it" data-audio="u06-phrase-824">C'è un... qui vicino?</td><td>附近有...吗？（阳性）</td></tr>
+    <tr><td class="it" data-audio="u06-phrase-663">C'è una... qui vicino?</td><td>附近有...吗？（阴性）</td></tr>
+    <tr><td class="it" data-audio="u06-phrase-908">È lontano?</td><td>远吗？</td></tr>
+    <tr><td class="it" data-audio="u06-phrase-617">Quanto tempo ci vuole?</td><td>需要多少时间？</td></tr>
+    <tr><td class="it" data-audio="u06-phrase-496">Si può andare a piedi?</td><td>可以步行去吗？</td></tr>
+  </table>
+
+  <h3>指路 (Dare indicazioni)</h3>
+  <table class="vocab-table">
+    <tr><th>意大利语</th><th>中文</th></tr>
+    <tr><td class="it" data-audio="u06-phrase-829">Vada sempre dritto.</td><td>请一直往前走。</td></tr>
+    <tr><td class="it" data-audio="u06-phrase-658">Va' sempre dritto.</td><td>一直往前走。（非正式）</td></tr>
+    <tr><td class="it" data-audio="u06-phrase-478">Gira a destra / sinistra.</td><td>向右/左转。</td></tr>
+    <tr><td class="it" data-audio="u06-phrase-415">Attraversa la piazza.</td><td>穿过广场。</td></tr>
+    <tr><td class="it" data-audio="u06-phrase-172">Al primo incrocio...</td><td>在第一个十字路口...</td></tr>
+    <tr><td class="it" data-audio="u06-phrase-200">Al secondo incrocio...</td><td>在第二个十字路口...</td></tr>
+    <tr><td class="it" data-audio="u06-phrase-165">Al semaforo...</td><td>在红绿灯...</td></tr>
+    <tr><td class="it" data-audio="u06-phrase-827">È laggiù.</td><td>在那边。</td></tr>
+    <tr><td class="it" data-audio="u06-phrase-511">È di fronte a...</td><td>在...对面。</td></tr>
+    <tr><td class="it" data-audio="u06-phrase-397">È accanto a...</td><td>在...旁边。</td></tr>
+    <tr><td class="it" data-audio="u06-phrase-963">È all'angolo.</td><td>在拐角处。</td></tr>
+    <tr><td class="it" data-audio="u06-phrase-967">È vicino a...</td><td>在...附近。</td></tr>
+    <tr><td class="it" data-audio="u06-phrase-405">È lontano da...</td><td>离...远。</td></tr>
+  </table>
+
+  <h3>城市设施 (Servizi della città)</h3>
+  <table class="vocab-table">
+    <tr><th>意大利语</th><th>中文</th></tr>
+    <tr><td class="it" data-audio="u06-phrase-527">la stazione</td><td>火车站</td></tr>
+    <tr><td class="it" data-audio="u06-vocab-066">l'aeroporto</td><td>机场</td></tr>
+    <tr><td class="it" data-audio="u06-phrase-489">la fermata dell'autobus</td><td>公交车站</td></tr>
+    <tr><td class="it" data-audio="u06-phrase-380">la farmacia</td><td>药店</td></tr>
+    <tr><td class="it" data-audio="u06-vocab-500">l'ospedale</td><td>医院</td></tr>
+    <tr><td class="it" data-audio="u06-phrase-091">il supermercato</td><td>超市</td></tr>
+    <tr><td class="it" data-audio="u06-phrase-877">la banca</td><td>银行</td></tr>
+    <tr><td class="it" data-audio="u06-phrase-606">l'ufficio postale</td><td>邮局</td></tr>
+    <tr><td class="it" data-audio="u06-phrase-575">il parcheggio</td><td>停车场</td></tr>
+    <tr><td class="it" data-audio="u06-phrase-235">la biblioteca</td><td>图书馆</td></tr>
+    <tr><td class="it" data-audio="u06-phrase-552">la scuola</td><td>学校</td></tr>
+    <tr><td class="it" data-audio="u06-phrase-005">l'ufficio del turismo</td><td>旅游局</td></tr>
+    <tr><td class="it" data-audio="u06-phrase-574">il municipio</td><td>市政厅</td></tr>
+  </table>
+
+  <h3>开放时间 (Orari di apertura)</h3>
+  <table class="vocab-table">
+    <tr><th>意大利语</th><th>中文</th></tr>
+    <tr><td class="it" data-audio="u06-phrase-938">A che ora apre...?</td><td>...几点开门？</td></tr>
+    <tr><td class="it" data-audio="u06-phrase-507">A che ora chiude...?</td><td>...几点关门？</td></tr>
+    <tr><td class="it" data-audio="u06-phrase-610">È aperto?</td><td>开门了吗？（阳）</td></tr>
+    <tr><td class="it" data-audio="u06-phrase-176">È aperta?</td><td>开门了吗？（阴）</td></tr>
+    <tr><td class="it" data-audio="u06-phrase-568">È chiuso?</td><td>关门了吗？（阳）</td></tr>
+    <tr><td class="it" data-audio="u06-phrase-134">È chiusa?</td><td>关门了吗？（阴）</td></tr>
+    <tr><td class="it" data-audio="u06-phrase-054">È aperto dalle... alle...</td><td>从...点到...点开门。</td></tr>
+    <tr><td class="it" data-audio="u06-phrase-759">è chiuso il lunedì</td><td>周一关门</td></tr>
+    <tr><td class="it" data-audio="u06-phrase-592">è chiuso la domenica</td><td>周日关门</td></tr>
+    <tr><td class="it" data-audio="u06-phrase-025">la pausa pranzo</td><td>午餐休息时间</td></tr>
+    <tr><td class="it" data-audio="u06-phrase-130">orario continuato</td><td>连续营业时间（无午休）</td></tr>
+  </table>
+
+  <h3>表达遗憾和感谢</h3>
+  <table class="vocab-table">
+    <tr><th>意大利语</th><th>中文</th></tr>
+    <tr><td class="it" data-audio="u06-phrase-085">Che peccato!</td><td>真可惜！</td></tr>
+    <tr><td class="it" data-audio="u06-phrase-440">Mi dispiace.</td><td>对不起/很遗憾。</td></tr>
+    <tr><td class="it" data-audio="u06-phrase-076">Scusi tanto.</td><td>非常抱歉。（正式）</td></tr>
+    <tr><td class="it" data-audio="u06-phrase-586">La ringrazio molto.</td><td>非常感谢您。（正式）</td></tr>
+    <tr><td class="it" data-audio="u06-phrase-994">Grazie mille.</td><td>非常感谢。</td></tr>
+    <tr><td class="it" data-audio="u06-phrase-512">Non c'è di che.</td><td>不客气。</td></tr>
+    <tr><td class="it" data-audio="u06-phrase-930">Di niente.</td><td>没什么。</td></tr>
+    <tr><td class="it" data-audio="u06-phrase-698">Prego, si figuri.</td><td>请别客气。（正式）</td></tr>
+  </table>
+</section>
+
+<!-- Grammatica -->
+<section class="page-section" id="grammatica">
+  <h2>&#x1F4DA; Grammatica · 语法点</h2>
+
+  <!-- 1. Aggettivi -->
+  <h3>1. 形容词 (Aggettivi) — 性与数变化 · p.78</h3>
+  <div class="grammar-box">
+    <p style="font-size:14px;color:var(--ne-muted);margin-bottom:8px;">形容词必须与所修饰的名词保持性数一致。</p>
+    <table>
+      <tr><th>类型</th><th>单数</th><th>复数</th><th>示例</th></tr>
+      <tr><td>-o / -a</td><td>-o (m.) / -a (f.)</td><td>-i (m.) / -e (f.)</td><td><span class="it" data-audio="u06-vocab-634">famoso</span> / <span class="it" data-audio="u06-vocab-620">famosa</span> / <span class="it" data-audio="u06-vocab-628">famosi</span> / <span class="it" data-audio="u06-vocab-624">famose</span></td></tr>
+      <tr><td>-e</td><td>-e (m./f.)</td><td>-i (m./f.)</td><td><span class="it" data-audio="u06-vocab-699">interessante</span> / <span class="it" data-audio="u06-vocab-703">interessanti</span></td></tr>
+      <tr><td>-co / -ca</td><td>-co (m.) / -ca (f.)</td><td>-chi (m.) / -che (f.)</td><td><span class="it" data-audio="u06-vocab-015">pubblico</span> / <span class="it" data-audio="u06-vocab-001">pubblica</span> / <span class="it" data-audio="u06-vocab-009">pubblici</span> / <span class="it" data-audio="u06-vocab-319">pubbliche</span></td></tr>
+    </table>
+    <p style="font-weight:600;margin:12px 0 6px;">形容词位置:</p>
+    <table>
+      <tr><td>通常位于名词后面</td><td><span class="it" data-audio="u06-phrase-934">una città tranquilla</span></td></tr>
+      <tr><td>少数位于名词前面</td><td><span class="it" data-audio="u06-phrase-490">una <strong>bella</strong> città</span></td></tr>
+      <tr><td>多个形容词</td><td><span class="it" data-audio="u06-dialog-468">una città <strong>antica e molto bella</strong></span></td></tr>
+    </table>
   </div>
-<div class="lesson-page">
-    <div class="lesson-header">
-      <div class="breadcrumb">
-        <a href="../index.html">总导航</a> / <a href="index.html">Nuovo Espresso Plus 1</a> / <span>Unità 9</span>
-      </div>
-      <h1>🇮🇹 Unità 6 — Tanti auguri!</h1>
-      <p style="color:var(--text-secondary);margin-top:0.5rem;">
-        学习目标：日常作息 · 工作时间 · 节日祝福 · 反身动词 · fare 固定搭配
-      </p>
-      <div class="progress-bar"><div class="fill" style="width:0%"></div></div>
-    </div>
 
-    <!-- ===== VOCABOLARIO ===== -->
-    <div class="section">
-      <div class="section-header" onclick="toggleSection(this)">
-        <h2>📚 Vocabolario — 核心词汇</h2>
-        <span class="toggle-icon">▼</span>
-      </div>
-      <div class="section-body">
-        <div class="vocab-grid">
-          <div class="vocab-item"><span class="italian speak" data-audio="u06-vocab-001">svegliarsi</span><span class="chinese">醒来</span><button class="play-btn" data-audio="u06-vocab-001">🔊</button></div>
-          <div class="vocab-item"><span class="italian speak" data-audio="u06-vocab-002">alzarsi</span><span class="chinese">起床</span><button class="play-btn" data-audio="u06-vocab-002">🔊</button></div>
-          <div class="vocab-item"><span class="italian speak" data-audio="u06-vocab-003">lavarsi</span><span class="chinese">洗漱</span><button class="play-btn" data-audio="u06-vocab-003">🔊</button></div>
-          <div class="vocab-item"><span class="italian speak" data-audio="u06-vocab-004">vestirsi</span><span class="chinese">穿衣服</span><button class="play-btn" data-audio="u06-vocab-004">🔊</button></div>
-          <div class="vocab-item"><span class="italian speak" data-audio="u06-vocab-005">la colazione</span><span class="chinese">早餐</span><button class="play-btn" data-audio="u06-vocab-005">🔊</button></div>
-          <div class="vocab-item"><span class="italian speak" data-audio="u06-vocab-006">l'ufficio</span><span class="chinese">办公室</span><button class="play-btn" data-audio="u06-vocab-006">🔊</button></div>
-          <div class="vocab-item"><span class="italian speak" data-audio="u06-vocab-007">la festa</span><span class="chinese">节日/聚会</span><button class="play-btn" data-audio="u06-vocab-007">🔊</button></div>
-          <div class="vocab-item"><span class="italian speak" data-audio="u06-vocab-008">gli auguri</span><span class="chinese">祝福</span><button class="play-btn" data-audio="u06-vocab-008">🔊</button></div>
-          <div class="vocab-item"><span class="italian speak" data-audio="u06-vocab-009">la casa</span><span class="chinese">家/房子</span><button class="play-btn" data-audio="u06-vocab-009">🔊</button></div>
-          <div class="vocab-item"><span class="italian speak" data-audio="u06-vocab-010">la famiglia</span><span class="chinese">家庭</span><button class="play-btn" data-audio="u06-vocab-010">🔊</button></div>
-          <div class="vocab-item"><span class="italian speak" data-audio="u06-vocab-011">il compleanno</span><span class="chinese">生日</span><button class="play-btn" data-audio="u06-vocab-011">🔊</button></div>
-          <div class="vocab-item"><span class="italian speak" data-audio="u06-vocab-012">il regalo</span><span class="chinese">礼物</span><button class="play-btn" data-audio="u06-vocab-012">🔊</button></div>
-          <div class="vocab-item"><span class="italian speak" data-audio="u06-vocab-013">lavorare</span><span class="chinese">工作</span><button class="play-btn" data-audio="u06-vocab-013">🔊</button></div>
-          <div class="vocab-item"><span class="italian speak" data-audio="u06-vocab-014">studiare</span><span class="chinese">学习</span><button class="play-btn" data-audio="u06-vocab-014">🔊</button></div>
-          <div class="vocab-item"><span class="italian speak" data-audio="u06-vocab-015">la sera</span><span class="chinese">晚上</span><button class="play-btn" data-audio="u06-vocab-015">🔊</button></div>
-          <div class="vocab-item"><span class="italian speak" data-audio="u06-vocab-016">la mattina</span><span class="chinese">早上</span><button class="play-btn" data-audio="u06-vocab-016">🔊</button></div>
-          <div class="vocab-item"><span class="italian speak" data-audio="u06-vocab-017">il pomeriggio</span><span class="chinese">下午</span><button class="play-btn" data-audio="u06-vocab-017">🔊</button></div>
-          <div class="vocab-item"><span class="italian speak" data-audio="u06-vocab-018">la cena</span><span class="chinese">晚餐</span><button class="play-btn" data-audio="u06-vocab-018">🔊</button></div>
-          <div class="vocab-item"><span class="italian speak" data-audio="u06-vocab-019">il pranzo</span><span class="chinese">午餐</span><button class="play-btn" data-audio="u06-vocab-019">🔊</button></div>
-          <div class="vocab-item"><span class="italian speak" data-audio="u06-vocab-020">la notte</span><span class="chinese">夜晚</span><button class="play-btn" data-audio="u06-vocab-020">🔊</button></div>
-        </div>
-      </div>
-    </div>
+  <!-- 2. questo / quello -->
+  <h3>2. 指示形容词 (Aggettivi dimostrativi) — questo, quello</h3>
+  <div class="grammar-box">
+    <table>
+      <tr><th></th><th>阳性单数</th><th>阴性单数</th><th>阳性复数</th><th>阴性复数</th></tr>
+      <tr><td><span class="verb">questo</span>（这个）</td><td>questo libro</td><td>questa città</td><td>questi libri</td><td>queste città</td></tr>
+      <tr><td><span class="verb">quello</span>（那个）</td><td>quel / quell' / quello</td><td>quella / quell'</td><td>quei / quegli</td><td>quelle</td></tr>
+    </table>
+    <p style="font-weight:600;margin:12px 0 6px;">quello 的详细形式:</p>
+    <table>
+      <tr><th>位置</th><th>定冠词</th><th>quello的形式</th><th>示例</th></tr>
+      <tr><td>辅音前</td><td>il</td><td><span class="verb">quel</span></td><td><span class="it" data-audio="u06-phrase-849">quel libro</span></td></tr>
+      <tr><td>s+辅音/gn/ps/z前</td><td>lo</td><td><span class="verb">quello</span></td><td><span class="it" data-audio="u06-phrase-139">quello studente</span></td></tr>
+      <tr><td>元音前</td><td>l'</td><td><span class="verb">quell'</span></td><td><span class="it" data-audio="u06-vocab-216">quell'amico</span></td></tr>
+      <tr><td>复数辅音前</td><td>i</td><td><span class="verb">quei</span></td><td><span class="it" data-audio="u06-phrase-624">quei libri</span></td></tr>
+      <tr><td>复数s+辅音/元音前</td><td>gli</td><td><span class="verb">quegli</span></td><td><span class="it" data-audio="u06-phrase-408">quegli studenti</span></td></tr>
+      <tr><td>复数阴性</td><td>le</td><td><span class="verb">quelle</span></td><td><span class="it" data-audio="u06-phrase-042">quelle città</span></td></tr>
+    </table>
+  </div>
 
-    <!-- ===== DIALOGHI ===== -->
-    <div class="section">
-      <div class="section-header" onclick="toggleSection(this)">
-        <h2>💬 Dialoghi — 情景对话</h2>
-        <span class="toggle-icon">▼</span>
-      </div>
-      <div class="section-body">
-        <h4 style="margin-bottom:0.5rem;">Dialogo 1: Una giornata tipo</h4>
-        <div class="dialogue" id="dialogo1">
-          <div class="line">
-            <span class="speaker">Marco:</span>
-            <div class="text"><span class="ita speak" data-audio="u06-dialog-001">A che ora ti svegli di solito?</span><div class="translation">你通常几点醒来？</div></div>
-          </div>
-          <div class="line">
-            <span class="speaker">Laura:</span>
-            <div class="text"><span class="ita speak" data-audio="u06-dialog-002">Mi sveglio alle sette e mi alzo subito.</span><div class="translation">我七点醒来然后马上起床。</div></div>
-          </div>
-          <div class="line">
-            <span class="speaker">Marco:</span>
-            <div class="text"><span class="ita speak" data-audio="u06-dialog-003">E poi cosa fai?</span><div class="translation">然后你做什么？</div></div>
-          </div>
-          <div class="line">
-            <span class="speaker">Laura:</span>
-            <div class="text"><span class="ita speak" data-audio="u06-dialog-004">Mi lavo, faccio colazione e vado al lavoro. Comincio alle nove.</span><div class="translation">我洗漱、吃早餐然后去上班。我九点开始工作。</div></div>
-          </div>
-          <div class="line">
-            <span class="speaker">Marco:</span>
-            <div class="text"><span class="ita speak" data-audio="u06-dialog-005">A che ora finisci?</span><div class="translation">你几点下班？</div></div>
-          </div>
-          <div class="line">
-            <span class="speaker">Laura:</span>
-            <div class="text"><span class="ita speak" data-audio="u06-dialog-006">Finisco alle sei di sera.</span><div class="translation">我晚上六点下班。</div></div>
-          </div>
-          <button class="check-btn" onclick="NEAudio.playAll(this.closest('.dialogue'))">🔊 播放全部对话</button>
-        </div>
+  <!-- 3. conoscere -->
+  <h3>3. 动词 conoscere（认识/了解）— 现在时</h3>
+  <div class="grammar-box">
+    <table>
+      <tr><th>人称</th><th>变位</th></tr>
+      <tr><td>io</td><td><span class="verb" data-audio="u06-vocab-931">conosco</span></td></tr>
+      <tr><td>tu</td><td><span class="verb" data-audio="u06-vocab-925">conosci</span></td></tr>
+      <tr><td>lui/lei/Lei</td><td><span class="verb" data-audio="u06-vocab-921">conosce</span></td></tr>
+      <tr><td>noi</td><td><span class="verb" data-audio="u06-vocab-243">conosciamo</span></td></tr>
+      <tr><td>voi</td><td><span class="verb" data-audio="u06-vocab-706">conoscete</span></td></tr>
+      <tr><td>loro</td><td><span class="verb" data-audio="u06-vocab-150">conoscono</span></td></tr>
+    </table>
+    <p style="font-weight:600;margin:12px 0 6px;">例句:</p>
+    <table>
+      <tr><td><span class="it" data-audio="u06-phrase-626">Conosci Padova?</span></td><td>你了解帕多瓦吗？</td></tr>
+      <tr><td><span class="it" data-audio="u06-phrase-534">Conosco una buona pizzeria.</span></td><td>我知道一家好披萨店。</td></tr>
+      <tr><td><span class="it" data-audio="u06-phrase-465">Non conosco quella persona.</span></td><td>我不认识那个人。</td></tr>
+      <tr><td><span class="it" data-audio="u06-phrase-518">Conosciamo Firenze.</span></td><td>我们了解佛罗伦萨。</td></tr>
+    </table>
+  </div>
 
-        <h4 style="margin:1.5rem 0 0.5rem;">Dialogo 2: Buon compleanno!</h4>
-        <div class="dialogue" id="dialogo2">
-          <div class="line">
-            <span class="speaker">Paolo:</span>
-            <div class="text"><span class="ita speak" data-audio="u06-dialog-007">Buon compleanno, Anna! Tanti auguri!</span><div class="translation">生日快乐，安娜！衷心祝福！</div></div>
-          </div>
-          <div class="line">
-            <span class="speaker">Anna:</span>
-            <div class="text"><span class="ita speak" data-audio="u06-dialog-008">Grazie mille, Paolo! Sei molto gentile.</span><div class="translation">非常感谢，保罗！你真好。</div></div>
-          </div>
-          <div class="line">
-            <span class="speaker">Paolo:</span>
-            <div class="text"><span class="ita speak" data-audio="u06-dialog-009">Questo è per te. Spero ti piaccia.</span><div class="translation">这是送给你的。希望你喜欢。</div></div>
-          </div>
-          <div class="line">
-            <span class="speaker">Anna:</span>
-            <div class="text"><span class="ita speak" data-audio="u06-dialog-010">Che bello! Un libro di ricette italiane. Grazie di cuore!</span><div class="translation">太好了！一本意大利食谱书。衷心感谢！</div></div>
-          </div>
-          <button class="check-btn" onclick="NEAudio.playAll(this.closest('.dialogue'))">🔊 播放全部对话</button>
-        </div>
-
-        <h4 style="margin:1.5rem 0 0.5rem;">Dialogo 3: Dopo il lavoro</h4>
-        <div class="dialogue" id="dialogo3">
-          <div class="line">
-            <span class="speaker">Giulia:</span>
-            <div class="text"><span class="ita speak" data-audio="u06-dialog-011">Ciao Marco! Cosa fai stasera?</span><div class="translation">嗨马克！今晚你做什么？</div></div>
-          </div>
-          <div class="line">
-            <span class="speaker">Marco:</span>
-            <div class="text"><span class="ita speak" data-audio="u06-dialog-012">Stasera vado in palestra. Di solito faccio sport dopo il lavoro.</span><div class="translation">今晚我去健身房。我通常下班后做运动。</div></div>
-          </div>
-          <div class="line">
-            <span class="speaker">Giulia:</span>
-            <div class="text"><span class="ita speak" data-audio="u06-dialog-013">Anch'io! Andiamo insieme domani?</span><div class="translation">我也是！明天一起去？</div></div>
-          </div>
-          <div class="line">
-            <span class="speaker">Marco:</span>
-            <div class="text"><span class="ita speak" data-audio="u06-dialog-014">Buona idea! Ci vediamo domani alle sette.</span><div class="translation">好主意！明天七点见。</div></div>
-          </div>
-          <button class="check-btn" onclick="NEAudio.playAll(this.closest('.dialogue'))">🔊 播放全部对话</button>
-        </div>
-      </div>
-    </div>
-
-    <!-- ===== GRAMMATICA ===== -->
-    <div class="section">
-      <div class="section-header" onclick="toggleSection(this)">
-        <h2>📐 Grammatica — 语法详解</h2>
-        <span class="toggle-icon">▼</span>
-      </div>
-      <div class="section-body">
-        <div class="grammar-box">
-          <h4>1. 反身动词 (Verbi riflessivi)</h4>
-          <p>反身动词表示动作回到主语自身。变位时需要加入反身代词。</p>
-          <table>
-            <tr><th>人称</th><th>反身代词</th><th>svegliarsi</th><th>中文</th></tr>
-            <tr><td>io</td><td>mi</td><td>mi sveglio</td><td>我醒来</td></tr>
-            <tr><td>tu</td><td>ti</td><td>ti svegli</td><td>你醒来</td></tr>
-            <tr><td>lui/lei/Lei</td><td>si</td><td>si sveglia</td><td>他/她/您醒来</td></tr>
-            <tr><td>noi</td><td>ci</td><td>ci svegliamo</td><td>我们醒来</td></tr>
-            <tr><td>voi</td><td>vi</td><td>vi svegliate</td><td>你们醒来</td></tr>
-            <tr><td>loro</td><td>si</td><td>si svegliano</td><td>他们醒来</td></tr>
-          </table>
-          <p class="example">📌 <strong>常见反身动词：</strong></p>
-          <ul style="padding-left:1.5rem;line-height:1.8;">
-            <li>alzarsi 起床 — Mi alzo alle sette.</li>
-            <li>lavarsi 洗漱 — Ti lavi i denti?</li>
-            <li>vestirsi 穿衣 — Si veste in fretta.</li>
-            <li>chiamarsi 名叫 — Come si chiama?</li>
-            <li>sentirsi 感觉 — Come ti senti?</li>
-          </ul>
-        </div>
-
-        <div class="grammar-box">
-          <h4>2. 反身动词的否定和动词结构</h4>
-          <table>
-            <tr><th>结构</th><th>例子</th><th>中文</th></tr>
-            <tr><td>否定</td><td>Non mi sveglio tardi.</td><td>我不晚起。</td></tr>
-            <tr><td>情态动词+反身</td><td>Devo alzarmi presto.</td><td>我必须早起。(代词在不定式后)</td></tr>
-            <tr><td>也可以说</td><td>Mi devo alzare presto.</td><td>代词也可以在动词前</td></tr>
-          </table>
-          <p class="example">📌 Non ti lavi le mani? (你不洗手吗？)<br>
-          Voglio vestirmi. / Mi voglio vestire. (我想穿衣服。)</p>
-        </div>
-
-        <div class="grammar-box">
-          <h4>3. Fare + 名词的固定搭配</h4>
-          <table>
-            <tr><th>搭配</th><th>中文</th><th>例句</th></tr>
-            <tr><td>fare colazione</td><td>吃早餐</td><td>Faccio colazione alle 7.</td></tr>
-            <tr><td>fare pranzo</td><td>吃午餐</td><td>Facciamo pranzo insieme.</td></tr>
-            <tr><td>fare cena</td><td>吃晚餐</td><td>Stasera facciamo cena fuori.</td></tr>
-            <tr><td>fare sport</td><td>做运动</td><td>Faccio sport ogni giorno.</td></tr>
-            <tr><td>fare una passeggiata</td><td>散步</td><td>Facciamo una passeggiata?</td></tr>
-            <tr><td>fare la spesa</td><td>买菜/购物</td><td>Oggi faccio la spesa.</td></tr>
-            <tr><td>fare una domanda</td><td>问一个问题</td><td>Posso fare una domanda?</td></tr>
-            <tr><td>fare il bagno</td><td>洗澡/游泳</td><td>Faccio il bagno la sera.</td></tr>
-            <tr><td>fare la doccia</td><td>淋浴</td><td>Faccio la doccia calda.</td></tr>
-            <tr><td>fare foto</td><td>拍照</td><td>Faccio molte foto in vacanza.</td></tr>
-          </table>
-        </div>
-
-        <div class="grammar-box">
-          <h4>4. 时间表达 — 从几点到几点</h4>
-          <table>
-            <tr><th>结构</th><th>例子</th><th>中文</th></tr>
-            <tr><td>da... a...</td><td>Lavoro dalle 9 alle 18.</td><td>我从9点工作到18点。</td></tr>
-            <tr><td>da... fino a...</td><td>Dormo da mezzanotte fino alle 7.</td><td>我从半夜睡到7点。</td></tr>
-            <tr><td>dalle... alle...</td><td>L'ufficio è aperto dalle 8 alle 17.</td><td>办公室从8点到17点开放。</td></tr>
-          </table>
-          <p class="example">📌 Studio italiano da gennaio. (我从一月份开始学意大利语。)<br>
-          Il negozio è aperto dal lunedì al sabato. (商店周一到周六营业。)</p>
-        </div>
-
-        <div class="grammar-box">
-          <h4>5. 节日和祝福表达</h4>
-          <table>
-            <tr><th>意大利语</th><th>中文</th></tr>
-            <tr><td>Buon compleanno!</td><td>生日快乐！</td></tr>
-            <tr><td>Buon Natale!</td><td>圣诞快乐！</td></tr>
-            <tr><td>Felice Anno Nuovo!</td><td>新年快乐！</td></tr>
-            <tr><td>Buona Pasqua!</td><td>复活节快乐！</td></tr>
-            <tr><td>Auguri!</td><td>祝福你！(通用)</td></tr>
-            <tr><td>Tanti auguri!</td><td>衷心祝福！</td></tr>
-            <tr><td>In bocca al lupo!</td><td>祝你成功！(好运)</td></tr>
-            <tr><td>Salute!</td><td>干杯/祝你健康</td></tr>
-          </table>
-          <p class="example">📌 回答 "In bocca al lupo!" → "Crepi!" 或 "Grazie!"</p>
-        </div>
-      </div>
-    </div>
-
-    <!-- ===== ESERCIZI ===== -->
-    <div class="section">
-      <div class="section-header" onclick="toggleSection(this)">
-        <h2>✏️ Esercizi — 交互练习</h2>
-        <span class="toggle-icon">▼</span>
-      </div>
-      <div class="section-body">
-        <p style="margin-bottom:1rem;">得分: <strong id="quiz-score">0/0</strong></p>
-
-        <div class="exercise" data-type="multiple" data-correct="mi sveglio">
-          <h4>Esercizio 1: 反身动词变位</h4>
-          <div class="question">Io _____ alle sette.</div>
-          <div class="options">
-            <label><input type="radio" name="q1" value="ti svegli"> ti svegli</label>
-            <label><input type="radio" name="q1" value="mi sveglio"> mi sveglio</label>
-            <label><input type="radio" name="q1" value="si sveglia"> si sveglia</label>
-          </div>
-          <button class="check-btn">检查答案</button>
-          <div class="feedback"></div>
-        </div>
-
-        <div class="exercise" data-type="multiple" data-correct="si alza">
-          <h4>Esercizio 2: 第三人称反身动词</h4>
-          <div class="question">Lui _____ tardi la domenica.</div>
-          <div class="options">
-            <label><input type="radio" name="q2" value="mi alzo"> mi alzo</label>
-            <label><input type="radio" name="q2" value="ti alzi"> ti alzi</label>
-            <label><input type="radio" name="q2" value="si alza"> si alza</label>
-          </div>
-          <button class="check-btn">检查答案</button>
-          <div class="feedback"></div>
-        </div>
-
-        <div class="exercise" data-type="multiple" data-correct="faccio colazione">
-          <h4>Esercizio 3: fare 固定搭配</h4>
-          <div class="question">La mattina _____ alle 7:30.</div>
-          <div class="options">
-            <label><input type="radio" name="q3" value="faccio colazione"> faccio colazione</label>
-            <label><input type="radio" name="q3" value="faccio il bagno"> faccio il bagno</label>
-            <label><input type="radio" name="q3" value="faccio la spesa"> faccio la spesa</label>
-          </div>
-          <button class="check-btn">检查答案</button>
-          <div class="feedback"></div>
-        </div>
-
-        <div class="exercise" data-type="multiple" data-correct="Buon compleanno">
-          <h4>Esercizio 4: 生日祝福</h4>
-          <div class="question">朋友过生日，你应该说：</div>
-          <div class="options">
-            <label><input type="radio" name="q4" value="Buon appetito"> Buon appetito</label>
-            <label><input type="radio" name="q4" value="Buon compleanno"> Buon compleanno</label>
-            <label><input type="radio" name="q4" value="Buon viaggio"> Buon viaggio</label>
-          </div>
-          <button class="check-btn">检查答案</button>
-          <div class="feedback"></div>
-        </div>
-
-        <div class="exercise" data-type="multiple" data-correct="alle 8 alle 17">
-          <h4>Esercizio 5: 时间表达</h4>
-          <div class="question">"Lavoro _____." (从8点到17点)</div>
-          <div class="options">
-            <label><input type="radio" name="q5" value="dalle 8 alle 17"> dalle 8 alle 17</label>
-            <label><input type="radio" name="q5" value="dalle 8 a 17"> dalle 8 a 17</label>
-            <label><input type="radio" name="q5" value="da 8 a 17"> da 8 a 17</label>
-          </div>
-          <button class="check-btn">检查答案</button>
-          <div class="feedback"></div>
-        </div>
-
-        <div class="exercise" data-type="fill">
-          <h4>Esercizio 6: 填空 — 日常作息</h4>
-          <div class="question">
-            La mattina <input type="text" class="fill-input" data-answer="mi" placeholder="?"> sveglio alle 7.
-            Poi <input type="text" class="fill-input" data-answer="mi" placeholder="?"> alzo e <input type="text" class="fill-input" data-answer="faccio" placeholder="?"> colazione.
-            Vado <input type="text" class="fill-input" data-answer="al" placeholder="?"> lavoro alle 9.
-          </div>
-          <button class="check-btn">检查答案</button>
-          <div class="feedback"></div>
-        </div>
-      </div>
-    </div>
-
-    <!-- ===== FLASHCARDS ===== -->
-    <div class="section">
-      <div class="section-header" onclick="toggleSection(this)">
-        <h2>🃏 Flashcard — 单词卡片</h2>
-        <span class="toggle-icon">▼</span>
-      </div>
-      <div class="section-body">
-        <div id="flashcard-deck"></div>
-        <script>
-          const deck = new FlashCardDeck([
-            { front: 'svegliarsi', back: '醒来', example: 'Mi sveglio alle 7.' },
-            { front: 'alzarsi', back: '起床', example: 'Mi alzo subito.' },
-            { front: 'lavarsi', back: '洗漱', example: 'Mi lavo i denti.' },
-            { front: 'vestirsi', back: '穿衣', example: 'Mi vesto in fretta.' },
-            { front: 'fare colazione', back: '吃早餐', example: 'Faccio colazione al bar.' },
-            { front: 'fare sport', back: '做运动', example: 'Faccio sport ogni giorno.' },
-            { front: 'la festa', back: '节日 / 聚会', example: 'Oggi è festa.' },
-            { front: 'gli auguri', back: '祝福', example: 'Tanti auguri!' },
-            { front: 'il compleanno', back: '生日', example: 'Buon compleanno!' },
-            { front: 'il regalo', back: '礼物', example: 'Ho un regalo per te.' },
-          ]);
-          document.addEventListener('DOMContentLoaded', () => deck.render('flashcard-deck'));
-        </script>
-      </div>
-    </div>
-
-    <!-- ===== RIEPILOGO ===== -->
-    <div class="section">
-      <div class="section-header" onclick="toggleSection(this)">
-        <h2>📝 Riepilogo — 本单元总结</h2>
-        <span class="toggle-icon">▼</span>
-      </div>
-      <div class="section-body">
-        <p>✅ 在本单元中，你学到了：</p>
-        <ul style="margin:1rem 0;padding-left:1.5rem;line-height:2;">
-          <li>日常作息相关词汇</li>
-          <li>反身动词的变位：<strong>svegliarsi, alzarsi, lavarsi, vestirsi</strong></li>
-          <li>反身动词与情态动词的搭配</li>
-          <li><strong>Fare</strong> 的固定搭配：<strong>fare colazione, fare sport, fare la spesa</strong></li>
-          <li>时间表达：<strong>da... a..., dalle... alle...</strong></li>
-          <li>节日祝福：<strong>Buon compleanno, Tanti auguri</strong></li>
-        </ul>
-        <p style="text-align:center;margin-top:1.5rem;">
-          <a href="unit10.html" class="check-btn" style="text-decoration:none;display:inline-block;">继续 → Unità 10: La famiglia</a>
-        </p>
-      </div>
+  <!-- 4. sapere -->
+  <h3>4. 动词 sapere（知道）— 现在时</h3>
+  <div class="grammar-box">
+    <table>
+      <tr><th>人称</th><th>变位</th></tr>
+      <tr><td>io</td><td><span class="verb" data-audio="u06-vocab-680">so</span></td></tr>
+      <tr><td>tu</td><td><span class="verb" data-audio="u06-vocab-741">sai</span></td></tr>
+      <tr><td>lui/lei/Lei</td><td><span class="verb" data-audio="u06-vocab-666">sa</span></td></tr>
+      <tr><td>noi</td><td><span class="verb" data-audio="u06-vocab-061">sappiamo</span></td></tr>
+      <tr><td>voi</td><td><span class="verb" data-audio="u06-vocab-013">sapete</span></td></tr>
+      <tr><td>loro</td><td><span class="verb" data-audio="u06-vocab-187">sanno</span></td></tr>
+    </table>
+    <p style="font-weight:600;margin:12px 0 6px;">例句:</p>
+    <table>
+      <tr><td><span class="it" data-audio="u06-phrase-895">Sa dov'è la stazione?</span></td><td>您知道车站在哪里吗？</td></tr>
+      <tr><td><span class="it" data-audio="u06-phrase-081">So parlare italiano.</span></td><td>我会说意大利语。</td></tr>
+      <tr><td><span class="it" data-audio="u06-phrase-469">Non so dov'è.</span></td><td>我不知道它在哪。</td></tr>
+      <tr><td><span class="it" data-audio="u06-phrase-402">Sai che ore sono?</span></td><td>你知道几点了吗？</td></tr>
+    </table>
+    <div style="background:#fff3cd;border:1px solid #ffc107;border-radius:6px;padding:10px 14px;margin-top:12px;font-size:13px;">
+      <strong>&#x26A0;&#xFE0F; conoscere vs. sapere</strong>:<br>
+      <strong>conoscere</strong> 表示"认识/了解某人或某地"；<strong>sapere</strong> 表示"知道事实/信息"或"会做某事"。
     </div>
   </div>
 
-  
+  <!-- 5. dovere -->
+  <h3>5. 动词 dovere（必须/应该）— 现在时</h3>
+  <div class="grammar-box">
+    <table>
+      <tr><th>人称</th><th>变位</th></tr>
+      <tr><td>io</td><td><span class="verb" data-audio="u06-vocab-014">devo</span></td></tr>
+      <tr><td>tu</td><td><span class="verb" data-audio="u06-vocab-008">devi</span></td></tr>
+      <tr><td>lui/lei/Lei</td><td><span class="verb" data-audio="u06-vocab-004">deve</span></td></tr>
+      <tr><td>noi</td><td><span class="verb" data-audio="u06-vocab-545">dobbiamo</span></td></tr>
+      <tr><td>voi</td><td><span class="verb" data-audio="u06-vocab-042">dovete</span></td></tr>
+      <tr><td>loro</td><td><span class="verb" data-audio="u06-vocab-031">devono</span></td></tr>
+    </table>
+    <p style="font-weight:600;margin:12px 0 6px;">例句:</p>
+    <table>
+      <tr><td><span class="it" data-audio="u06-phrase-046">Devo andare alla stazione.</span></td><td>我必须去车站。</td></tr>
+      <tr><td><span class="it" data-audio="u06-phrase-792">Devi girare a sinistra.</span></td><td>你必须左转。</td></tr>
+      <tr><td><span class="it" data-audio="u06-phrase-872">Deve attraversare la piazza.</span></td><td>您需要穿过广场。</td></tr>
+      <tr><td><span class="it" data-audio="u06-phrase-198">Dobbiamo prenotare.</span></td><td>我们必须预订。</td></tr>
+    </table>
+  </div>
 
-    <div class="nav-buttons">
-      <a class="prev" href="unita-5.html">← 上一单元</a>
-      <a class="home" href="index.html">📚 返回第一册</a>
-      <a href="unita-7.html">下一单元 →</a>
-    </div>
+  <!-- 6. Preposizioni di e su -->
+  <h3>6. 介词 di 和 su — 缩合形式</h3>
+  <div class="grammar-box">
+    <table>
+      <tr><th>介词</th><th>il</th><th>lo</th><th>l'</th><th>la</th><th>i</th><th>gli</th><th>le</th></tr>
+      <tr><td><span class="verb">di</span></td><td>del</td><td>dello</td><td>dell'</td><td>della</td><td>dei</td><td>degli</td><td>delle</td></tr>
+      <tr><td><span class="verb">su</span></td><td>sul</td><td>sullo</td><td>sull'</td><td>sulla</td><td>sui</td><td>sugli</td><td>sulle</td></tr>
+    </table>
+    <p style="font-weight:600;margin:12px 0 6px;">例句:</p>
+    <table>
+      <tr><td><span class="it" data-audio="u06-phrase-944">Il libro del professore. (di + il)</span></td><td>教授的书（所属）</td></tr>
+      <tr><td><span class="it" data-audio="u06-phrase-620">Un po' di pane. (di)</span></td><td>一些面包（部分）</td></tr>
+      <tr><td><span class="it" data-audio="u06-phrase-205">Sul tavolo c'è un libro. (su + il)</span></td><td>桌子上有一本书。（在...上面）</td></tr>
+      <tr><td><span class="it" data-audio="u06-phrase-189">La ringrazio dell'aiuto. (di + l')</span></td><td>感谢您的帮助。</td></tr>
+    </table>
+  </div>
+</section>
+
+<!-- Caffè Culturale -->
+<section class="page-section" id="cultura">
+  <h2>&#x2615; Caffè Culturale 6 · p.86</h2>
+
+  <h3>&#x1F3DB;&#xFE0F; Le città italiane</h3>
+
+  <div class="cultura-box">
+    <p style="font-weight:600;margin-bottom:8px;">Testo originale (意大利原文):</p>
+    <p class="it" data-audio="u06-dialog-887">L'Italia è ricca di città d'arte famose in tutto il mondo. Ogni città ha una sua storia e delle tradizioni uniche.</p>
+    <p class="it" data-audio="u06-dialog-535">Firenze è considerata la culla del Rinascimento. Venezia è una città unica al mondo, costruita sull'acqua. Roma, la capitale, è una città millenaria con monumenti di epoca romana, rinascimentale e barocca.</p>
+    <p class="it" data-audio="u06-dialog-679">Milano è il centro economico e della moda. Napoli è famosa per la sua cucina e per il suo golfo.</p>
+  </div>
+
+  <div class="cultura-box">
+    <p style="font-weight:600;margin-bottom:8px;">中文翻译:</p>
+    <p>意大利拥有许多世界闻名的艺术城市。每座城市都有其独特的历史和传统。</p>
+    <p><strong>佛罗伦萨</strong>被认为是文艺复兴的摇篮。<strong>威尼斯</strong>是世界上独一无二的城市，建在水上。<strong>罗马</strong>是首都，是一座千年古城，拥有罗马时期、文艺复兴时期和巴洛克时期的纪念碑。</p>
+    <p><strong>米兰</strong>是经济和时尚中心。<strong>那不勒斯</strong>以其美食和海湾闻名。</p>
+  </div>
+
+  <div style="background:#e8f8f5;border:1px solid #1abc9c;border-radius:8px;padding:12px 16px;margin:16px 0;font-size:13px;">
+    <strong>&#x1F4AC; 文化对比:</strong><br>
+    1. Hai mai visitato una città italiana? Quale? — 你参观过意大利城市吗？哪个？<br>
+    2. Quale città italiana ti piacerebbe visitare? — 你想参观哪个意大利城市？
+  </div>
+</section>
+
+<!-- Videocorso -->
+<section class="page-section" id="videocorso">
+  <h2>&#x1F39B;&#xFE0F; Videocorso 6 — Una gita a Firenze · p.86</h2>
+
+  <p style="font-weight:600;font-size:14px;margin-bottom:8px;">Prima di guardare il video:</p>
+  <ul style="font-size:14px;color:var(--ne-muted);margin:0 0 16px 20px;">
+    <li>观察视频截图，猜测这是哪个城市</li>
+  </ul>
+
+  <p style="font-weight:600;font-size:14px;margin-bottom:8px;">Mentre guardi:</p>
+  <table class="dialog-table">
+    <tr><td><span class="it" data-audio="u06-phrase-903">Benvenuti a Firenze!</span></td><td class="zh">欢迎来到佛罗伦萨！</td></tr>
+    <tr><td><span class="it" data-audio="u06-phrase-203">Questa è Piazza della Signoria.</span></td><td class="zh">这是领主广场。</td></tr>
+    <tr><td><span class="it" data-audio="u06-phrase-815">Il Duomo è molto bello.</span></td><td class="zh">大教堂非常美丽。</td></tr>
+    <tr><td><span class="it" data-audio="u06-phrase-193">Dov'è Ponte Vecchio?</span></td><td class="zh">老桥在哪里？</td></tr>
+    <tr><td><span class="it" data-audio="u06-phrase-017">È laggiù, vicino al fiume.</span></td><td class="zh">在那边，靠近河边。</td></tr>
+  </table>
+
+  <p style="font-weight:600;font-size:14px;margin:16px 0 8px;">es. Vero o falso?</p>
+  <ul style="font-size:14px;color:var(--ne-muted);margin:0 0 16px 20px;">
+    <li>理解视频中出现的佛罗伦萨地标</li>
+    <li>判断与视频内容相关的正误陈述</li>
+  </ul>
+
+  <div style="background:#e8f8f5;border:1px solid #1abc9c;border-radius:8px;padding:12px 16px;margin:16px 0;font-size:13px;">
+    <strong>&#x1F3AD; Dopo aver guardato — 课后活动:</strong><br>
+    &bull; 讨论视频中出现的佛罗伦萨地标<br>
+    &bull; 角色扮演：问路和指路
+  </div>
+</section>
+
+<div class="nav-buttons">
+  <a href="unita-5.html" class="home-btn">&larr; Precedente</a>
+  <a href="index.html" class="home-btn">&larr; Torna al corso</a>
+  <a href="unita-7.html">Successiva &rarr;</a>
 </div>
 
-<div class="audio-status" id="audio-status">🔇 音频待上传</div>
-<footer style="background:#2d3436;color:#b2bec3;padding:2rem;text-align:center;margin-top:2rem;">
-  <p style="color:#fff;font-weight:700;">🇮🇹 Nuovo Espresso Plus 1 · Unità 6 — Tanti auguri!</p>
-  <p style="font-size:.85rem;">面向中国学习者的意中对照学习站 · 音频为外置录音接口</p>
+<footer class="site-footer">
+  <div class="footer-logo">NUOVO Espresso Plus 1</div>
+  <p>Corso di lingua italiana per stranieri · Livello A1</p>
+  <p style="margin-top:8px;opacity:0.6;">Luciana Ziglio • Giovanna Rizzo · ALMA Edizioni</p>
 </footer>
-<script src="../assets/js/audio.js"></script>
-<script src="../assets/js/main.js"></script>
+
+<script>
+  window.addEventListener('scroll', () => {
+    const st = document.documentElement.scrollTop;
+    const sh = document.documentElement.scrollHeight - window.innerHeight;
+    document.getElementById('scrollProgress').style.width = (st/sh*100) + '%';
+    document.getElementById('topNav').classList.toggle('scrolled', st > 50);
+  });
+</script>
+<div class="audio-status" id="audio-status">🔇 音频待上传</div>
 </body>
 </html>

@@ -6,31 +6,42 @@
 
 ---
 
+## 🎨 模板来源
+
+本站视觉与页面结构直接套用 GitHub 开源仓库 **[realrentao/nuovo-espresso](https://github.com/realrentao/nuovo-espresso)** 的成熟模板（`nuovo-espresso-1/` 目录），
+包括 hero、book-grid、unit-hero、dialog-table、vocab-table、grammar-box、cultura-box、nav-buttons、页脚等组件与 CSS。
+内容按用户上传的 PDF 教材《Nuovo Espresso Plus 1》目录结构重组。
+
+> 模板原播放器使用浏览器 TTS + base64 JSON 音频；本站已替换为**编号 mp3 外置录音接口**（见下），不使用任何浏览器语音合成。
+
+---
+
 ## 📁 网站结构
 
 ```
 nuovo-espresso-plus/
-├── index.html                  ← 总导航页（多分册入口，后续分册结构已预留）
+├── index.html                  ← 总导航页（多分册入口，后续分册已预留）
 ├── volume-1/                   ← 第一册 A1
-│   ├── index.html              ← 第一册主页（10 单元 + 补充资源）
+│   ├── index.html              ← 第一册主页（10 单元卡片）
 │   ├── unita-1.html … unita-10.html   ← 10 个单元页
-│   ├── facciamo-punto.html     ← 4 个复习单元
-│   ├── grammatica.html         ← 语法总表（18 主题）
-│   └── eserciziario.html       ← 练习册（50 题）
+│   ├── facciamo-punto.html     ← 复习单元
+│   ├── grammatica.html         ← 语法总表
+│   └── eserciziario.html       ← 练习册
 ├── assets/
-│   ├── css/style.css           ← 统一样式（响应式）
+│   ├── css/ne-styles.css       ← 模板样式（响应式）
 │   └── js/
-│       ├── audio.js            ← 统一音频接口（核心）
-│       └── main.js             ← 通用交互
+│       ├── ne-audio-player.js  ← 统一音频接口（编号 mp3，核心）
+│       ├── audio.js            ← 旧版接口（保留兼容）
+│       └── main.js             ← 旧版通用交互（保留兼容）
 └── audio/vol1/                 ← 录音音频目录
-    ├── manifest.json           ← 450 个预留音频位清单
+    ├── manifest.json           ← 2287 个预留音频位清单
     ├── README.md               ← 命名与上传说明
     └── u00/ … u10/             ← 按单元分类的目录
 ```
 
 ## 🎧 音频系统（重要）
 
-**本站不使用浏览器自带语音合成**（代码中无 `SpeechSynthesis` / `SpeechSynthesisUtterance`）。
+**本站不使用浏览器自带语音合成**（代码中无 `SpeechSynthesis` / `SpeechSynthesisUtterance` 调用）。
 所有意大利语词汇与句子的点击发音均通过**预录音频文件**实现。
 
 ### 命名规则
@@ -44,7 +55,7 @@ audio/vol1/u{单元号两位}/{类型}-{编号三位}.mp3
 - `audio/vol1/u03/dialog-012.mp3` → 第 3 单元第 12 句对话
 - `audio/vol1/u00/gram-001.mp3` → 语法总表第 1 条例句
 
-类型：`vocab`（词汇）、`num`（数字）、`alfabeto`（字母）、`dialog`（对话）、`gram`（语法例句）、`phrase`（其他）。
+类型：`vocab`（词汇）、`phrase`（短语/句子）、`dialog`（对话）、`num`（数字）、`alfabeto`（字母）、`gram`（语法例句）。
 
 ### 上传即生效
 
@@ -59,8 +70,8 @@ manifest 中每个条目含 `text`（意语原文）、`file`（目标路径）�
 ## 📖 内容特色
 
 - **意中对照**：对话、词汇、语法例句均提供原文与中文释义
-- **单元结构**：严格按教材 10 单元组织，每单元含交际目标、词汇、对话、语法、练习、文化角
-- **复习与自测**：4 个复习单元 + 语法总表 + 50 道练习题
+- **单元结构**：按 PDF 教材 Plus 1 的 10 个单元组织（Primi contatti / Io e gli altri / Buon appetito! / Tempo libero / In albergo / Tanti auguri! / In giro in città / Italia da scoprire / Sapori d’Italia / La famiglia）
+- **复习与自测**：复习单元 + 语法总表 + 练习册（含交互答题）
 - **移动适配**：手机与桌面端均可舒适阅读
 
 ## 🚀 本地预览
@@ -75,5 +86,5 @@ python -m http.server 8000
 
 ## 📌 后续分册
 
-总导航页已为 A2–C2 五个分册预留卡片结构，后续可在本仓库根目录新建 `volume-2/` … `volume-6/`
+总导航页已为第 2–6 册预留卡片结构（显示「🚧 即将上线」），后续可在本仓库根目录新建 `volume-2/` … `volume-6/`
 并在 `index.html` 中启用对应链接即可。

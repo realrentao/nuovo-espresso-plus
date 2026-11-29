@@ -1,81 +1,222 @@
 <!DOCTYPE html>
 <html lang="zh-CN">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Nuovo Espresso Plus 1 · A1 入门 — 第一册</title>
-<link rel="stylesheet" href="../assets/css/style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NUOVO Espresso Plus 1 · Corso di italiano A1</title>
+  <link rel="stylesheet" href="../assets/css/ne-styles.css">
+  <!-- audio via JSON -->
+  <script src="../assets/js/ne-audio-player.js"></script>
+  <style>
+    .quick-links { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; margin: 24px 0; }
+    .quick-link {
+      display: inline-flex; align-items: center; gap: 6px;
+      padding: 8px 18px; background: white;
+      border: 1px solid var(--border-light); border-radius: 100px;
+      text-decoration: none; color: var(--ne-dark);
+      font-size: 13px; font-weight: 500; transition: all 0.2s;
+    }
+    .quick-link:hover { border-color: var(--ne-red); color: var(--ne-red); transform: translateY(-2px); }
+    .stats-grid { display: grid; grid-template-columns: repeat(4,1fr); gap: 16px; max-width: 640px; margin: 20px auto 0; }
+    .stats-card { background: #fff; border: 1px solid var(--border-light); border-radius: 12px; padding: 18px 12px; text-align: center; box-shadow: 0 2px 6px rgba(0,0,0,0.04); transition: transform 0.2s; }
+    .stats-card:hover { transform: translateY(-3px); }
+    .stats-card .number { font-size: 28px; font-weight: 800; color: var(--ne-red); }
+    .stats-card .label { font-size: 12px; color: var(--ne-muted); margin-top: 4px; }
+    @media (max-width: 768px) { .stats-row { gap: 16px; flex-wrap: wrap; } }
+  </style>
 </head>
 <body>
-<div class="italian-flag"><span class="green"></span><span class="white"></span><span class="red"></span></div>
-<div class="scroll-progress" id="scroll-progress"></div>
+  <div class="scroll-progress" id="scrollProgress"></div>
+  <nav class="top-nav" id="topNav">
+    <div class="nav-inner">
+      <a href="../index.html" class="nav-logo">
+        <div class="ne-icon"></div>
+        NUOVO Espresso Plus 1 <span style="font-weight:400;color:var(--ne-muted);font-size:14px;">Italiano A1 · Plus</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="#unita" class="active">Unità 单元</a></li>
+      </ul>
+    </div>
+  </nav>
 
-<nav class="top-nav">
-  <a href="../index.html" class="logo">🇮🇹 Nuovo Espresso Plus</a>
-  <div class="nav-links">
-    <a href="../index.html">总导航</a>
-    <a href="index.html" class="active">第一册 A1</a>
-    <a href="facciamo-punto.html">复习</a>
-    <a href="grammatica.html">语法</a>
-    <a href="eserciziario.html">练习</a>
-  </div>
-  <button class="mobile-menu-toggle" aria-label="菜单">☰</button>
-  <div class="search-box"><input type="text" id="global-search" placeholder="Enter 全站搜索"></div>
-</nav>
+  <section class="hero">
+    <div class="level-badge">
+      <span class="flag-it"></span> Livello A1 · 初级
+    </div>
+    <h1>NUOVO Espresso Plus 1</h1>
+    <p class="subtitle">Corso di italiano · Libro dello studente e esercizi</p>
+    <p style="font-size:14px;color:var(--ne-muted);margin-bottom:12px;">Luciana Ziglio • Giovanna Rizzo · ALMA Edizioni</p>
+    <p class="tagline">
+      完整的意大利语 A1 级别数字化课程，涵盖 <strong>10 个主题单元</strong>、
+      语法、词汇、真实对话场景和练习。采用现代交际教学法，适合零基础学习者。
+    </p>
+    <div class="stats-grid">
+      <div class="stats-card"><div class="number">10</div><div class="label">Lezioni 课程</div></div>
+      <div class="stats-card"><div class="number">40+</div><div class="label">Sezioni 章节</div></div>
+      <div class="stats-card"><div class="number">500+</div><div class="label">Vocaboli 词汇</div></div>
+      <div class="stats-card"><div class="number">&#127942;</div><div class="label">A1 Completo</div></div>
+    </div>
+    <div class="quick-links">
+      <a href="unita-1.html" class="quick-link">📖 Unità 1 · Primi contatti</a>
+      <a href="#unita" class="quick-link">📚 Tutte le unità</a>
+      <a href="facciamo-punto.html" class="quick-link">📝 Facciamo il punto</a>
+      <a href="grammatica.html" class="quick-link">📘 Grammatica riassuntiva</a>
+      <a href="eserciziario.html" class="quick-link">✏️ Eserciziario</a>
+    </div>
+  </section>
 
-<div class="book-header" style="background:linear-gradient(135deg,#e8f5e9,#ffffff);margin-top:92px;">
-  <h1>📘 Nuovo Espresso Plus 1</h1>
-  <p class="book-level"><span class="level-badge level-a1">A1 · 入门</span></p>
-  <p class="book-subtitle">Livello A1 — Principianti · 适合零基础</p>
-  <p style="max-width:640px;margin:1rem auto;color:var(--text-secondary);">
-    本册共 10 个单元，按教材原书结构组织。涵盖问候与介绍、饮食、业余时间、酒店、祝福、城市漫游、旅行发现、美食与家庭等主题。
-    所有意大利语词汇与句子均支持点击发音（外置录音接口），并提供意中对照。
-  </p>
-</div>
-
-<div class="container">
-  <div class="stats-row">
-    <div class="stat-card"><div class="number">10</div><div class="label">学习单元</div></div>
-    <div class="stat-card"><div class="number">4</div><div class="label">复习单元</div></div>
-    <div class="stat-card"><div class="number">~500</div><div class="label">核心词汇</div></div>
-    <div class="stat-card"><div class="number">413</div><div class="label">音频位</div></div>
-  </div>
-
-  <h2 style="margin:2rem 0 1rem;font-size:1.4rem;">📖 单元列表 · Unità</h2>
-  <div class="units-list">
-    <a href="unita-1.html" class="unit-card"><div class="unit-info"><div class="unit-number">Unità 1 · p.7</div><h3>Primi contatti — 初次接触</h3><p class="unit-topics">问候 · 自我介绍 · 国籍 · 数字 0-20 · 字母表 · essere/chiamarsi</p></div><span class="unit-arrow">→</span></a>
-    <a href="unita-2.html" class="unit-card"><div class="unit-info"><div class="unit-number">Unità 2 · p.19</div><h3>Io e gli altri — 我与他人</h3><p class="unit-topics">介绍他人 · 职业 · 年龄 · 语言 · -are 动词 · 否定式</p></div><span class="unit-arrow">→</span></a>
-    <a href="unita-3.html" class="unit-card"><div class="unit-info"><div class="unit-number">Unità 3 · p.39</div><h3>Buon appetito! — 祝你好胃口！</h3><p class="unit-topics">点餐 · 餐厅 · 预订 · -ere 动词 · 名词复数 · 餐具</p></div><span class="unit-arrow">→</span></a>
-    <a href="unita-4.html" class="unit-card"><div class="unit-info"><div class="unit-number">Unità 4 · p.53</div><h3>Tempo libero — 空闲时间</h3><p class="unit-topics">业余活动 · 频率副词 · 喜好 · 星期与钟点 · -ire 动词</p></div><span class="unit-arrow">→</span></a>
-    <a href="unita-5.html" class="unit-card"><div class="unit-info"><div class="unit-number">Unità 5 · p.65</div><h3>In albergo — 在酒店</h3><p class="unit-topics">预订 · 房间 · 价格 · c'è/ci sono · 缩合介词 · 日期</p></div><span class="unit-arrow">→</span></a>
-    <a href="unita-6.html" class="unit-card"><div class="unit-info"><div class="unit-number">Unità 6 · p.85</div><h3>Tanti auguri! — 衷心祝福！</h3><p class="unit-topics">祝贺 · 日常习惯 · 时间表达 · 自反动词 · 物主形容词 · 节日</p></div><span class="unit-arrow">→</span></a>
-    <a href="unita-7.html" class="unit-card"><div class="unit-info"><div class="unit-number">Unità 7 · p.99</div><h3>In giro in città — 城市漫游</h3><p class="unit-topics">描述地点 · 问路 · 方位 · ci 与 andare · 形容词一致 · 营业时间</p></div><span class="unit-arrow">→</span></a>
-    <a href="unita-8.html" class="unit-card"><div class="unit-info"><div class="unit-number">Unità 8 · p.111</div><h3>Italia da scoprire — 发现意大利</h3><p class="unit-topics">过去时 · 假期 · 天气 · passato prossimo · 过去分词 · 最高级</p></div><span class="unit-arrow">→</span></a>
-    <a href="unita-9.html" class="unit-card"><div class="unit-info"><div class="unit-number">Unità 9 · p.131</div><h3>Sapori d'Italia — 意大利风味</h3><p class="unit-topics">购物 · 特产 · 食谱 · 数量 · 部分冠词 · 直接宾语代词</p></div><span class="unit-arrow">→</span></a>
-    <a href="unita-10.html" class="unit-card"><div class="unit-info"><div class="unit-number">Unità 10 · p.143</div><h3>La famiglia — 家庭</h3><p class="unit-topics">家庭成员 · 婚礼 · 近期行为 · 物主形容词 · 自反动词过去时</p></div><span class="unit-arrow">→</span></a>
-  </div>
-
-  <h2 style="margin:2.5rem 0 1rem;font-size:1.4rem;">🧰 补充资源</h2>
-  <div class="books-grid" style="grid-template-columns:repeat(auto-fill,minmax(280px,1fr));">
-    <a href="facciamo-punto.html" class="book-card"><div class="card-body" style="padding:1.5rem;"><h3>🔄 Facciamo il punto</h3><p class="book-desc">4 个复习单元：自评清单（Bilancio）、项目活动（Progetto）、游戏（Gioco）与模拟测试。</p></div></a>
-    <a href="grammatica.html" class="book-card"><div class="card-body" style="padding:1.5rem;"><h3>📐 Grammatica</h3><p class="book-desc">语法总表：冠词、名词、动词变位、时态、代词、介词、疑问词与否定词系统梳理。</p></div></a>
-    <a href="eserciziario.html" class="book-card"><div class="card-body" style="padding:1.5rem;"><h3>✏️ Eserciziario</h3><p class="book-desc">跨单元练习题：选择题与填空题，点击即时反馈，巩固所学。</p></div></a>
+  <div class="features-strip">
+    <div class="features-grid">
+      <div class="feature-item"><div class="icon">🗣️</div><h4>Comunicazione</h4><p>真实场景对话练习</p></div>
+      <div class="feature-item"><div class="icon">📚</div><h4>Grammatica</h4><p>清晰表格化语法讲解</p></div>
+      <div class="feature-item"><div class="icon">📝</div><h4>Lessico</h4><p>交互式词汇练习</p></div>
+      <div class="feature-item"><div class="icon">🎯</div><h4>Esercizi</h4><p>即时反馈练习题</p></div>
+      <div class="feature-item"><div class="icon">☕</div><h4>Caffè culturale</h4><p>意大利文化角</p></div>
+    </div>
   </div>
 
-  <div class="audio-note" style="margin-top:2rem;">
-    <h3>🎧 录音文件上传规则</h3>
-    <p>每个可发音元素有唯一编号，音频路径规则：</p>
-    <p style="margin-top:.5rem;"><code>audio/vol1/u{单元号}/{类型}-{编号}.mp3</code></p>
-    <p style="margin-top:.5rem;color:#546e7a;">例：第 1 单元第 1 个词汇 → <code>audio/vol1/u01/vocab-001.mp3</code>。文件放好后点击对应词条即自动发声，未上传则提示「音频待上传」。</p>
-  </div>
-</div>
+  <section class="section" id="unita">
+    <h2 class="section-title">Unità · 单元目录</h2>
+    <p class="section-subtitle">点击任意单元进入详细学习页面。</p>
+    <div class="course-grid">
+      <div class="unit-card" onclick="location.href='unita-1.html'">
+        <div class="card-header"><span class="unit-number">Unità 1</span><span class="unit-id">1</span></div>
+        <div class="card-body">
+          <h3>👋 Primi contatti</h3>
+          <div class="unit-goals"><span class="goal-tag">问候与告别</span><span class="goal-tag">自我介绍</span><span class="goal-tag">国籍</span><span class="goal-tag">字母表</span><span class="goal-tag">数字</span></div>
+          <p class="unit-preview">学习问候与自我介绍、询问国籍与来源地。掌握字母表、数字 0-20、主语人称代词与 essere 动词变位。 涵盖 p.7-18。</p>
+        </div>
+        <div class="card-footer"><a href="unita-1.html" class="btn-study">Inizia 开始 →</a></div>
+      </div><div class="unit-card" onclick="location.href='unita-2.html'">
+        <div class="card-header"><span class="unit-number">Unità 2</span><span class="unit-id">2</span></div>
+        <div class="card-body">
+          <h3>👥 Io e gli altri</h3>
+          <div class="unit-goals"><span class="goal-tag">介绍他人</span><span class="goal-tag">年龄职业</span><span class="goal-tag">语言</span><span class="goal-tag">-are 动词</span><span class="goal-tag">冠词</span></div>
+          <p class="unit-preview">介绍他人、询问年龄与职业、谈论语言能力。掌握 -are 规则动词变位、不定冠词与名词性数配合。 涵盖 p.19-38。</p>
+        </div>
+        <div class="card-footer"><a href="unita-2.html" class="btn-study">Inizia 开始 →</a></div>
+      </div><div class="unit-card" onclick="location.href='unita-3.html'">
+        <div class="card-header"><span class="unit-number">Unità 3</span><span class="unit-id">3</span></div>
+        <div class="card-body">
+          <h3>🍝 Buon appetito!</h3>
+          <div class="unit-goals"><span class="goal-tag">点餐</span><span class="goal-tag">餐厅</span><span class="goal-tag">预订</span><span class="goal-tag">-ere 动词</span><span class="goal-tag">名词复数</span></div>
+          <p class="unit-preview">在餐厅点餐、预订座位、谈论食物与饮品。掌握 -ere 动词变位、名词复数与部分冠词。 涵盖 p.39-52。</p>
+        </div>
+        <div class="card-footer"><a href="unita-3.html" class="btn-study">Inizia 开始 →</a></div>
+      </div><div class="unit-card" onclick="location.href='unita-4.html'">
+        <div class="card-header"><span class="unit-number">Unità 4</span><span class="unit-id">4</span></div>
+        <div class="card-body">
+          <h3>🎯 Tempo libero</h3>
+          <div class="unit-goals"><span class="goal-tag">业余活动</span><span class="goal-tag">频率副词</span><span class="goal-tag">喜好</span><span class="goal-tag">-ire 动词</span><span class="goal-tag">时间</span></div>
+          <p class="unit-preview">谈论业余爱好、休闲活动与频率。掌握 -ire 动词变位、频率副词、avere 表达年龄与时间。 涵盖 p.53-64。</p>
+        </div>
+        <div class="card-footer"><a href="unita-4.html" class="btn-study">Inizia 开始 →</a></div>
+      </div><div class="unit-card" onclick="location.href='unita-5.html'">
+        <div class="card-header"><span class="unit-number">Unità 5</span><span class="unit-id">5</span></div>
+        <div class="card-body">
+          <h3>🏨 In albergo</h3>
+          <div class="unit-goals"><span class="goal-tag">酒店预订</span><span class="goal-tag">房间</span><span class="goal-tag">价格</span><span class="goal-tag">日期</span><span class="goal-tag">c’è/ci sono</span></div>
+          <p class="unit-preview">预订酒店、描述房间、询问价格与日期。掌握 c’è / ci sono、序数词与日期表达。 涵盖 p.65-84。</p>
+        </div>
+        <div class="card-footer"><a href="unita-5.html" class="btn-study">Inizia 开始 →</a></div>
+      </div><div class="unit-card" onclick="location.href='unita-6.html'">
+        <div class="card-header"><span class="unit-number">Unità 6</span><span class="unit-id">6</span></div>
+        <div class="card-body">
+          <h3>🎉 Tanti auguri!</h3>
+          <div class="unit-goals"><span class="goal-tag">祝贺</span><span class="goal-tag">习惯</span><span class="goal-tag">自反动词</span><span class="goal-tag">物主形容词</span><span class="goal-tag">节日</span></div>
+          <p class="unit-preview">表达祝贺、谈论生活习惯与意大利节日。掌握自反动词（verbi riflessivi）与物主形容词。 涵盖 p.85-98。</p>
+        </div>
+        <div class="card-footer"><a href="unita-6.html" class="btn-study">Inizia 开始 →</a></div>
+      </div><div class="unit-card" onclick="location.href='unita-7.html'">
+        <div class="card-header"><span class="unit-number">Unità 7</span><span class="unit-id">7</span></div>
+        <div class="card-body">
+          <h3>🗺️ In giro in città</h3>
+          <div class="unit-goals"><span class="goal-tag">描述地点</span><span class="goal-tag">问路</span><span class="goal-tag">方位</span><span class="goal-tag">形容词一致</span><span class="goal-tag">营业时间</span></div>
+          <p class="unit-preview">描述城市地点、问路指路、询问营业时间。掌握方位表达、形容词性数一致与 ci + andare。 涵盖 p.99-110。</p>
+        </div>
+        <div class="card-footer"><a href="unita-7.html" class="btn-study">Inizia 开始 →</a></div>
+      </div><div class="unit-card" onclick="location.href='unita-8.html'">
+        <div class="card-header"><span class="unit-number">Unità 8</span><span class="unit-id">8</span></div>
+        <div class="card-body">
+          <h3>🏛️ Italia da scoprire</h3>
+          <div class="unit-goals"><span class="goal-tag">近过去时</span><span class="goal-tag">假期</span><span class="goal-tag">天气</span><span class="goal-tag">过去分词</span><span class="goal-tag">最高级</span></div>
+          <p class="unit-preview">讲述假期经历、谈论天气、表达感叹。掌握 passato prossimo（近过去时）与绝对最高级 -issimo。 涵盖 p.111-130。</p>
+        </div>
+        <div class="card-footer"><a href="unita-8.html" class="btn-study">Inizia 开始 →</a></div>
+      </div><div class="unit-card" onclick="location.href='unita-9.html'">
+        <div class="card-header"><span class="unit-number">Unità 9</span><span class="unit-id">9</span></div>
+        <div class="card-body">
+          <h3>🍇 Sapori d’Italia</h3>
+          <div class="unit-goals"><span class="goal-tag">购物</span><span class="goal-tag">特产</span><span class="goal-tag">食谱</span><span class="goal-tag">数量</span><span class="goal-tag">部分冠词</span><span class="goal-tag">宾语代词</span></div>
+          <p class="unit-preview">购买食品特产、描述食谱与烹饪过程。掌握数量表达、部分冠词（del/dello/della）与直接宾语代词。 涵盖 p.131-142。</p>
+        </div>
+        <div class="card-footer"><a href="unita-9.html" class="btn-study">Inizia 开始 →</a></div>
+      </div><div class="unit-card" onclick="location.href='unita-10.html'">
+        <div class="card-header"><span class="unit-number">Unità 10</span><span class="unit-id">10</span></div>
+        <div class="card-body">
+          <h3>👨‍👩‍👧‍👦 La famiglia</h3>
+          <div class="unit-goals"><span class="goal-tag">家庭成员</span><span class="goal-tag">婚礼</span><span class="goal-tag">物主形容词</span><span class="goal-tag">自反动词过去时</span></div>
+          <p class="unit-preview">描述家庭成员、谈论婚礼与家庭关系。掌握物主形容词、比较级/最高级与自反动词的近过去时。 涵盖 p.143-152。</p>
+        </div>
+        <div class="card-footer"><a href="unita-10.html" class="btn-study">Inizia 开始 →</a></div>
+      </div></div>
+  </section>
 
+  <section class="section" id="extra">
+    <h2 class="section-title">📖 Extra · 补充学习资源</h2>
+    <p class="section-subtitle">复习总结、语法总表、额外练习题</p>
+    <div class="units-grid">
+      <div class="unit-card" onclick="location.href='facciamo-punto.html'">
+        <div class="card-header" style="background:linear-gradient(135deg,#8E44AD,#9B59B6);"><span class="unit-number">📝 Ripasso</span><span class="unit-id">★</span></div>
+        <div class="card-body">
+          <h3>Facciamo il punto</h3>
+          <div class="unit-goals"><span class="goal-tag">复习1-3</span><span class="goal-tag">复习4-6</span><span class="goal-tag">复习7-10</span></div>
+          <p class="unit-preview">每 2-3 单元一次系统复习，含语法回顾、词汇巩固和项目实践。</p>
+        </div>
+        <div class="card-footer"><a href="facciamo-punto.html" class="btn-study">Inizia 开始 →</a></div>
+      </div>
+      <div class="unit-card" onclick="location.href='grammatica.html'">
+        <div class="card-header" style="background:linear-gradient(135deg,#2980B9,#3498DB);"><span class="unit-number">📘 Grammatica</span><span class="unit-id">★</span></div>
+        <div class="card-body">
+          <h3>Grammatica riassuntiva</h3>
+          <div class="unit-goals"><span class="goal-tag">动词变位</span><span class="goal-tag">冠词</span><span class="goal-tag">名词复数</span><span class="goal-tag">过去时</span></div>
+          <p class="unit-preview">全书语法点总表，所有动词变位、冠词、前置词等完整归纳，便于快速查阅。</p>
+        </div>
+        <div class="card-footer"><a href="grammatica.html" class="btn-study">Inizia 开始 →</a></div>
+      </div>
+      <div class="unit-card" onclick="location.href='eserciziario.html'">
+        <div class="card-header" style="background:linear-gradient(135deg,#27AE60,#2ECC71);"><span class="unit-number">✏️ Esercizi</span><span class="unit-id">★</span></div>
+        <div class="card-body">
+          <h3>Eserciziario</h3>
+          <div class="unit-goals"><span class="goal-tag">50道题</span><span class="goal-tag">即时反馈</span><span class="goal-tag">全10单元</span></div>
+          <p class="unit-preview">家庭作业练习，每单元 5 道选择性练习题，巩固课堂所学。</p>
+        </div>
+        <div class="card-footer"><a href="eserciziario.html" class="btn-study">Inizia 开始 →</a></div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="footer-logo">NUOVO Espresso Plus 1</div>
+    <p>Corso di lingua italiana per stranieri · Livello A1</p>
+    <p style="margin-top:8px;opacity:0.6;">Luciana Ziglio • Giovanna Rizzo · ALMA Edizioni</p>
+  </footer>
+
+  <script>
+    window.addEventListener('scroll', () => {
+      const st = document.documentElement.scrollTop;
+      const sh = document.documentElement.scrollHeight - window.innerHeight;
+      document.getElementById('scrollProgress').style.width = (st/sh*100) + '%';
+      document.getElementById('topNav').classList.toggle('scrolled', st > 50);
+    });
+    document.querySelectorAll('.unit-card').forEach(el => {
+      el.style.opacity = '0'; el.style.transform = 'translateY(20px)';
+      el.style.transition = 'opacity 0.5s ease, transform 0.5s ease';
+      new IntersectionObserver((entries) => {
+        entries.forEach(e => { if(e.isIntersecting) { e.target.style.opacity = '1'; e.target.style.transform = 'translateY(0)'; } });
+      }, {threshold:0.1}).observe(el);
+    });
+  </script>
 <div class="audio-status" id="audio-status">🔇 音频待上传</div>
-<footer style="background:#2d3436;color:#b2bec3;padding:2rem;text-align:center;margin-top:2rem;">
-  <p style="color:#fff;font-weight:700;">🇮🇹 Nuovo Espresso Plus 1 · Unità 1–10</p>
-  <p style="font-size:.85rem;">面向中国学习者的意中对照学习站 · 音频为外置录音接口</p>
-</footer>
-<script src="../assets/js/audio.js"></script>
-<script src="../assets/js/main.js"></script>
 </body>
 </html>

@@ -1,416 +1,567 @@
 <!DOCTYPE html>
 <html lang="zh-CN">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Unità 3 Buon appetito! — Nuovo Espresso Plus 1</title>
-<link rel="stylesheet" href="../assets/css/style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Unità 3 · Buon appetito! · NUOVO Espresso Plus 1</title>
+  <link rel="stylesheet" href="../assets/css/ne-styles.css">
+  <!-- audio via JSON -->
+  <script src="../assets/js/ne-audio-player.js"></script>
+    <style>
+    body { background: var(--ne-bg); }
+    .unit-hero { background: radial-gradient(ellipse 70% 50% at 50% 0%, rgba(212,230,241,0.5) 0%, transparent 60%), radial-gradient(ellipse 50% 40% at 30% 100%, rgba(254,249,231,0.7) 0%, transparent 50%), linear-gradient(180deg, #FEF9E7 0%, #FFF 50%, #FDFCFB 100%); padding: 110px 24px 40px; text-align: center; position: relative; overflow: hidden; }
+    .unit-hero::before { content: ""; position: absolute; top: 0; left: 0; right: 0; height: 5px; background: linear-gradient(90deg, var(--ne-gold), var(--ne-orange), var(--ne-red)); }
+    .unit-hero h1 { font-family: var(--font-serif); font-size: clamp(32px, 5vw, 48px); font-weight: 800; margin: 8px 0; color: var(--ne-blue); background: linear-gradient(135deg, var(--ne-blue), var(--ne-blue-bright)); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; }
+    .page-section { max-width: 960px; margin: 0 auto; padding: 5px 24px; }
+    .page-section h2 { font-family: var(--font-serif); font-size: 24px; font-weight: 800; color: var(--ne-blue); margin: 5px 0 14px; display: flex; align-items: center; gap: 10px; border-bottom: 3px solid var(--border-light); padding-bottom: 8px; position: relative; }
+    .page-section h2::after { content: ""; position: absolute; bottom: -3px; left: 0; width: 120px; height: 3px; background: linear-gradient(90deg, var(--ne-gold), var(--ne-orange), var(--ne-red)); border-radius: 0 0 3px 3px; }
+    .page-section h3 { font-size: 17px; font-weight: 700; color: var(--ne-orange); margin: 18px 0 8px; }
+    .dialog-table { width: 100%; border-collapse: collapse; margin: 12px 0 5px; font-size: 14px; border-radius: 10px; overflow: hidden; box-shadow: 0 2px 8px rgba(0,0,0,0.04); }
+    .dialog-table td { padding: 8px 12px; border-bottom: 1px solid var(--border-light); vertical-align: top; }
+    .dialog-table tr:last-child td { border-bottom: none; }
+    .dialog-table tr:nth-child(even) td { background: rgba(254,249,231,0.4); }
+    .dialog-table tr:hover td { background: rgba(254,249,231,0.8); }
+    .dialog-table .it { font-weight: 600; cursor: pointer; border-bottom: 1px dashed #ddd; color: var(--ne-dark); transition: all 0.2s; }
+    .dialog-table .it:hover { background: #fff3cd; color: var(--ne-red); }
+    .dialog-table .zh { color: var(--ne-muted); font-size: 13px; font-style: italic; }
+    .vocab-table { width: 100%; border-collapse: collapse; margin: 12px 0 5px; font-size: 14px; border-radius: 10px; overflow: hidden; box-shadow: 0 2px 8px rgba(0,0,0,0.04); }
+    .vocab-table th { background: linear-gradient(135deg, var(--ne-light-blue), #D6EAF8); color: var(--ne-blue); padding: 9px 14px; font-weight: 700; font-size: 12px; text-align: left; text-transform: uppercase; letter-spacing: 0.5px; }
+    .vocab-table td { padding: 8px 14px; border-bottom: 1px solid var(--border-light); }
+    .vocab-table tr:last-child td { border-bottom: none; }
+    .vocab-table tr:nth-child(even) td { background: rgba(212,230,241,0.15); }
+    .vocab-table .it { cursor: pointer; border-bottom: 1px dashed #ddd; font-weight: 600; transition: all 0.2s; }
+    .vocab-table .it:hover { background: #fff3cd; color: var(--ne-red); }
+    .grammar-box { background: linear-gradient(135deg, #FFF 0%, #FAF8F5 100%); border: 1px solid var(--border-light); border-radius: 14px; padding: 18px; margin: 16px 0 5px; box-shadow: 0 3px 15px rgba(0,0,0,0.05); position: relative; overflow: hidden; }
+    .grammar-box::before { content: ""; position: absolute; top: 0; left: 0; width: 4px; height: 100%; background: linear-gradient(180deg, var(--ne-gold), var(--ne-orange), var(--ne-red)); border-radius: 14px 0 0 14px; }
+    .grammar-box table { width: 100%; border-collapse: collapse; font-size: 14px; margin: 8px 0; }
+    .grammar-box th { background: linear-gradient(135deg, rgba(254,249,231,0.8), rgba(253,235,208,0.4)); padding: 8px 12px; font-weight: 700; font-size: 12px; text-align: left; border-bottom: 2px solid var(--ne-gold-dark); color: var(--ne-blue); }
+    .grammar-box td { padding: 8px 12px; border-bottom: 1px solid var(--border-light); }
+    .grammar-box tr:last-child td { border-bottom: none; }
+    .grammar-box tr:nth-child(even) td { background: rgba(254,249,231,0.3); }
+    .grammar-box .verb { color: var(--ne-red); font-weight: 700; }
+    .cultura-box { background: linear-gradient(135deg, var(--ne-cream) 0%, #FFF 100%); border: 1px solid var(--ne-gold-dark); border-radius: 14px; padding: 18px 20px; margin: 16px 0 5px; box-shadow: 0 3px 15px rgba(212,172,13,0.08); position: relative; overflow: hidden; }
+    .cultura-box::before { content: ""; position: absolute; top: 0; left: 0; width: 100%; height: 4px; background: linear-gradient(90deg, var(--ne-gold), var(--ne-orange)); border-radius: 14px 14px 0 0; }
+    .cultura-box .it { font-style: italic; cursor: pointer; line-height: 1.8; }
+    .cultura-box .it:hover { background: rgba(241,196,15,0.1); }
+    .cultura-box .zh { color: var(--ne-muted); font-size: 14px; line-height: 1.8; }
+    .nav-buttons { display: flex; justify-content: center; gap: 10px; flex-wrap: wrap; padding: 24px 24px 8px; }
+    .nav-buttons a { display: inline-flex; align-items: center; gap: 6px; padding: 10px 22px; background: linear-gradient(135deg, var(--ne-red), var(--ne-red-dark)); color: #fff; border-radius: 100px; text-decoration: none; font-weight: 600; font-size: 14px; transition: all 0.25s; box-shadow: 0 3px 12px rgba(192,57,43,0.25); }
+    .nav-buttons a:hover { transform: translateY(-2px); box-shadow: 0 6px 20px rgba(192,57,43,0.35); }
+    .nav-buttons .home-btn { background: linear-gradient(135deg, var(--ne-blue), var(--ne-blue-dark)); box-shadow: 0 3px 12px rgba(26,82,118,0.25); }
+    .nav-buttons .home-btn:hover { box-shadow: 0 6px 20px rgba(26,82,118,0.35); }
+    .alphabet-table { width: 100%; border-collapse: collapse; margin: 12px 0 5px; font-size: 14px; border-radius: 10px; overflow: hidden; box-shadow: 0 2px 8px rgba(0,0,0,0.04); }
+    .alphabet-table th { background: linear-gradient(135deg, var(--ne-cream), #FDEBD0); padding: 8px 12px; font-weight: 700; font-size: 12px; text-align: left; border-bottom: 2px solid var(--ne-gold-dark); }
+    .alphabet-table td { padding: 8px 12px; border-bottom: 1px solid var(--border-light); cursor: pointer; transition: all 0.2s; }
+    .alphabet-table tr:last-child td { border-bottom: none; }
+    .alphabet-table td:hover { background: rgba(241,196,15,0.15); color: var(--ne-red); }
+    .alphabet-table .foreign { color: var(--ne-muted); font-size: 12px; font-style: italic; }
+    @media (max-width: 768px) { .page-section { padding: 5px 16px; } }
+  </style>
 </head>
 <body>
-<div class="italian-flag"><span class="green"></span><span class="white"></span><span class="red"></span></div>
-<div class="scroll-progress" id="scroll-progress"></div>
-<nav class="top-nav">
-  <a href="../index.html" class="logo">🇮🇹 Nuovo Espresso Plus</a>
-  <div class="nav-links">
-    <a href="../index.html">总导航</a>
-    <a href="index.html" class="active">第一册 A1</a>
-    <a href="facciamo-punto.html">复习</a>
-    <a href="grammatica.html">语法</a>
-    <a href="eserciziario.html">练习</a>
+<div class="scroll-progress" id="scrollProgress"></div>
+<nav class="top-nav" id="topNav">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-logo">
+      <div class="ne-icon"></div>
+      NUOVO Espresso Plus 1 <span style="font-weight:400;color:var(--ne-muted);font-size:14px;">Italiano A1</span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html">Torna al corso</a></li>
+    </ul>
   </div>
-  <button class="mobile-menu-toggle" aria-label="菜单">☰</button>
-  <div class="search-box"><input type="text" id="global-search" placeholder="Enter 全站搜索"></div>
 </nav>
 
-<div class="lesson-page">
-  <div class="lesson-header">
-    <div class="breadcrumb"><a href="../index.html">总导航</a> / <a href="index.html">第一册 · A1</a> / <span>Unità 3</span></div>
-    <h1>🇮🇹 Unità 3 — Buon appetito!</h1>
-    <p style="color:var(--text-secondary);margin-top:0.5rem;">祝你好胃口！ · Nuovo Espresso Plus 1 · ALMA Edizioni</p>
-    <div class="unit-meta">
-      <span class="meta-chip">📖 原书 p.39 起</span>
-      <span class="meta-chip orange">🎧 录音音频接口已就绪</span>
-      <span class="meta-chip blue">🎬 In viaggio con Sara 3 — I Trulli di Alberobello e la Puglia（第一部分）</span>
-    </div>
-    <div class="audio-note">
-      <h3>🎧 关于发音</h3>
-      <p>本页所有意大利语词汇与句子均可点击发音。发音使用<strong>预录音频文件</strong>，<strong>不使用浏览器语音合成</strong>。</p>
-      <p style="margin-top:.5rem;">音频按规则命名：<code>audio/vol1/u03/{类型}-{编号}.mp3</code>。上传对应录音后点击即自动生效；尚未上传时点击会显示「🔇 音频待上传」提示。</p>
-    </div>
-    <div class="section" style="margin-top:1.2rem;">
-      <div class="section-header" onclick="toggleSection(this)"><h2>🎯 Obiettivi · 本课目标</h2><span class="toggle-icon">▼</span></div>
-      <div class="section-body">
-        <div style="display:grid;grid-template-columns:1fr 1fr;gap:1.5rem;">
-          <div><h4 style="color:var(--italian-green);margin-bottom:.5rem;">💬 交际功能</h4><ul><li>在酒吧和餐厅点餐</li><li>预订餐桌</li><li>礼貌请求</li><li>引起注意</li><li>索要桌上缺少的东西</li><li>索要账单</li><li>电话预订</li><li>拼写</li></ul></div>
-          <div><h4 style="color:#e65100;margin-bottom:.5rem;">📐 语法与词汇</h4><ul><li>-ere 规则动词</li><li>volere 与 preferire</li><li>名词复数</li><li>定冠词</li><li>疑问词 (che) cosa / quali / quante</li><li>bene / buono</li><li>酒吧食物与饮料</li><li>菜单与餐具</li><li>c 与 g 的发音</li></ul></div>
-        </div>
-        <p style="margin-top:1rem;padding:.8rem;background:#fff8e1;border-radius:8px;">
-          ☕ <strong>文化角：</strong>Ristorante, trattoria, o…? · 餐厅、小馆子，还是…？
-        </p>
-      </div>
-    </div>
+<section class="unit-hero">
+  <div class="level-badge"><span class="flag-it"></span> Unità 3 · A1 · p.39</div>
+  <h1>&#x1F35D; Buon appetito!</h1>
+  <p class="subtitle" style="color:var(--ne-muted);font-style:italic;">祝你好胃口！</p>
+  <p class="tagline" style="max-width:600px;margin:12px auto 0;font-size:14px;color:var(--ne-muted);">点餐 · 餐厅 · 预订 · -ere 动词 · 名词复数</p>
+</section>
+
+<!-- Dialoghi -->
+<section class="page-section" id="dialoghi">
+  <h2>&#x1F4AC; Dialoghi · 核心对话</h2>
+
+  <!-- Dialogo 1: Che bevande sono? -->
+  <h3>1. Che bevande sono? · p.34, es.1</h3>
+  <p style="font-size:13px;color:var(--ne-muted);margin-bottom:8px;">词汇配对：看图写出饮品的意大利语名称。</p>
+  <table class="vocab-table">
+    <tr><th>意大利语</th><th>中文</th></tr>
+    <tr><td class="it" data-audio="u03-vocab-380">l'aranciata</td><td>橙子汽水</td></tr>
+    <tr><td class="it" data-audio="u03-vocab-850">l'aperitivo</td><td>开胃酒</td></tr>
+    <tr><td class="it" data-audio="u03-phrase-785">il bicchiere di latte</td><td>一杯牛奶</td></tr>
+    <tr><td class="it" data-audio="u03-phrase-920">l'acqua minerale</td><td>矿泉水</td></tr>
+    <tr><td class="it" data-audio="u03-phrase-157">lo spumante</td><td>起泡酒</td></tr>
+    <tr><td class="it" data-audio="u03-phrase-557">la spremuta di pompelmo</td><td>西柚鲜榨汁</td></tr>
+    <tr><td class="it" data-audio="u03-phrase-455">il cappuccino</td><td>卡布奇诺</td></tr>
+    <tr><td class="it" data-audio="u03-phrase-757">la birra</td><td>啤酒</td></tr>
+  </table>
+
+  <!-- Dialogo 2: Con la crema o con la marmellata? -->
+  <h3>2. Con la crema o con la marmellata? · p.35, es.3</h3>
+  <p style="font-size:13px;color:var(--ne-muted);margin-bottom:8px;">Al bar（在酒吧）· La mattina（早上）</p>
+  <table class="dialog-table">
+    <tr><td><span class="it" data-audio="u03-phrase-133">Cameriere: I signori desiderano?</span></td><td class="zh">服务员：先生女士想要什么？</td></tr>
+    <tr><td><span class="it" data-audio="u03-dialog-594">Cliente 1: Io prendo un cornetto e un caffè macchiato.</span></td><td class="zh">客人1：我要一个牛角包和一杯浓缩加少许牛奶。</td></tr>
+    <tr><td><span class="it" data-audio="u03-phrase-232">Cameriere: E Lei, signora?</span></td><td class="zh">服务员：您呢，女士？</td></tr>
+    <tr><td><span class="it" data-audio="u03-dialog-006">Cliente 2: Anch'io vorrei un cornetto e poi... un tè al limone.</span></td><td class="zh">客人2：我也想要一个牛角包，然后...一杯柠檬茶。</td></tr>
+    <tr><td><span class="it" data-audio="u03-dialog-398">Cameriere: I cornetti con la crema o con la marmellata?</span></td><td class="zh">服务员：牛角包是加奶油还是加果酱？</td></tr>
+    <tr><td><span class="it" data-audio="u03-phrase-282">Cliente 2: Mmm... con la crema.</span></td><td class="zh">客人2：嗯...加奶油。</td></tr>
+    <tr><td><span class="it" data-audio="u03-dialog-073">Cliente 1: Per me invece con la marmellata.</span></td><td class="zh">客人1：我呢，加果酱。</td></tr>
+    <tr><td><span class="it" data-audio="u03-phrase-102">Cameriere: E Lei che cosa prende?</span></td><td class="zh">服务员：您点什么？</td></tr>
+    <tr><td><span class="it" data-audio="u03-phrase-517">Cliente 3: Per me un toast.</span></td><td class="zh">客人3：我要一份烤三明治。</td></tr>
+  </table>
+
+  <!-- Dialogo 3: Al ristorante -->
+  <h3>3. Al ristorante · p.36, es.4</h3>
+  <p style="font-size:13px;color:var(--ne-muted);margin-bottom:8px;">在餐厅</p>
+  <table class="dialog-table">
+    <tr><td><span class="it" data-audio="u03-phrase-067">Cameriere: Buongiorno signora, vuole il menù?</span></td><td class="zh">服务员：早上好女士，您要看菜单吗？</td></tr>
+    <tr><td><span class="it" data-audio="u03-dialog-818">Signora: No, grazie, vorrei solo un primo. Che cosa avete oggi?</span></td><td class="zh">女士：不用了谢谢，我只想要一道第一道菜。今天有什么？</td></tr>
+    <tr><td><span class="it" data-audio="u03-dialog-957">Cameriere: Abbiamo spaghetti ai frutti di mare, tagliatelle ai funghi, tortellini alla panna, lasagne...</span></td><td class="zh">服务员：我们有海鲜意面、蘑菇宽面、奶油小馄饨、千层面...</td></tr>
+    <tr><td><span class="it" data-audio="u03-phrase-558">Signora: Per me gli spaghetti.</span></td><td class="zh">女士：我要意面。</td></tr>
+    <tr><td><span class="it" data-audio="u03-phrase-640">Cameriere: E per il ragazzo?</span></td><td class="zh">服务员：给这个男孩呢？</td></tr>
+    <tr><td><span class="it" data-audio="u03-dialog-426">Signora: Una cotoletta con le patatine fritte.</span></td><td class="zh">女士：一份炸肉排配薯条。</td></tr>
+    <tr><td><span class="it" data-audio="u03-phrase-969">Cameriere: E da bere?</span></td><td class="zh">服务员：喝的呢？</td></tr>
+    <tr><td><span class="it" data-audio="u03-phrase-260">Signora: Un quarto di vino rosso.</span></td><td class="zh">女士：四分之一升红酒。</td></tr>
+    <tr><td><span class="it" data-audio="u03-phrase-732">Cameriere: (al ragazzo) E per Lei?</span></td><td class="zh">服务员：您呢？</td></tr>
+    <tr><td><span class="it" data-audio="u03-phrase-611">Ragazzo: Mezza minerale, per piacere.</span></td><td class="zh">男孩：半升矿泉水，谢谢。</td></tr>
+    <tr><td><span class="it" data-audio="u03-phrase-392">Signora: Gasata o naturale?</span></td><td class="zh">女士：气泡的还是天然的？</td></tr>
+    <tr><td><span class="it" data-audio="u03-vocab-865">Ragazzo: Naturale.</span></td><td class="zh">男孩：天然的。</td></tr>
+  </table>
+
+  <!-- Dialogo 4: Scusi, mi porta ancora un po' di pane? -->
+  <h3>4. Scusi, mi porta ancora un po' di pane? · p.38, es.6</h3>
+  <p style="font-size:13px;color:var(--ne-muted);margin-bottom:8px;">劳驾，请再给我拿一点面包</p>
+  <table class="dialog-table">
+    <tr><td><span class="it" data-audio="u03-dialog-208">A: Scusi, mi porta ancora un po' di pane?</span></td><td class="zh">A: 劳驾，请再给我拿一点面包好吗？</td></tr>
+    <tr><td><span class="it" data-audio="u03-vocab-952">B: Subito.</span></td><td class="zh">B: 马上。</td></tr>
+    <tr><td><span class="it" data-audio="u03-dialog-374">A: E anche la bottiglia dell'acqua, per favore.</span></td><td class="zh">A: 还有那瓶水，麻烦你。</td></tr>
+    <tr><td><span class="it" data-audio="u03-vocab-714">B: Certo.</span></td><td class="zh">B: 当然。</td></tr>
+    <tr><td><span class="it" data-audio="u03-vocab-266">A: Grazie.</span></td><td class="zh">A: 谢谢。</td></tr>
+    <tr><td><span class="it" data-audio="u03-vocab-843">B: Prego.</span></td><td class="zh">B: 不客气。</td></tr>
+  </table>
+
+  <!-- Dialogo 5: Il conto, per cortesia -->
+  <h3>5. Il conto, per cortesia · p.38, es.7</h3>
+  <p style="font-size:13px;color:var(--ne-muted);margin-bottom:8px;">请结账</p>
+  <table class="dialog-table">
+    <tr><td><span class="it" data-audio="u03-phrase-980">A: Il conto, per cortesia.</span></td><td class="zh">A: 请结账。</td></tr>
+    <tr><td><span class="it" data-audio="u03-vocab-976">B: Ecco.</span></td><td class="zh">B: 给您。</td></tr>
+    <tr><td><span class="it" data-audio="u03-phrase-796">A: Va bene, tengo.</span></td><td class="zh">A: 好了，我留着（零钱当小费）。</td></tr>
+    <tr><td><span class="it" data-audio="u03-phrase-673">B: Grazie, arrivederci.</span></td><td class="zh">B: 谢谢，再见。</td></tr>
+  </table>
+  <div style="background:#fff3cd;border:1px solid #ffc107;border-radius:8px;padding:12px 16px;margin:12px 0;font-size:13px;">
+    <strong>&#x26A0;&#xFE0F; 注意</strong>: <strong>'tengo'</strong> 意为"我留着（零钱）"，即给小费不找零。
   </div>
-<div class="lesson-page">
-    <div class="lesson-header">
-      <div class="breadcrumb">
-        <a href="../index.html">总导航</a> / <a href="index.html">Nuovo Espresso Plus 1</a> / <span>Unità 3</span>
-      </div>
-      <h1>🇮🇹 Unità 3 — Buon appetito!</h1>
-      <p style="color:var(--text-secondary);margin-top:0.5rem;">
-        学习目标：食物与饮品 · 餐厅点餐 · 酒吧文化 · 礼貌请求 · 名词复数
-      </p>
-      <div class="progress-bar"><div class="fill" style="width:0%"></div></div>
+
+  <!-- Dialogo 6: Prenotazione telefonica -->
+  <h3>6. Prenotazione telefonica · p.42, es.13</h3>
+  <p style="font-size:13px;color:var(--ne-muted);margin-bottom:8px;">电话预订</p>
+  <table class="dialog-table">
+    <tr><td><span class="it" data-audio="u03-phrase-990">A: Ristorante "Da Nino", buonasera.</span></td><td class="zh">A: "达·尼诺"餐厅，晚上好。</td></tr>
+    <tr><td><span class="it" data-audio="u03-phrase-310">B: Buonasera, vorrei prenotare un tavolo.</span></td><td class="zh">B: 晚上好，我想预订一张桌子。</td></tr>
+    <tr><td><span class="it" data-audio="u03-phrase-484">A: Per quante persone?</span></td><td class="zh">A: 几位？</td></tr>
+    <tr><td><span class="it" data-audio="u03-phrase-125">B: Per quattro.</span></td><td class="zh">B: 四位。</td></tr>
+    <tr><td><span class="it" data-audio="u03-phrase-669">A: Per quando? Per stasera?</span></td><td class="zh">A: 什么时候？今晚吗？</td></tr>
+    <tr><td><span class="it" data-audio="u03-phrase-538">B: Sì, per stasera.</span></td><td class="zh">B: 是的，今晚。</td></tr>
+    <tr><td><span class="it" data-audio="u03-phrase-029">A: A che ora?</span></td><td class="zh">A: 几点？</td></tr>
+    <tr><td><span class="it" data-audio="u03-phrase-864">B: Alle 20.</span></td><td class="zh">B: 晚上8点。</td></tr>
+    <tr><td><span class="it" data-audio="u03-phrase-047">A: A che nome, prego?</span></td><td class="zh">A: 请问以谁的名字？</td></tr>
+    <tr><td><span class="it" data-audio="u03-vocab-973">B: Rossi.</span></td><td class="zh">B: 罗西。</td></tr>
+    <tr><td><span class="it" data-audio="u03-phrase-890">A: Va bene, signor Rossi.</span></td><td class="zh">A: 好的，罗西先生。</td></tr>
+    <tr><td><span class="it" data-audio="u03-vocab-266">B: Grazie.</span></td><td class="zh">B: 谢谢。</td></tr>
+    <tr><td><span class="it" data-audio="u03-vocab-147">A: Arrivederci.</span></td><td class="zh">A: 再见。</td></tr>
+  </table>
+</section>
+
+<!-- Vocabolario -->
+<section class="page-section" id="vocabolario">
+  <h2 class="vocab-heading">&#x1F4D6; Vocabolario · 词汇表</h2>
+
+  <h3>饮品 (Bevande)</h3>
+  <table class="vocab-table">
+    <tr><th>意大利语</th><th>词性</th><th>中文</th></tr>
+    <tr><td class="it" data-audio="u03-phrase-920">l'acqua (minerale)</td><td>s.f.</td><td>矿泉水</td></tr>
+    <tr><td class="it" data-audio="u03-phrase-916">l'acqua gasata</td><td>s.f.</td><td>气泡水</td></tr>
+    <tr><td class="it" data-audio="u03-phrase-017">l'acqua frizzante</td><td>s.f.</td><td>气泡水</td></tr>
+    <tr><td class="it" data-audio="u03-phrase-581">l'acqua naturale</td><td>s.f.</td><td>天然无气水</td></tr>
+    <tr><td class="it" data-audio="u03-phrase-107">l'acqua liscia</td><td>s.f.</td><td>天然无气水</td></tr>
+    <tr><td class="it" data-audio="u03-vocab-380">l'aranciata</td><td>s.f.</td><td>橙子汽水</td></tr>
+    <tr><td class="it" data-audio="u03-vocab-850">l'aperitivo</td><td>s.m.</td><td>开胃酒</td></tr>
+    <tr><td class="it" data-audio="u03-phrase-785">il bicchiere di latte</td><td>s.m.</td><td>一杯牛奶</td></tr>
+    <tr><td class="it" data-audio="u03-phrase-757">la birra</td><td>s.f.</td><td>啤酒</td></tr>
+    <tr><td class="it" data-audio="u03-phrase-863">il caffè</td><td>s.m.</td><td>浓缩咖啡</td></tr>
+    <tr><td class="it" data-audio="u03-phrase-440">il caffè macchiato</td><td>s.m.</td><td>浓缩咖啡加少许牛奶</td></tr>
+    <tr><td class="it" data-audio="u03-phrase-673">il caffè corretto</td><td>s.m.</td><td>加烈酒的浓缩咖啡</td></tr>
+    <tr><td class="it" data-audio="u03-phrase-139">il caffè lungo</td><td>s.m.</td><td>淡咖啡（加水）</td></tr>
+    <tr><td class="it" data-audio="u03-phrase-557">il caffè americano</td><td>s.m.</td><td>美式咖啡</td></tr>
+    <tr><td class="it" data-audio="u03-phrase-455">il cappuccino</td><td>s.m.</td><td>卡布奇诺</td></tr>
+    <tr><td class="it" data-audio="u03-phrase-260">la coca (cola)</td><td>s.f.</td><td>可乐</td></tr>
+    <tr><td class="it" data-audio="u03-phrase-754">il ghiaccio</td><td>s.m.</td><td>冰块</td></tr>
+    <tr><td class="it" data-audio="u03-phrase-643">il latte</td><td>s.m.</td><td>牛奶</td></tr>
+    <tr><td class="it" data-audio="u03-phrase-557">la spremuta di pompelmo</td><td>s.f.</td><td>西柚鲜榨汁</td></tr>
+    <tr><td class="it" data-audio="u03-phrase-136">la spremuta di arancia</td><td>s.f.</td><td>橙子鲜榨汁</td></tr>
+    <tr><td class="it" data-audio="u03-phrase-157">lo spumante</td><td>s.m.</td><td>起泡酒</td></tr>
+    <tr><td class="it" data-audio="u03-phrase-911">il succo di frutta</td><td>s.m.</td><td>果汁</td></tr>
+    <tr><td class="it" data-audio="u03-phrase-036">il tè</td><td>s.m.</td><td>茶</td></tr>
+    <tr><td class="it" data-audio="u03-phrase-076">il tè al limone</td><td>s.m.</td><td>柠檬茶</td></tr>
+    <tr><td class="it" data-audio="u03-phrase-673">il vino rosso</td><td>s.m.</td><td>红葡萄酒</td></tr>
+    <tr><td class="it" data-audio="u03-phrase-394">il vino bianco</td><td>s.m.</td><td>白葡萄酒</td></tr>
+    <tr><td class="it" data-audio="u03-phrase-618">il dessert</td><td>s.m.</td><td>甜点</td></tr>
+    <tr><td class="it" data-audio="u03-phrase-348">il dolce</td><td>s.m.</td><td>甜点</td></tr>
+  </table>
+
+  <h3>食品 (Cibo)</h3>
+  <table class="vocab-table">
+    <tr><th>意大利语</th><th>词性</th><th>中文</th></tr>
+    <tr><td class="it" data-audio="u03-vocab-217">l'antipasto</td><td>s.m.</td><td>前菜</td></tr>
+    <tr><td class="it" data-audio="u03-phrase-856">il primo (piatto)</td><td>s.m.</td><td>第一道菜（意面/饭等）</td></tr>
+    <tr><td class="it" data-audio="u03-phrase-818">il secondo (piatto)</td><td>s.m.</td><td>第二道菜（肉/鱼）</td></tr>
+    <tr><td class="it" data-audio="u03-phrase-147">il contorno</td><td>s.m.</td><td>配菜</td></tr>
+    <tr><td class="it" data-audio="u03-phrase-618">il dessert</td><td>s.m.</td><td>甜点</td></tr>
+    <tr><td class="it" data-audio="u03-phrase-348">il dolce</td><td>s.m.</td><td>甜点</td></tr>
+    <tr><td class="it" data-audio="u03-phrase-162">la frutta fresca</td><td>s.f.</td><td>新鲜水果</td></tr>
+    <tr><td class="it" data-audio="u03-vocab-298">spaghetti</td><td>s.m.pl.</td><td>意式细面</td></tr>
+    <tr><td class="it" data-audio="u03-phrase-319">spaghetti ai frutti di mare</td><td>s.m.pl.</td><td>海鲜意面</td></tr>
+    <tr><td class="it" data-audio="u03-vocab-951">tagliatelle</td><td>s.f.pl.</td><td>宽面</td></tr>
+    <tr><td class="it" data-audio="u03-phrase-244">tagliatelle ai funghi</td><td>s.f.pl.</td><td>蘑菇宽面</td></tr>
+    <tr><td class="it" data-audio="u03-vocab-177">tortellini</td><td>s.m.pl.</td><td>意式小馄饨</td></tr>
+    <tr><td class="it" data-audio="u03-phrase-931">tortellini alla panna</td><td>s.m.pl.</td><td>奶油小馄饨</td></tr>
+    <tr><td class="it" data-audio="u03-vocab-789">lasagne</td><td>s.f.pl.</td><td>千层面</td></tr>
+    <tr><td class="it" data-audio="u03-phrase-538">il riso</td><td>s.m.</td><td>米饭</td></tr>
+    <tr><td class="it" data-audio="u03-phrase-430">la minestra</td><td>s.f.</td><td>汤</td></tr>
+    <tr><td class="it" data-audio="u03-phrase-379">la cotoletta</td><td>s.f.</td><td>炸肉排</td></tr>
+    <tr><td class="it" data-audio="u03-phrase-927">la bistecca</td><td>s.f.</td><td>牛排</td></tr>
+    <tr><td class="it" data-audio="u03-vocab-754">l'arrosto</td><td>s.m.</td><td>烤肉</td></tr>
+    <tr><td class="it" data-audio="u03-phrase-219">il pesce</td><td>s.m.</td><td>鱼</td></tr>
+    <tr><td class="it" data-audio="u03-phrase-611">il cornetto</td><td>s.m.</td><td>牛角包（意式）</td></tr>
+    <tr><td class="it" data-audio="u03-phrase-929">la crema</td><td>s.f.</td><td>奶油/奶黄酱</td></tr>
+    <tr><td class="it" data-audio="u03-phrase-427">la marmellata</td><td>s.f.</td><td>果酱</td></tr>
+    <tr><td class="it" data-audio="u03-phrase-405">il toast</td><td>s.m.</td><td>烤三明治</td></tr>
+    <tr><td class="it" data-audio="u03-phrase-757">il formaggio</td><td>s.m.</td><td>奶酪</td></tr>
+    <tr><td class="it" data-audio="u03-phrase-393">il gelato</td><td>s.m.</td><td>冰淇淋</td></tr>
+    <tr><td class="it" data-audio="u03-phrase-552">la panna cotta</td><td>s.f.</td><td>意式奶冻</td></tr>
+    <tr><td class="it" data-audio="u03-phrase-983">il tiramisù</td><td>s.m.</td><td>提拉米苏</td></tr>
+    <tr><td class="it" data-audio="u03-phrase-099">la macedonia</td><td>s.f.</td><td>水果沙拉</td></tr>
+    <tr><td class="it" data-audio="u03-phrase-027">le fragole</td><td>s.f.pl.</td><td>草莓</td></tr>
+    <tr><td class="it" data-audio="u03-phrase-036">il pane</td><td>s.m.</td><td>面包</td></tr>
+    <tr><td class="it" data-audio="u03-phrase-468">la bottiglia</td><td>s.f.</td><td>瓶子</td></tr>
+    <tr><td class="it" data-audio="u03-phrase-569">il menù</td><td>s.m.</td><td>菜单</td></tr>
+    <tr><td class="it" data-audio="u03-phrase-637">il piatto del giorno</td><td>s.m.</td><td>每日特色菜</td></tr>
+    <tr><td class="it" data-audio="u03-phrase-364">il conto</td><td>s.m.</td><td>账单</td></tr>
+  </table>
+
+  <h3>餐厅常用表达</h3>
+  <table class="vocab-table">
+    <tr><th>意大利语</th><th>中文</th></tr>
+    <tr><td class="it" data-audio="u03-phrase-127">Buon appetito!</td><td>祝你好胃口！</td></tr>
+    <tr><td class="it" data-audio="u03-phrase-397">Cosa desidera?</td><td>您想要什么？</td></tr>
+    <tr><td class="it" data-audio="u03-phrase-186">Per me...</td><td>我要...</td></tr>
+    <tr><td class="it" data-audio="u03-vocab-220">Vorrei...</td><td>我想要...（更礼貌）</td></tr>
+    <tr><td class="it" data-audio="u03-vocab-970">Prendo...</td><td>我点...</td></tr>
+    <tr><td class="it" data-audio="u03-phrase-825">Posso avere...?</td><td>我能要...吗？</td></tr>
+    <tr><td class="it" data-audio="u03-phrase-773">Mi porta...?</td><td>请给我拿...好吗？</td></tr>
+    <tr><td class="it" data-audio="u03-phrase-767">Scusi, mi porta ancora...?</td><td>打扰一下，请再给我拿...</td></tr>
+    <tr><td class="it" data-audio="u03-phrase-980">Il conto, per cortesia.</td><td>请结账。</td></tr>
+    <tr><td class="it" data-audio="u03-phrase-588">Il conto, per favore.</td><td>请结账。</td></tr>
+    <tr><td class="it" data-audio="u03-phrase-225">È possibile prenotare un tavolo?</td><td>可以预订一张桌子吗？</td></tr>
+    <tr><td class="it" data-audio="u03-phrase-484">Per quante persone?</td><td>几位？</td></tr>
+    <tr><td class="it" data-audio="u03-phrase-747">A che nome?</td><td>以谁的名字？</td></tr>
+    <tr><td class="it" data-audio="u03-phrase-890">Tutto bene?</td><td>一切都好吗？</td></tr>
+    <tr><td class="it" data-audio="u03-phrase-796">Va bene, tengo.</td><td>好了，我留着（零钱当小费）。</td></tr>
+    <tr><td class="it" data-audio="u03-vocab-952">Subito.</td><td>马上。</td></tr>
+    <tr><td class="it" data-audio="u03-vocab-714">Certo.</td><td>当然。</td></tr>
+    <tr><td class="it" data-audio="u03-vocab-976">Ecco.</td><td>给您/在这儿。</td></tr>
+    <tr><td class="it" data-audio="u03-vocab-707">Altrimenti?</td><td>还有呢？/否则呢？</td></tr>
+    <tr><td class="it" data-audio="u03-phrase-914">Da bere?</td><td>（要）喝的吗？</td></tr>
+    <tr><td class="it" data-audio="u03-phrase-640">Un quarto di...</td><td>四分之一升...</td></tr>
+    <tr><td class="it" data-audio="u03-vocab-149">Mezzo / Mezza...</td><td>半升...</td></tr>
+  </table>
+
+  <h3>食物形容词</h3>
+  <table class="vocab-table">
+    <tr><th>意大利语</th><th>词性</th><th>中文</th></tr>
+    <tr><td class="it" data-audio="u03-vocab-825">caldo</td><td>agg.</td><td>热的</td></tr>
+    <tr><td class="it" data-audio="u03-vocab-593">freddo</td><td>agg.</td><td>冷的</td></tr>
+    <tr><td class="it" data-audio="u03-vocab-992">buono</td><td>agg.</td><td>好吃的/好的</td></tr>
+    <tr><td class="it" data-audio="u03-vocab-545">buon (缩略形式)</td><td>agg.</td><td>好的（用于名词前）</td></tr>
+    <tr><td class="it" data-audio="u03-vocab-355">cattivo</td><td>agg.</td><td>坏的/不好吃的</td></tr>
+  </table>
+</section>
+
+<!-- Grammatica -->
+<section class="page-section" id="grammatica">
+  <h2>&#x1F4DA; Grammatica · 语法点</h2>
+
+  <!-- 1. -ere verbs -->
+  <h3>1. 规则 -ere 动词（现在时）· p.40</h3>
+  <div class="grammar-box">
+    <table>
+      <tr><th>人称</th><th>prendere（拿/取）</th><th>vedere（看见）</th><th>scrivere（写）</th><th>chiedere（问）</th></tr>
+      <tr><td>(io)</td><td class="verb" data-audio="u03-vocab-301">prendo</td><td class="verb" data-audio="u03-vocab-230">vedo</td><td class="verb" data-audio="u03-vocab-465">scrivo</td><td class="verb" data-audio="u03-vocab-957">chiedo</td></tr>
+      <tr><td>(tu)</td><td class="verb" data-audio="u03-vocab-295">prendi</td><td class="verb" data-audio="u03-vocab-224">vedi</td><td class="verb" data-audio="u03-vocab-459">scrivi</td><td class="verb" data-audio="u03-vocab-951">chiedi</td></tr>
+      <tr><td>(lui/lei/Lei)</td><td class="verb" data-audio="u03-vocab-291">prende</td><td class="verb" data-audio="u03-vocab-220">vede</td><td class="verb" data-audio="u03-vocab-455">scrive</td><td class="verb" data-audio="u03-vocab-947">chiede</td></tr>
+      <tr><td>(noi)</td><td class="verb" data-audio="u03-vocab-126">prendiamo</td><td class="verb" data-audio="u03-vocab-847">vediamo</td><td class="verb" data-audio="u03-vocab-740">scriviamo</td><td class="verb" data-audio="u03-vocab-584">chiediamo</td></tr>
+      <tr><td>(voi)</td><td class="verb" data-audio="u03-vocab-670">prendete</td><td class="verb" data-audio="u03-vocab-371">vedete</td><td class="verb" data-audio="u03-vocab-432">scrivete</td><td class="verb" data-audio="u03-vocab-717">chiedete</td></tr>
+      <tr><td>(loro)</td><td class="verb" data-audio="u03-vocab-114">prendono</td><td class="verb" data-audio="u03-vocab-814">vedono</td><td class="verb" data-audio="u03-vocab-875">scrivono</td><td class="verb" data-audio="u03-vocab-161">chiedono</td></tr>
+    </table>
+    <div style="background:#fff3cd;border:1px solid #ffc107;border-radius:6px;padding:10px 14px;margin-top:12px;font-size:13px;">
+      <strong>&#x26A0;&#xFE0F; 规则</strong>: -ere 去掉词尾，加 -o, -i, -e, -iamo, -ete, -ono
     </div>
+    <p style="font-weight:600;margin:12px 0 6px;">例句：</p>
+    <table>
+      <tr><td><span class="it" data-audio="u03-phrase-677">Che cosa prendete?</span></td><td>你们要什么？</td></tr>
+      <tr><td><span class="it" data-audio="u03-phrase-697">Prendo un caffè.</span></td><td>我要一杯咖啡。</td></tr>
+      <tr><td><span class="it" data-audio="u03-phrase-068">Vediamo il menù.</span></td><td>我们看菜单。</td></tr>
+      <tr><td><span class="it" data-audio="u03-phrase-511">Scrivi il tuo nome?</span></td><td>你写你的名字吗？</td></tr>
+      <tr><td><span class="it" data-audio="u03-phrase-451">Loro chiedono il conto.</span></td><td>他们要求结账。</td></tr>
+      <tr><td><span class="it" data-audio="u03-phrase-539">Prende un caffè?</span></td><td>您要一杯咖啡吗？</td></tr>
+    </table>
+  </div>
 
-    <!-- ===== VOCABOLARIO ===== -->
-    <div class="section">
-      <div class="section-header" onclick="toggleSection(this)">
-        <h2>📚 Vocabolario — 核心词汇</h2>
-        <span class="toggle-icon">▼</span>
-      </div>
-      <div class="section-body">
-        <div class="vocab-grid">
-          <div class="vocab-item"><span class="italian speak" data-audio="u03-vocab-001">il caffè</span><span class="chinese">咖啡</span><button class="play-btn" data-audio="u03-vocab-001">🔊</button></div>
-          <div class="vocab-item"><span class="italian speak" data-audio="u03-vocab-002">la pizza</span><span class="chinese">比萨</span><button class="play-btn" data-audio="u03-vocab-002">🔊</button></div>
-          <div class="vocab-item"><span class="italian speak" data-audio="u03-vocab-003">la pasta</span><span class="chinese">意面</span><button class="play-btn" data-audio="u03-vocab-003">🔊</button></div>
-          <div class="vocab-item"><span class="italian speak" data-audio="u03-vocab-004">il vino</span><span class="chinese">葡萄酒</span><button class="play-btn" data-audio="u03-vocab-004">🔊</button></div>
-          <div class="vocab-item"><span class="italian speak" data-audio="u03-vocab-005">il conto</span><span class="chinese">账单</span><button class="play-btn" data-audio="u03-vocab-005">🔊</button></div>
-          <div class="vocab-item"><span class="italian speak" data-audio="u03-vocab-006">il menu</span><span class="chinese">菜单</span><button class="play-btn" data-audio="u03-vocab-006">🔊</button></div>
-          <div class="vocab-item"><span class="italian speak" data-audio="u03-vocab-007">il cameriere</span><span class="chinese">服务员(男)</span><button class="play-btn" data-audio="u03-vocab-007">🔊</button></div>
-          <div class="vocab-item"><span class="italian speak" data-audio="u03-vocab-008">la cameriera</span><span class="chinese">服务员(女)</span><button class="play-btn" data-audio="u03-vocab-008">🔊</button></div>
-          <div class="vocab-item"><span class="italian speak" data-audio="u03-vocab-009">buono</span><span class="chinese">好的/美味的</span><button class="play-btn" data-audio="u03-vocab-009">🔊</button></div>
-          <div class="vocab-item"><span class="italian speak" data-audio="u03-vocab-010">cattivo</span><span class="chinese">坏的/难吃的</span><button class="play-btn" data-audio="u03-vocab-010">🔊</button></div>
-          <div class="vocab-item"><span class="italian speak" data-audio="u03-vocab-011">prendere</span><span class="chinese">拿/要(点餐)</span><button class="play-btn" data-audio="u03-vocab-011">🔊</button></div>
-          <div class="vocab-item"><span class="italian speak" data-audio="u03-vocab-012">vedere</span><span class="chinese">看</span><button class="play-btn" data-audio="u03-vocab-012">🔊</button></div>
-          <div class="vocab-item"><span class="italian speak" data-audio="u03-vocab-013">volere</span><span class="chinese">想要</span><button class="play-btn" data-audio="u03-vocab-013">🔊</button></div>
-          <div class="vocab-item"><span class="italian speak" data-audio="u03-vocab-014">preferire</span><span class="chinese">更喜欢</span><button class="play-btn" data-audio="u03-vocab-014">🔊</button></div>
-          <div class="vocab-item"><span class="italian speak" data-audio="u03-vocab-015">l'acqua</span><span class="chinese">水</span><button class="play-btn" data-audio="u03-vocab-015">🔊</button></div>
-          <div class="vocab-item"><span class="italian speak" data-audio="u03-vocab-016">la birra</span><span class="chinese">啤酒</span><button class="play-btn" data-audio="u03-vocab-016">🔊</button></div>
-          <div class="vocab-item"><span class="italian speak" data-audio="u03-vocab-017">il dolce</span><span class="chinese">甜品</span><button class="play-btn" data-audio="u03-vocab-017">🔊</button></div>
-          <div class="vocab-item"><span class="italian speak" data-audio="u03-vocab-018">l'antipasto</span><span class="chinese">前菜</span><button class="play-btn" data-audio="u03-vocab-018">🔊</button></div>
-          <div class="vocab-item"><span class="italian speak" data-audio="u03-vocab-019">il primo</span><span class="chinese">第一道菜(意面等)</span><button class="play-btn" data-audio="u03-vocab-019">🔊</button></div>
-          <div class="vocab-item"><span class="italian speak" data-audio="u03-vocab-020">il secondo</span><span class="chinese">第二道菜(肉类等)</span><button class="play-btn" data-audio="u03-vocab-020">🔊</button></div>
-        </div>
-      </div>
+  <!-- 2. Other -ere verbs -->
+  <h3>2. 规则 -ere 动词补充 · p.40</h3>
+  <div class="grammar-box">
+    <table>
+      <tr><th>动词</th><th>中文</th><th>用法</th></tr>
+      <tr><td class="verb" data-audio="u03-vocab-608">prendere</td><td>拿、取、点餐</td><td>最常用</td></tr>
+      <tr><td class="verb" data-audio="u03-vocab-309">vedere</td><td>看见</td><td></td></tr>
+      <tr><td class="verb" data-audio="u03-vocab-370">scrivere</td><td>写</td><td></td></tr>
+      <tr><td class="verb" data-audio="u03-vocab-655">chiedere</td><td>问、要求</td><td></td></tr>
+      <tr><td class="verb" data-audio="u03-vocab-804">leggere</td><td>阅读</td><td></td></tr>
+      <tr><td class="verb" data-audio="u03-vocab-339">mettere</td><td>放、放置</td><td></td></tr>
+      <tr><td class="verb" data-audio="u03-vocab-655">rispondere</td><td>回答</td><td></td></tr>
+      <tr><td class="verb" data-audio="u03-vocab-865">vivere</td><td>生活、居住</td><td></td></tr>
+    </table>
+  </div>
+
+  <!-- 3. Verbo volere -->
+  <h3>3. 动词 volere（想要）— 现在时 · p.40</h3>
+  <div class="grammar-box">
+    <table>
+      <tr><th>人称</th><th>变位</th><th>发音</th></tr>
+      <tr><td>io</td><td class="verb" data-audio="u03-vocab-690">voglio</td><td>/ˈvɔʎ.ʎo/</td></tr>
+      <tr><td>tu</td><td class="verb" data-audio="u03-vocab-956">vuoi</td><td>/ˈvwɔi/</td></tr>
+      <tr><td>lui/lei/Lei</td><td class="verb" data-audio="u03-vocab-829">vuole</td><td>/ˈvwɔ.le/</td></tr>
+      <tr><td>noi</td><td class="verb" data-audio="u03-vocab-818">vogliamo</td><td>/voʎˈʎa.mo/</td></tr>
+      <tr><td>voi</td><td class="verb" data-audio="u03-vocab-392">volete</td><td>/voˈle.te/</td></tr>
+      <tr><td>loro</td><td class="verb" data-audio="u03-vocab-317">vogliono</td><td>/ˈvɔʎ.ʎo.no/</td></tr>
+    </table>
+    <div style="background:#fff3cd;border:1px solid #ffc107;border-radius:6px;padding:10px 14px;margin-top:12px;font-size:13px;">
+      <strong>&#x26A0;&#xFE0F; 注意</strong>: volere 是不规则动词，词根变化较大。
     </div>
-
-    <!-- ===== DIALOGHI ===== -->
-    <div class="section">
-      <div class="section-header" onclick="toggleSection(this)">
-        <h2>💬 Dialoghi — 情景对话</h2>
-        <span class="toggle-icon">▼</span>
-      </div>
-      <div class="section-body">
-        <h4 style="margin-bottom:0.5rem;">Dialogo 1: Al bar</h4>
-        <div class="dialogue" id="dialogo1">
-          <div class="line">
-            <span class="speaker">Cliente:</span>
-            <div class="text"><span class="ita speak" data-audio="u03-dialog-001">Buongiorno! Vorrei un caffè, per favore.</span><div class="translation">早上好！我想要一杯咖啡。</div></div>
-          </div>
-          <div class="line">
-            <span class="speaker">Barista:</span>
-            <div class="text"><span class="ita speak" data-audio="u03-dialog-002">Buongiorno! Lo prendi qui o da asporto?</span><div class="translation">早上好！您在这里喝还是带走？</div></div>
-          </div>
-          <div class="line">
-            <span class="speaker">Cliente:</span>
-            <div class="text"><span class="ita speak" data-audio="u03-dialog-003">Lo prendo qui. Quanto costa?</span><div class="translation">在这里喝。多少钱？</div></div>
-          </div>
-          <div class="line">
-            <span class="speaker">Barista:</span>
-            <div class="text"><span class="ita speak" data-audio="u03-dialog-004">Un euro e venti centesimi.</span><div class="translation">1欧元20分。</div></div>
-          </div>
-          <div class="line">
-            <span class="speaker">Cliente:</span>
-            <div class="text"><span class="ita speak" data-audio="u03-dialog-005">Ecco. Grazie!</span><div class="translation">给你。谢谢！</div></div>
-          </div>
-          <button class="check-btn" onclick="NEAudio.playAll(this.closest('.dialogue'))">🔊 播放全部对话</button>
-        </div>
-
-        <h4 style="margin:1.5rem 0 0.5rem;">Dialogo 2: Al ristorante</h4>
-        <div class="dialogue" id="dialogo2">
-          <div class="line">
-            <span class="speaker">Cameriere:</span>
-            <div class="text"><span class="ita speak" data-audio="u03-dialog-006">Buonasera, avete prenotato?</span><div class="translation">晚上好，你们预订了吗？</div></div>
-          </div>
-          <div class="line">
-            <span class="speaker">Marco:</span>
-            <div class="text"><span class="ita speak" data-audio="u03-dialog-007">Buonasera, sì, abbiamo prenotato per due.</span><div class="translation">晚上好，是的，我们预订了两人位。</div></div>
-          </div>
-          <div class="line">
-            <span class="speaker">Cameriere:</span>
-            <div class="text"><span class="ita speak" data-audio="u03-dialog-008">Perfetto. Ecco il menu. Cosa desiderate?</span><div class="translation">好的。这是菜单。你们想要什么？</div></div>
-          </div>
-          <div class="line">
-            <span class="speaker">Marco:</span>
-            <div class="text"><span class="ita speak" data-audio="u03-dialog-009">Io prendo la pasta al pomodoro e un'insalata.</span><div class="translation">我要番茄意面和一份沙拉。</div></div>
-          </div>
-          <div class="line">
-            <span class="speaker">Laura:</span>
-            <div class="text"><span class="ita speak" data-audio="u03-dialog-010">Per me, la pizza margherita e un'acqua naturale.</span><div class="translation">我要玛格丽特比萨和一瓶矿泉水。</div></div>
-          </div>
-          <button class="check-btn" onclick="NEAudio.playAll(this.closest('.dialogue'))">🔊 播放全部对话</button>
-        </div>
-
-        <h4 style="margin:1.5rem 0 0.5rem;">Dialogo 3: Il conto, per favore</h4>
-        <div class="dialogue" id="dialogo3">
-          <div class="line">
-            <span class="speaker">Marco:</span>
-            <div class="text"><span class="ita speak" data-audio="u03-dialog-011">Scusi, cameriere, il conto, per favore.</span><div class="translation">打扰一下，服务员，请买单。</div></div>
-          </div>
-          <div class="line">
-            <span class="speaker">Cameriere:</span>
-            <div class="text"><span class="ita speak" data-audio="u03-dialog-012">Subito. Sono 32 euro e 50.</span><div class="translation">马上来。一共32欧50分。</div></div>
-          </div>
-          <div class="line">
-            <span class="speaker">Marco:</span>
-            <div class="text"><span class="ita speak" data-audio="u03-dialog-013">Ecco 35 euro, tenga il resto.</span><div class="translation">给你35欧，不用找了。</div></div>
-          </div>
-          <div class="line">
-            <span class="speaker">Cameriere:</span>
-            <div class="text"><span class="ita speak" data-audio="u03-dialog-014">Grazie mille! Buonasera!</span><div class="translation">非常感谢！晚上好！</div></div>
-          </div>
-          <button class="check-btn" onclick="NEAudio.playAll(this.closest('.dialogue'))">🔊 播放全部对话</button>
-        </div>
-      </div>
-    </div>
-
-    <!-- ===== GRAMMATICA ===== -->
-    <div class="section">
-      <div class="section-header" onclick="toggleSection(this)">
-        <h2>📐 Grammatica — 语法详解</h2>
-        <span class="toggle-icon">▼</span>
-      </div>
-      <div class="section-body">
-        <div class="grammar-box">
-          <h4>1. -ERE 动词变位 (prendere, vedere)</h4>
-          <table>
-            <tr><th>人称</th><th>prendere</th><th>vedere</th><th>中文</th></tr>
-            <tr><td>io</td><td>prendo</td><td>vedo</td><td>我</td></tr>
-            <tr><td>tu</td><td>prendi</td><td>vedi</td><td>你</td></tr>
-            <tr><td>lui/lei/Lei</td><td>prende</td><td>vede</td><td>他/她/您</td></tr>
-            <tr><td>noi</td><td>prendiamo</td><td>vediamo</td><td>我们</td></tr>
-            <tr><td>voi</td><td>prendete</td><td>vedete</td><td>你们</td></tr>
-            <tr><td>loro</td><td>prendono</td><td>vedono</td><td>他们</td></tr>
-          </table>
-          <p class="example">📌 规则：去掉 -ERE，加 -o, -i, -e, -iamo, -ete, -ono<br>
-          Prendo un caffè. (我要一杯咖啡。) / Vedi quel ristorante? (你看到那家餐厅吗？)</p>
-        </div>
-
-        <div class="grammar-box">
-          <h4>2. 动词 volere (想要) 的变位</h4>
-          <table>
-            <tr><th>人称</th><th>变位</th><th>中文</th></tr>
-            <tr><td>io</td><td>voglio</td><td>我想要</td></tr>
-            <tr><td>tu</td><td>vuoi</td><td>你想要</td></tr>
-            <tr><td>lui/lei/Lei</td><td>vuole</td><td>他/她/您想要</td></tr>
-            <tr><td>noi</td><td>vogliamo</td><td>我们想要</td></tr>
-            <tr><td>voi</td><td>volete</td><td>你们想要</td></tr>
-            <tr><td>loro</td><td>vogliono</td><td>他们想要</td></tr>
-          </table>
-          <p class="example">📌 Voglio un caffè. (我想要一杯咖啡。)<br>
-          Cosa vuoi mangiare? (你想吃什么？)</p>
-        </div>
-
-        <div class="grammar-box">
-          <h4>3. 动词 preferire (更喜欢) — -IRE 动词 (+ -isc- 后缀)</h4>
-          <table>
-            <tr><th>人称</th><th>变位</th><th>中文</th></tr>
-            <tr><td>io</td><td>preferisco</td><td>我更喜欢</td></tr>
-            <tr><td>tu</td><td>preferisci</td><td>你更喜欢</td></tr>
-            <tr><td>lui/lei/Lei</td><td>preferisce</td><td>他/她/您更喜欢</td></tr>
-            <tr><td>noi</td><td>preferiamo</td><td>我们更喜欢</td></tr>
-            <tr><td>voi</td><td>preferite</td><td>你们更喜欢</td></tr>
-            <tr><td>loro</td><td>preferiscono</td><td>他们更喜欢</td></tr>
-          </table>
-          <p class="example">📌 Preferisco la pizza. (我更喜欢比萨。)<br>
-          Che cosa preferisci? (你更喜欢什么？)</p>
-        </div>
-
-        <div class="grammar-box">
-          <h4>4. 名词复数 (Il plurale dei nomi)</h4>
-          <table>
-            <tr><th>词尾</th><th>单数 → 复数</th><th>例子</th></tr>
-            <tr><td>-o (阳)</td><td>-o → -i</td><td>libro → libri / vino → vini</td></tr>
-            <tr><td>-a (阴)</td><td>-a → -e</td><td>casa → case / pizza → pizze</td></tr>
-            <tr><td>-e (阳/阴)</td><td>-e → -i</td><td>caffè → caffè / lezione → lezioni</td></tr>
-            <tr><td>重音结尾</td><td>不变</td><td>caffè / città / università</td></tr>
-          </table>
-          <p class="example">📌 注意例外：uomo → uomini, uovo → uova, problema → problemi</p>
-        </div>
-
-        <div class="grammar-box">
-          <h4>5. 礼貌用语 (Espressioni di cortesia)</h4>
-          <table>
-            <tr><th>意大利语</th><th>中文</th></tr>
-            <tr><td>per favore</td><td>请</td></tr>
-            <tr><td>per piacere</td><td>请 (更礼貌)</td></tr>
-            <tr><td>grazie</td><td>谢谢</td></tr>
-            <tr><td>grazie mille</td><td>非常感谢</td></tr>
-            <tr><td>prego</td><td>不客气</td></tr>
-            <tr><td>mi dispiace</td><td>抱歉</td></tr>
-          </table>
-          <p class="example">📌 Vorrei il conto, per favore. (我想要账单，请。)<br>
-          Buon appetito! (祝你好胃口！)</p>
-        </div>
-
-        <div class="grammar-box">
-          <h4>6. 表达"想要"的礼貌形式</h4>
-          <p class="example">📌 Vorrei (+ infinito o nome) = 我想要 (条件式，非常礼貌)<br>
-          Vorrei un caffè. (我想要一杯咖啡。)<br>
-          Vorrei ordinare. (我想要点餐。)<br>
-          Vorrei vedere il menu. (我想看一下菜单。)</p>
-        </div>
-      </div>
-    </div>
-
-    <!-- ===== ESERCIZI ===== -->
-    <div class="section">
-      <div class="section-header" onclick="toggleSection(this)">
-        <h2>✏️ Esercizi — 交互练习</h2>
-        <span class="toggle-icon">▼</span>
-      </div>
-      <div class="section-body">
-        <p style="margin-bottom:1rem;">得分: <strong id="quiz-score">0/0</strong></p>
-
-        <div class="exercise" data-type="multiple" data-correct="prendo">
-          <h4>Esercizio 1: -ERE 动词变位</h4>
-          <div class="question">Io _____ un caffè.</div>
-          <div class="options">
-            <label><input type="radio" name="q1" value="prendi"> prendi</label>
-            <label><input type="radio" name="q1" value="prendo"> prendo</label>
-            <label><input type="radio" name="q1" value="prende"> prende</label>
-          </div>
-          <button class="check-btn">检查答案</button>
-          <div class="feedback"></div>
-        </div>
-
-        <div class="exercise" data-type="multiple" data-correct="voglio">
-          <h4>Esercizio 2: volere 的变位</h4>
-          <div class="question">Io _____ una pizza margherita.</div>
-          <div class="options">
-            <label><input type="radio" name="q2" value="vuoi"> vuoi</label>
-            <label><input type="radio" name="q2" value="vogliono"> vogliono</label>
-            <label><input type="radio" name="q2" value="voglio"> voglio</label>
-          </div>
-          <button class="check-btn">检查答案</button>
-          <div class="feedback"></div>
-        </div>
-
-        <div class="exercise" data-type="multiple" data-correct="preferisco">
-          <h4>Esercizio 3: preferire 的变位</h4>
-          <div class="question">Io _____ il vino rosso.</div>
-          <div class="options">
-            <label><input type="radio" name="q3" value="preferisco"> preferisco</label>
-            <label><input type="radio" name="q3" value="preferisci"> preferisci</label>
-            <label><input type="radio" name="q3" value="preferisce"> preferisce</label>
-          </div>
-          <button class="check-btn">检查答案</button>
-          <div class="feedback"></div>
-        </div>
-
-        <div class="exercise" data-type="multiple" data-correct="pizze">
-          <h4>Esercizio 4: 名词复数</h4>
-          <div class="question">"Quante _____ prendete?" (pizza)</div>
-          <div class="options">
-            <label><input type="radio" name="q4" value="pizzas"> pizzas</label>
-            <label><input type="radio" name="q4" value="pizze"> pizze</label>
-            <label><input type="radio" name="q4" value="pizzi"> pizzi</label>
-          </div>
-          <button class="check-btn">检查答案</button>
-          <div class="feedback"></div>
-        </div>
-
-        <div class="exercise" data-type="multiple" data-correct="Buon appetito">
-          <h4>Esercizio 5: 用餐礼仪</h4>
-          <div class="question">上菜时服务员会说：</div>
-          <div class="options">
-            <label><input type="radio" name="q5" value="Buon appetito"> Buon appetito</label>
-            <label><input type="radio" name="q5" value="Buongiorno"> Buongiorno</label>
-            <label><input type="radio" name="q5" value="Arrivederci"> Arrivederci</label>
-          </div>
-          <button class="check-btn">检查答案</button>
-          <div class="feedback"></div>
-        </div>
-
-        <div class="exercise" data-type="fill">
-          <h4>Esercizio 6: 填空 — 餐厅点餐</h4>
-          <div class="question">
-            Buonasera! <input type="text" class="fill-input" data-answer="Vorrei" placeholder="?"> un tavolo per due.
-            <input type="text" class="fill-input" data-answer="Prendo" placeholder="?"> la pasta al pomodoro.
-            Mia moglie <input type="text" class="fill-input" data-answer="prende" placeholder="?"> la pizza.
-            Il cibo è molto <input type="text" class="fill-input" data-answer="buono" placeholder="?">!
-          </div>
-          <button class="check-btn">检查答案</button>
-          <div class="feedback"></div>
-        </div>
-      </div>
-    </div>
-
-    <!-- ===== FLASHCARDS ===== -->
-    <div class="section">
-      <div class="section-header" onclick="toggleSection(this)">
-        <h2>🃏 Flashcard — 单词卡片</h2>
-        <span class="toggle-icon">▼</span>
-      </div>
-      <div class="section-body">
-        <div id="flashcard-deck"></div>
-        <script>
-          const deck = new FlashCardDeck([
-            { front: 'il caffè', back: '咖啡', example: 'Prendo un caffè.' },
-            { front: 'la pizza', back: '比萨', example: 'La pizza margherita è buona.' },
-            { front: 'la pasta', back: '意面', example: 'La pasta al pomodoro.' },
-            { front: 'il vino', back: '葡萄酒', example: 'Il vino rosso è buono.' },
-            { front: 'il conto', back: '账单', example: 'Il conto, per favore.' },
-            { front: 'prendere', back: '拿 / 要', example: 'Cosa prendi?' },
-            { front: 'volere', back: '想要', example: 'Voglio un gelato.' },
-            { front: 'preferire', back: '更喜欢', example: 'Preferisco il tè.' },
-            { front: 'buono', back: '美味的 / 好的', example: 'Questo piatto è buono.' },
-            { front: 'la birra', back: '啤酒', example: 'Una birra, per favore.' },
-          ]);
-          document.addEventListener('DOMContentLoaded', () => deck.render('flashcard-deck'));
-        </script>
-      </div>
-    </div>
-
-    <!-- ===== RIEPILOGO ===== -->
-    <div class="section">
-      <div class="section-header" onclick="toggleSection(this)">
-        <h2>📝 Riepilogo — 本单元总结</h2>
-        <span class="toggle-icon">▼</span>
-      </div>
-      <div class="section-body">
-        <p>✅ 在本单元中，你学到了：</p>
-        <ul style="margin:1rem 0;padding-left:1.5rem;line-height:2;">
-          <li>食物和饮品的词汇</li>
-          <li>-ERE 动词变位：<strong>prendere, vedere</strong></li>
-          <li>动词 <strong>volere</strong> 的变位</li>
-          <li>-IRE 动词 (加 -isc-)：<strong>preferire</strong></li>
-          <li>名词复数规则：<strong>-o → -i, -a → -e, -e → -i</strong></li>
-          <li>礼貌用语：<strong>per favore, grazie, prego</strong></li>
-          <li>餐厅点餐句型</li>
-        </ul>
-        <p style="text-align:center;margin-top:1.5rem;">
-          <a href="unit4.html" class="check-btn" style="text-decoration:none;display:inline-block;">继续 → Unità 4: Tempo libero</a>
-        </p>
-      </div>
+    <p style="font-weight:600;margin:12px 0 6px;">例句：</p>
+    <table>
+      <tr><td><span class="it" data-audio="u03-phrase-012">Voglio un caffè.</span></td><td>我想要一杯咖啡。</td></tr>
+      <tr><td><span class="it" data-audio="u03-phrase-526">Vuole il menù?</span></td><td>您要看菜单吗？</td></tr>
+      <tr><td><span class="it" data-audio="u03-phrase-774">Che cosa vuoi?</span></td><td>你想要什么？</td></tr>
+      <tr><td><span class="it" data-audio="u03-phrase-505">Vogliamo prenotare un tavolo.</span></td><td>我们想预订一张桌子。</td></tr>
+      <tr><td><span class="it" data-audio="u03-phrase-382">Volete dell'acqua?</span></td><td>你们要水吗？</td></tr>
+      <tr><td><span class="it" data-audio="u03-phrase-184">Loro vogliono il conto.</span></td><td>他们要结账。</td></tr>
+    </table>
+    <div style="background:#e8f8f5;border:1px solid #1abc9c;border-radius:6px;padding:10px 14px;margin-top:12px;font-size:13px;">
+      <strong>&#x1F4AC; 礼貌形式</strong>: 使用 condizionale（条件式）会更礼貌——<strong>vorrei</strong>（我想要）<br>
+      <span class="it" data-audio="u03-phrase-748">Vorrei un caffè.</span> — 我想要一杯咖啡。（更礼貌）<br>
+      <span class="it" data-audio="u03-phrase-768">Vorrei prenotare un tavolo.</span> — 我想预订一张桌子。
     </div>
   </div>
 
-  
-
-    <div class="nav-buttons">
-      <a class="prev" href="unita-2.html">← 上一单元</a>
-      <a class="home" href="index.html">📚 返回第一册</a>
-      <a href="unita-4.html">下一单元 →</a>
+  <!-- 4. Verbo preferire -->
+  <h3>4. 动词 preferire（更喜欢）— 现在时 · p.40</h3>
+  <div class="grammar-box">
+    <table>
+      <tr><th>人称</th><th>变位</th><th>中文</th></tr>
+      <tr><td>io</td><td class="verb" data-audio="u03-vocab-190">preferisco</td><td>我更喜欢</td></tr>
+      <tr><td>tu</td><td class="verb" data-audio="u03-vocab-184">preferisci</td><td>你更喜欢</td></tr>
+      <tr><td>lui/lei/Lei</td><td class="verb" data-audio="u03-vocab-180">preferisce</td><td>他/她/您更喜欢</td></tr>
+      <tr><td>noi</td><td class="verb" data-audio="u03-vocab-185">preferiamo</td><td>我们更喜欢</td></tr>
+      <tr><td>voi</td><td class="verb" data-audio="u03-vocab-391">preferite</td><td>你们更喜欢</td></tr>
+      <tr><td>loro</td><td class="verb" data-audio="u03-vocab-336">preferiscono</td><td>他们更喜欢</td></tr>
+    </table>
+    <div style="background:#fff3cd;border:1px solid #ffc107;border-radius:6px;padding:10px 14px;margin-top:12px;font-size:13px;">
+      <strong>&#x26A0;&#xFE0F; 注意</strong>: preferire 属于 <strong>-isco 型</strong> -ire 动词变位，在 io, tu, lui/lei/Lei, loro 的词尾前插入 <strong>-isc-</strong>。<br>
+      更多 -isco 型动词：<span class="it" data-audio="u03-vocab-206">finire</span>（完成）, <span class="it" data-audio="u03-vocab-857">capire</span>（理解）, <span class="it" data-audio="u03-vocab-997">pulire</span>（清洁）, <span class="it" data-audio="u03-vocab-707">spedire</span>（寄送）
     </div>
+    <p style="font-weight:600;margin:12px 0 6px;">例句：</p>
+    <table>
+      <tr><td><span class="it" data-audio="u03-phrase-484">Preferisco il vino rosso.</span></td><td>我更喜欢红酒。</td></tr>
+      <tr><td><span class="it" data-audio="u03-dialog-379">Preferisci la pizza o la pasta?</span></td><td>你更喜欢披萨还是意面？</td></tr>
+      <tr><td><span class="it" data-audio="u03-phrase-468">Lui preferisce il caffè.</span></td><td>他更喜欢咖啡。</td></tr>
+      <tr><td><span class="it" data-audio="u03-phrase-280">Preferiamo il tè.</span></td><td>我们更喜欢茶。</td></tr>
+      <tr><td><span class="it" data-audio="u03-phrase-701">Preferite qui o là?</span></td><td>你们更喜欢这里还是那里？</td></tr>
+      <tr><td><span class="it" data-audio="u03-phrase-767">Loro preferiscono la birra.</span></td><td>他们更喜欢啤酒。</td></tr>
+    </table>
+  </div>
+
+  <!-- 5. Plurale dei sostantivi -->
+  <h3>5. 名词复数 (Il plurale dei sostantivi) · p.41</h3>
+  <div class="grammar-box">
+    <table>
+      <tr><th>规则</th><th>单数</th><th>复数</th><th>说明</th></tr>
+      <tr><td><strong>-o → -i</strong></td><td>il gelato</td><td>i gelati</td><td>阳性名词</td></tr>
+      <tr><td><strong>-a → -e</strong></td><td>la pizza</td><td>le pizze</td><td>阴性名词</td></tr>
+      <tr><td><strong>-e → -i</strong></td><td>il ristorante</td><td>i ristoranti</td><td>阳/阴性均可</td></tr>
+      <tr><td></td><td>la notte</td><td>le notti</td><td></td></tr>
+      <tr><td><strong>-ca → -che</strong></td><td>la cuoca</td><td>le cuoche</td><td>保持[k]音</td></tr>
+      <tr><td><strong>-ga → -ghe</strong></td><td>la collega</td><td>le colleghe</td><td>保持[g]音</td></tr>
+      <tr><td><strong>-co → -chi</strong></td><td>il cuoco</td><td>i cuochi</td><td>一般规则</td></tr>
+      <tr><td><strong>-co → -ci</strong>（重音在倒数第三音节）</td><td>il medico</td><td>i medici</td><td>例外</td></tr>
+      <tr><td><strong>-go → -ghi</strong></td><td>l'albergo</td><td>gli alberghi</td><td></td></tr>
+      <tr><td><strong>-go → -gi</strong>（重音在倒数第三音节）</td><td>lo psicologo</td><td>gli psicologi</td><td></td></tr>
+      <tr><td><strong>-cia/-gia → -ce/-ge</strong>（辅音前）</td><td>la mancia</td><td>le mance</td><td>i消失</td></tr>
+      <tr><td></td><td>la spiaggia</td><td>le spiagge</td><td></td></tr>
+      <tr><td><strong>-cia/-gia → -cie/-gie</strong>（元音前或重读i）</td><td>la farmacia</td><td>le farmacie</td><td>保留i</td></tr>
+      <tr><td>重读结尾不变</td><td>il caffè</td><td>i caffè</td><td></td></tr>
+      <tr><td>辅音结尾不变</td><td>il bar</td><td>i bar</td><td></td></tr>
+      <tr><td>缩写词不变</td><td>la foto</td><td>le foto</td><td></td></tr>
+      <tr><td><strong>-io → -i</strong>（非重读i）</td><td>l'orario</td><td>gli orari</td><td>去掉o，双i简化</td></tr>
+      <tr><td><strong>-io → -ii</strong>（重读i）</td><td>lo zio</td><td>gli zii</td><td>保留双i</td></tr>
+    </table>
+    <p style="font-weight:600;margin:12px 0 6px;">例句：</p>
+    <table>
+      <tr><td><span class="it" data-audio="u03-phrase-511">Un cornetto, due cornetti.</span></td><td>一个牛角包，两个牛角包。</td></tr>
+      <tr><td><span class="it" data-audio="u03-phrase-650">Un aperitivo, due aperitivi.</span></td><td>一杯开胃酒，两杯开胃酒。</td></tr>
+      <tr><td><span class="it" data-audio="u03-phrase-256">Un caffè, due caffè.</span></td><td>一杯咖啡，两杯咖啡。（不变）</td></tr>
+      <tr><td><span class="it" data-audio="u03-phrase-918">Un toast, due toast.</span></td><td>一份烤三明治，两份烤三明治。（不变）</td></tr>
+      <tr><td><span class="it" data-audio="u03-dialog-184">La pizza è buona, le pizze sono buone.</span></td><td>披萨好吃，披萨们好吃。</td></tr>
+      <tr><td><span class="it" data-audio="u03-dialog-415">Il ristorante è aperto, i ristoranti sono aperti.</span></td><td>餐厅开门了，餐厅都开门了。</td></tr>
+    </table>
+  </div>
+
+  <!-- 6. Plural determinative articles -->
+  <h3>6. 复数定冠词 (Articoli determinativi plurali) · p.41</h3>
+  <div class="grammar-box">
+    <table>
+      <tr><th>单数</th><th>复数</th><th>示例</th></tr>
+      <tr><td>il</td><td class="verb">i</td><td>il libro → i libri</td></tr>
+      <tr><td>lo</td><td class="verb">gli</td><td>lo studente → gli studenti</td></tr>
+      <tr><td>l'（阳性）</td><td class="verb">gli</td><td>l'amico → gli amici</td></tr>
+      <tr><td>la</td><td class="verb">le</td><td>la casa → le case</td></tr>
+      <tr><td>l'（阴性）</td><td class="verb">le</td><td>l'amica → le amiche</td></tr>
+    </table>
+  </div>
+
+  <!-- 7. bene vs buono -->
+  <h3>7. bene（好）vs. buono（好的）· p.41</h3>
+  <div class="grammar-box">
+    <table>
+      <tr><th>词</th><th>词性</th><th>用法</th><th>例句</th></tr>
+      <tr><td class="verb">bene</td><td>avv.（副词）</td><td>修饰动词</td><td class="it" data-audio="u03-phrase-987">Sto bene. / <span data-audio="u03-phrase-601">Parlo bene italiano.</span></td></tr>
+      <tr><td class="verb">buono</td><td>agg.（形容词）</td><td>修饰名词</td><td class="it" data-audio="u03-phrase-797">Un <strong>buon</strong> caffè. / <span data-audio="u03-phrase-432">La pizza è buona.</span></td></tr>
+    </table>
+    <div style="background:#fff3cd;border:1px solid #ffc107;border-radius:6px;padding:10px 14px;margin-top:12px;font-size:13px;">
+      <strong>&#x26A0;&#xFE0F; buono 的缩略形式</strong>:<br>
+      • <strong>buon</strong>（用于阳性名词前，辅音或元音皆可）: un <strong>buon</strong> libro, un <strong>buon</strong> amico<br>
+      • <strong>buona</strong>（阴性）: una <strong>buona</strong> idea<br>
+      • <strong>buoni</strong>（阳性复数）: <strong>buoni</strong> amici<br>
+      • <strong>buone</strong>（阴性复数）: <strong>buone</strong> amiche
+    </div>
+    <p style="font-weight:600;margin:12px 0 6px;">例句：</p>
+    <table>
+      <tr><td><span class="it" data-audio="u03-phrase-911">Questo ristorante è molto buono.</span></td><td>这家餐厅很好（吃的）。</td></tr>
+      <tr><td><span class="it" data-audio="u03-phrase-422">Parli molto bene l'italiano.</span></td><td>你意大利语说得很好。</td></tr>
+      <tr><td><span class="it" data-audio="u03-phrase-270">È un buon vino.</span></td><td>这是一种好酒。</td></tr>
+      <tr><td><span class="it" data-audio="u03-phrase-351">La pasta è buona.</span></td><td>意面很好吃。</td></tr>
+      <tr><td><span class="it" data-audio="u03-phrase-079">Oggi sto bene.</span></td><td>我今天很好。</td></tr>
+    </table>
+  </div>
+
+  <!-- 8. Interrogativi estesi -->
+  <h3>8. 疑问词扩展</h3>
+  <div class="grammar-box">
+    <table>
+      <tr><th>疑问词</th><th>用法</th><th>例句</th><th>中文</th></tr>
+      <tr><td class="verb">Che cosa</td><td>什么（完整形式）</td><td class="it" data-audio="u03-phrase-677">Che cosa prendete?</td><td>你们要什么？</td></tr>
+      <tr><td class="verb">Che</td><td>什么（简略形式）</td><td class="it" data-audio="u03-phrase-106">Che prendete?</td><td>你们要什么？</td></tr>
+      <tr><td class="verb">Cosa</td><td>什么（口语形式）</td><td class="it" data-audio="u03-phrase-593">Cosa prendete?</td><td>你们要什么？</td></tr>
+      <tr><td class="verb">Quali</td><td>哪些（quale的复数）</td><td class="it" data-audio="u03-phrase-076">Quali piatti avete?</td><td>你们有哪些菜？</td></tr>
+      <tr><td class="verb">Quante/i</td><td>多少</td><td class="it" data-audio="u03-phrase-896">Quante persone? / <span data-audio="u03-phrase-905">Quanti anni hai?</span></td><td>几位？/你几岁？</td></tr>
+    </table>
+  </div>
+</section>
+
+<!-- Caffè Culturale -->
+<section class="page-section" id="cultura">
+  <h2>&#x2615; Caffè Culturale 3 · p.46</h2>
+
+  <h3>&#x1F3DB;&#xFE0F; Buon appetito!（祝你好胃口！）</h3>
+
+  <div class="cultura-box">
+    <p style="font-weight:600;margin-bottom:8px;">Testo originale (意大利原文):</p>
+    <p class="it" data-audio="u03-dialog-026">In Italia il cappuccino si beve solo a colazione. Dopo pranzo o dopo cena gli italiani ordinano un caffè (espresso). Il caffè è una tradizione importante: al bar si beve in piedi al bancone.</p>
+    <p class="it" data-audio="u03-dialog-779">Per pagare il conto al ristorante, spesso si usa il sistema "alla romana": ognuno paga la sua parte.</p>
+    <p class="it" data-audio="u03-dialog-523">La mancia non è obbligatoria, ma se vuoi puoi lasciare qualche spicciolo sul tavolo.</p>
+  </div>
+
+  <div class="cultura-box">
+    <p style="font-weight:600;margin-bottom:8px;">中文翻译:</p>
+    <p>在意大利，卡布奇诺只在早餐时喝。午餐或晚餐后，意大利人会点浓缩咖啡。咖啡是一种重要的传统：在酒吧，人们站在柜台前喝。</p>
+    <p>在餐厅结账时，通常采用"罗马式"方式：每个人付自己那份。</p>
+    <p>小费不是强制的，但如果你愿意，可以在桌上留一些零钱。</p>
+  </div>
+
+  <div style="background:#e8f8f5;border:1px solid #1abc9c;border-radius:8px;padding:12px 16px;margin:16px 0;font-size:13px;">
+    <strong>&#x1F4AC; 文化对比问题:</strong><br>
+    • Nel tuo Paese i pasti principali sono simili a quelli italiani? — 在你的国家，主餐和意大利相似吗？<br>
+    • A che ora si pranza e si cena? — 几点吃午餐和晚餐？
+  </div>
+</section>
+
+<!-- Videocorso -->
+<section class="page-section" id="videocorso">
+  <h2>&#x1F39B;&#xFE0F; Videocorso 3 — Un pranzo veloce（快速午餐）· p.44-45</h2>
+
+  <p style="font-weight:600;font-size:14px;margin-bottom:8px;">Prima di guardare il video (es.1, p.44):</p>
+  <ul style="font-size:14px;color:var(--ne-muted);margin:0 0 16px 20px;">
+    <li>观察视频截图。Chi sono? Dove sono? Che cosa fanno?（他们是谁？在哪里？在做什么？）</li>
+  </ul>
+
+  <p style="font-weight:600;font-size:14px;margin-bottom:8px;">Mentre guardi (es.2-3, p.44):</p>
+  <p style="font-size:14px;color:var(--ne-muted);margin-bottom:8px;"><strong>es.2</strong>: 看视频并回答：Il pranzo è...（午餐是...）</p>
+  <ul style="font-size:14px;color:var(--ne-muted);margin:0 0 12px 20px;">
+    <li>&#x2610; in un ristorante elegante（在优雅餐厅）</li>
+    <li>&#x2610; in un bar veloce（在快吧）</li>
+    <li>&#x2610; molto veloce（很快）</li>
+  </ul>
+  <p style="font-size:14px;color:var(--ne-muted);margin-bottom:8px;"><strong>es.3</strong>: 看视频并判断正误。</p>
+
+  <p style="font-weight:600;font-size:14px;margin:16px 0 8px;">Dopo aver guardato (es.4-5, p.45):</p>
+  <ul style="font-size:14px;color:var(--ne-muted);margin:0 0 16px 20px;">
+    <li><strong>es.4</strong>: 配对对话中的句子</li>
+    <li><strong>es.5</strong>: 角色扮演——在酒吧点餐</li>
+  </ul>
+
+  <div style="background:#e8f8f5;border:1px solid #1abc9c;border-radius:8px;padding:12px 16px;margin:16px 0;font-size:13px;">
+    <strong>&#x1F3AD; Esercizi — Lezione 3（练习册部分）p.154-156:</strong><br>
+    &bull; 食物词汇练习<br>
+    &bull; -ere动词变位填空<br>
+    &bull; 复数形式练习<br>
+    &bull; 对话重组等
+  </div>
+</section>
+
+<div class="nav-buttons">
+  <a href="unita-2.html">&larr; Precedente</a>
+  <a href="index.html" class="home-btn">Torna al corso</a>
+  <a href="unita-4.html">Successiva &rarr;</a>
 </div>
 
-<div class="audio-status" id="audio-status">🔇 音频待上传</div>
-<footer style="background:#2d3436;color:#b2bec3;padding:2rem;text-align:center;margin-top:2rem;">
-  <p style="color:#fff;font-weight:700;">🇮🇹 Nuovo Espresso Plus 1 · Unità 3 — Buon appetito!</p>
-  <p style="font-size:.85rem;">面向中国学习者的意中对照学习站 · 音频为外置录音接口</p>
+<footer class="site-footer">
+  <div class="footer-logo">NUOVO Espresso Plus 1</div>
+  <p>Corso di lingua italiana per stranieri · Livello A1</p>
+  <p style="margin-top:8px;opacity:0.6;">Luciana Ziglio • Giovanna Rizzo · ALMA Edizioni</p>
 </footer>
-<script src="../assets/js/audio.js"></script>
-<script src="../assets/js/main.js"></script>
+
+<script>
+  window.addEventListener('scroll', () => {
+    const st = document.documentElement.scrollTop;
+    const sh = document.documentElement.scrollHeight - window.innerHeight;
+    document.getElementById('scrollProgress').style.width = (st/sh*100) + '%';
+    document.getElementById('topNav').classList.toggle('scrolled', st > 50);
+  });
+</script>
+<div class="audio-status" id="audio-status">🔇 音频待上传</div>
 </body>
 </html>
