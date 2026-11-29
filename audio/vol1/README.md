@@ -54,9 +54,9 @@ audio/vol1/u{单元号两位}/{类型}-{编号三位}.mp3
     "type": "vocab",
     "type_zh": "词汇",
     "num": 1,
-    "pages": ["unita-1.html"]
+    "pages": ["index.html"]
   }
 }
 ```
 
-共 **2490** 个预留音频位。
+共 **157** 个预留音频位。
